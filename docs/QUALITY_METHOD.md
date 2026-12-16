@@ -74,3 +74,13 @@ The [M2.2 JSON](extended.json) records computed fractions and exposures. Governa
 For each cycle record human questions and approvals separately from Codex proposals, executed checks, supported or rejected hypotheses, pending interventions and independent checks. Deterministic calculations supply numbers. Codex interprets evidence under supervision. No persistent autonomous agent exists.
 
 For future measurement, time a comparable manual task and the assisted task including human review, corrections and setup. Record human minutes separately from machine elapsed time. Report suggestion dispositions (accepted, revised, rejected, pending), verified errors and overrides. Divide accepted suggestions by adjudicated suggestions only and report pending coverage separately. Estimate savings only with a matched baseline and equal acceptance standards. Missing observations remain unavailable.
+
+## Controlled preparation after review
+
+1. Retain the immutable raw snapshot. Freeze the population definition, rule IDs, versions, human approvals and independent regression expectations. Keep case-specific mappings outside the generic executor.
+2. Attach quality flags at source grain. Neither flagged anomalies nor unresolved business exceptions authorize corrections or quarantine. Treat a projection's exclusion as a reversible scope decision.
+3. Before any preview, verify the approved rules and inputs. Build in an isolated transaction. Compare full-grain denominators, per-field completeness, type validity, consistency, repeats, statistical flags, unresolved issues and preservation. Count each changed or excluded occurrence against its own parent. Distinguish exposure magnitude from signed value.
+4. Require exact pairing with equal multiplicity, deterministic order and lineage on both sides for an approved copy treatment. An asymmetric group or changed snapshot must stop the release for review. Do not apply a generic DISTINCT.
+5. Reconcile disjoint population partitions by IDs, counts and amounts. Independently validate against original inputs. Compare dry run and repeat builds. Publish aggregate evidence only. Roll back failures and preserve the input, flags, rationale and recovery path.
+
+See the [M2.3 assessment](PREPARATION.md) for a worked example. Its before and after comparisons deliberately use every original line.

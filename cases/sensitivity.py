@@ -16,15 +16,14 @@ TREATMENTS = {
 }
 
 
-def sensitivity(db, p99):
-    # Candidate labels are at code level. D007's eligibility is unchanged.
-    db.execute("""
-        CREATE TEMP TABLE evidence AS
+def label_query(threshold="$1"):
+    """Reusable case evidence for the frozen Q3 population."""
+    return f"""
         WITH labels AS (
             SELECT code, list(DISTINCT description ORDER BY description) AS descriptions,
                    count(DISTINCT upper(trim(description))) AS variants,
                    min(upper(trim(description))) AS label,
-                   countif(magnitude::DOUBLE>?) AS extremes, countif(missing_customer) AS unknown
+                   countif(magnitude::DOUBLE>{threshold}) AS extremes, countif(missing_customer) AS unknown
             FROM facts WHERE eligible GROUP BY code
         ), support AS (
             SELECT l.code, count(DISTINCT f.invoice) AS positive_invoices
@@ -32,13 +31,21 @@ def sensitivity(db, p99):
             WHERE NOT marked AND qty>0 AND price_gbp>0
                 AND stamp >= '2011-01-01' AND stamp < '2011-10-01' GROUP BY l.code
         )
+        SELECT * FROM labels LEFT JOIN support USING(code)
+    """
+
+
+def sensitivity(db, p99):
+    # Candidate labels are at code level. D007's eligibility is unchanged.
+    db.execute(f"""
+        CREATE TEMP TABLE evidence AS
         SELECT *, CASE WHEN variants<>1 THEN 'ambiguous'
-                       WHEN label IN (SELECT unnest(?)) THEN 'service'
+                       WHEN label IN (SELECT unnest($2)) THEN 'service'
                        WHEN NOT regexp_matches(code,'[0-9]') OR label IN ('SAMPLES','MANUAL')
                          OR coalesce(positive_invoices,0)<5 OR NOT regexp_matches(label,'[A-Z]')
                          THEN 'ambiguous'
                        ELSE 'merchandise' END AS proposal
-        FROM labels LEFT JOIN support USING(code)
+        FROM ({label_query()})
     """, [p99, list(SERVICE)])
     db.execute("""
         CREATE TEMP TABLE population AS

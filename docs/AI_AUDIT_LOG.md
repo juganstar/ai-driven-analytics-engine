@@ -59,3 +59,10 @@ These are untested possibilities. The owner has not authorized M2 or any interve
 **UNVERIFIED HYPOTHESIS** — Account relocation, entry timing, trading closures and inventory adjustment workflows could explain specific flags. The snapshot cannot confirm them. Classification support cutoffs and words are exploratory. Policy approval, AI effectiveness and time savings remain unmeasured or pending. No autonomous agent was invoked. Stop at three iterations. See the [evaluation contract](QUALITY_METHOD.md).
 
 **Human review** — P5 and P6 approved for controlled preparation with all activity as the primary KPI and provisional labels kept separate. See D015.
+
+## 2026-12-16 · M2.3
+
+- **Human owner** — Approved P5 and P6, specified four layers, the six populations, classification overrides and preservation requirements. Supplied acceptance totals from prior verification. No human minutes or productivity baseline supplied.
+- **AI proposals** — Earlier Codex investigations proposed the sensitivity comparisons and supported product threshold. Codex implemented SQL projections, evidence classes, matching, tests and documentation. The weak-support split is an interpretation, not a verified master-data correction.
+- **ChatGPT-assisted architecture** — No independently documented ChatGPT design contribution was supplied. The architecture requirements are attributed to the owner and implementation choices to Codex. No standalone agent or paid integration was introduced.
+- **Deterministic checks** — DuckDB applies the reviewed plan. Separate Python and Decimal logic examines original Excel values, positions and memberships. These separate implementations are technical checks, not independent human sign-off. [Evidence](PREPARATION.md) and [timings](TEST_RESULTS.md) are recorded. No new discovery iteration or M3 analysis.

@@ -31,9 +31,24 @@
 
 The engine accepts a DuckDB relation, column names and trusted developer-authored predicates. Never pass user or model text directly to SQL. The case creates temporary tables in memory and persists aggregate JSON only. Candidate dependencies are scoped by the caller. Exhaustive key mining, universal reconciliation adapters and model-based detection are outside this slice. Reporting periods must be checked for continuity before interpreting rolling scores. Text labels, support thresholds and P1 dates live only in the case. The tests cover unrelated sensor data and legitimate exceptions.
 
+## M2.3 · Four logical layers
+
+| Layer | Implementation | Responsibility |
+| --- | --- | --- |
+| Raw | Frozen UCI archive and workbook, Parquet mirror exposed as `records` | Typed source values, worksheet, row, ID and file hashes |
+| Profiled | `facts` and `profiled` views | Typed projections, quality and eligibility flags, investigation references |
+| Curated | `curated` view | All original positions with reversible links and provisional Q3 evidence |
+| Business | [Six views](PREPARATION.md) | Five Q3 scopes and one full-history population |
+
+[Generic engine](../engine/clean.py) accepts immutable versioned rule definitions, an approved registry, protected relation names, an optional amount column and a validation callback. It executes only registered single SELECT projections in a transaction. The matching helper accepts source and identity columns, ordered positions, a comparison key and a reviewed scope. A preview rolls back. A failed validation raises a review exception and rolls back. To reverse a treatment use the parent view, or rebuild from the preserved snapshot under the previous approved version.
+
+[Case definitions](../cases/layers.py) provide the dataset-specific sheet titles, dates, typed fields, labels, fixed thresholds and calculations. [Case runner](../cases/curate.py) verifies the frozen inputs and checks the ordered rule fingerprint and canonical policy digest. It builds a local catalog pointing at the absolute Parquet path. Full populations stay logical. Six compact lookup tables retain candidate IDs, three conflict key sets, paired IDs and code evidence. The local catalog therefore contains sensitive identifiers and is excluded from Git.
+
+The approved registry, stored fingerprints and validation functions are trusted, reviewed application code. They control accidental or unauthorized plan changes through the runner. They do not authenticate reviewers or protect against modification of the program itself. Do not execute arbitrary SQL from a policy file, user or model. The checked-in report is written after database commit. If writing the report fails, rerun and verify before release. Use the same frozen inputs and rebuild after relocation. The DuckDB file is a local derivative, not a second source of truth.
+
 ## Later decisions
 
-- **PROPOSED** — A manual AI review step with a versioned approval record. Decide the AI interface, safe inputs and approval format before use.
+- **Implemented for this case** — Codex-assisted suggestions, human decisions recorded in Git and a pinned policy. A separate approval service is outside scope.
 - **PROPOSED** — Choose the business visualization and reporting format in M4. The M1 quality report is a diagnostic artifact.
 
 See the [decision log](DECISION_LOG.md) for approval status.

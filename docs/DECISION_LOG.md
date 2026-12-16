@@ -52,3 +52,8 @@ The owner APPROVED P1 (historical overlap treatment), P2 (retain within-sheet re
 ### D015 owner resolution · 2026-12-16
 
 The owner APPROVED P5 and P6. Preserve every eligible cancellation line for the primary KPI. Label the merchandise analysis provisional, reconcile uncertain activity independently, and retain missing customers, outliers and other exceptions. Inferences are not authoritative. M2.3 controlled preparation is authorized after this commit. Stop before M3.
+
+## 2026-12-16 · M2.3
+
+- **D016 APPROVED by project owner** — Four logical layers, reversible approved rules and six scopes. Count paired overlap once only in F. Keep AMAZONFEE provisional administrative and M and S ambiguous. Maintain four evidence classes, the full D007 KPI and the earlier merchandise regression totals. Preserve all original values. No additional exclusions or M3.
+- **D017 Implementation by Codex under D016** — Use DuckDB views with compact local lookups, an exact registered plan and pinned [policy v1.0.0](../cases/retail_policy.json). Reuse M2.2 support at five invoices. Treat conflicting labels and owner overrides as ambiguous and weak support as insufficient evidence. This subdivision preserves D as a whole. It remains an analytical interpretation for owner review.

@@ -10,6 +10,7 @@
 
 - Keep reusable analytics components independent of dataset-specific configuration and business rules. Retail cancellation analysis is the first demonstration only.
 - For every dataset follow [QUALITY_METHOD.md](docs/QUALITY_METHOD.md), including the ten quality dimensions, indicator definitions and AI discovery loop. Audit existing coverage first. Establish the budget and stopping conditions. Record classified findings, alternatives and independent validation of material results before proposing changes. Never infer a defect from an outlier or accuracy from technical validity. Keep diagnostics separate from approved policies.
+- Keep raw, profiled, curated and business populations distinct. Require a reviewed, versioned plan and explicit approvals before executing transformations, including previews. Dry-run first, reconcile source IDs, values and amounts, and compare the published output with the preview. Block ambiguous overlap matches for review. Never refresh approval fingerprints just to bypass a failing check. Keep row-level classification evidence and reversible mappings local.
 
 - Work incrementally within the authorized task. Do not implement unrelated features or silently change scope.
 - Request human approval before consequential decisions, including source selection, architecture adoption, data cleaning, external data sharing and paid APIs. Mark unapproved designs PROPOSED. Record the decision and its owner.

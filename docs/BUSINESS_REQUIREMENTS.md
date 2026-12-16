@@ -4,7 +4,7 @@ The intended user is an analyst at a small or medium-sized company. The analyst 
 
 ## Initial portfolio acceptance criteria
 
-M1 delivered the source manifest, quality checks and repeatable profiling run. Each source row remains present once per original position. The [quality report](quality.md) includes a Q3 screening population, with no business ranking or cleaning decisions. Independent KPI validation and all later acceptance criteria remain pending.
+M1 delivered the source manifest and [quality report](quality.md). M2.3 delivered [approved analytical populations](PREPARATION.md) and independent reconciliation to the source. All eligible cancellation activity remains primary. Merchandise is a provisional subset and uncertainty stays separately visible. Business interpretation, formal M3 analysis, visualization and sign-off remain pending.
 
 | Requirement | Evidence for human review |
 | --- | --- |

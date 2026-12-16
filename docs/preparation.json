@@ -1,0 +1,485 @@
+{
+  "rules": {
+    "facts": {
+      "version": "1.0.0",
+      "approval": "D007/P3",
+      "select_sha256": "e3caf5189413235028270fa71fbb2de6a245720658fb8fa7eb25a1a674bc6cd1",
+      "storage": "VIEW",
+      "output_rows": 1067371
+    },
+    "repeat_ids": {
+      "version": "1.0.0",
+      "approval": "P2/P3",
+      "select_sha256": "0384a1cb9e239be16713e07e8e7c121c44fdf5a0a1d9dbcc8ae8fbbe5d9683e8",
+      "storage": "TABLE",
+      "output_rows": 67242
+    },
+    "label_conflicts": {
+      "version": "1.0.0",
+      "approval": "P3/P6",
+      "select_sha256": "006e74f688705cec9ebca27b534696acac2b115f55fc05416539eba928052f3a",
+      "storage": "TABLE",
+      "output_rows": 1232
+    },
+    "time_conflicts": {
+      "version": "1.0.0",
+      "approval": "P3/P6",
+      "select_sha256": "ec8b46dac7533be328e09caaa0ccc5a25baaab0196b555c298bf728a1f2277d5",
+      "storage": "TABLE",
+      "output_rows": 83
+    },
+    "country_conflicts": {
+      "version": "1.0.0",
+      "approval": "P3/P6",
+      "select_sha256": "4dece26b44bcafb271a72a84faac93a877ec11a4f5a1f0b30f9ff2478e34352b",
+      "storage": "TABLE",
+      "output_rows": 13
+    },
+    "overlap_pairs": {
+      "version": "1.0.0",
+      "approval": "P1/P2",
+      "select_sha256": "577a0559da13536c4e77398f943ded6977bd2793a2b3e6e5670bb941d10197fe",
+      "storage": "TABLE",
+      "output_rows": 22523
+    },
+    "profiled": {
+      "version": "1.0.0",
+      "approval": "P2/P3/P6",
+      "select_sha256": "b72095a33a4d181016e87b3898a07922e3ddf8719a298f56cb703c1da5023362",
+      "storage": "VIEW",
+      "parent": "facts",
+      "before": {
+        "rows": 1067371,
+        "value": "22658685.708000"
+      },
+      "after": {
+        "rows": 1067371,
+        "value": "22658685.708000"
+      },
+      "excluded_rows": 0,
+      "excluded_value": "0.000000"
+    },
+    "classification_evidence": {
+      "version": "1.0.0",
+      "approval": "D015/P5/D016",
+      "select_sha256": "5c49f702725b9fb2244093e14b9cacc2c54645bb1b59c0706d9ef2a111ec03ad",
+      "storage": "TABLE",
+      "output_rows": 897
+    },
+    "curated": {
+      "version": "1.0.0",
+      "approval": "P1/P2/P3/P5/P6/D016",
+      "select_sha256": "2fa7092502d92d07dcf9c2f0c772b23e2fc492a1d57a7633d66dbe8cf24226eb",
+      "storage": "VIEW",
+      "parent": "profiled",
+      "before": {
+        "rows": 1067371,
+        "value": "22658685.708000"
+      },
+      "after": {
+        "rows": 1067371,
+        "value": "22658685.708000"
+      },
+      "excluded_rows": 0,
+      "excluded_value": "0.000000"
+    },
+    "q3_all": {
+      "version": "1.0.0",
+      "approval": "D007/P5/P6",
+      "select_sha256": "79a1de4b3f7ec6924664c108088e60f35575a83ce34a45a59b2cb4f53db35162",
+      "storage": "VIEW",
+      "parent": "curated",
+      "before": {
+        "rows": 1067371,
+        "value": "22658685.708000"
+      },
+      "after": {
+        "rows": 2158,
+        "value": "131157.380000"
+      },
+      "excluded_rows": 1065213,
+      "excluded_value": "22527528.328000"
+    },
+    "q3_non_service": {
+      "version": "1.0.0",
+      "approval": "P5/D016",
+      "select_sha256": "5581d84c3cb1617e7af4589b631232d88e8af99da18736d19c3ef12d58d14767",
+      "storage": "VIEW",
+      "parent": "q3_all",
+      "before": {
+        "rows": 2158,
+        "value": "131157.380000"
+      },
+      "after": {
+        "rows": 2089,
+        "value": "80256.550000"
+      },
+      "excluded_rows": 69,
+      "excluded_value": "50900.830000"
+    },
+    "q3_merchandise": {
+      "version": "1.0.0",
+      "approval": "P5/D016",
+      "select_sha256": "447005fbc6097120bbff39b88fb2359564fe023e4a5814ebc78d57735368a269",
+      "storage": "VIEW",
+      "parent": "q3_all",
+      "before": {
+        "rows": 2158,
+        "value": "131157.380000"
+      },
+      "after": {
+        "rows": 1977,
+        "value": "50707.970000"
+      },
+      "excluded_rows": 181,
+      "excluded_value": "80449.410000"
+    },
+    "q3_uncertain": {
+      "version": "1.0.0",
+      "approval": "P5/D016",
+      "select_sha256": "2964b0668f985b0fe8c1387dd643375dc0ede689368fa033372733803928a2b5",
+      "storage": "VIEW",
+      "parent": "q3_all",
+      "before": {
+        "rows": 2158,
+        "value": "131157.380000"
+      },
+      "after": {
+        "rows": 112,
+        "value": "29548.580000"
+      },
+      "excluded_rows": 2046,
+      "excluded_value": "101608.800000"
+    },
+    "q3_service": {
+      "version": "1.0.0",
+      "approval": "P5/D016",
+      "select_sha256": "22a05057060d18c0a3d0040c6a7ebc9acaa080ca75827eb073992cea72d48b40",
+      "storage": "VIEW",
+      "parent": "q3_all",
+      "before": {
+        "rows": 2158,
+        "value": "131157.380000"
+      },
+      "after": {
+        "rows": 69,
+        "value": "50900.830000"
+      },
+      "excluded_rows": 2089,
+      "excluded_value": "80256.550000"
+    },
+    "historical": {
+      "version": "1.0.0",
+      "approval": "P1/P2",
+      "select_sha256": "bbc4493b363050e1ecb61ed976a924fcf82f04f34b7a99098ea4fb9135f5b747",
+      "storage": "VIEW",
+      "parent": "curated",
+      "before": {
+        "rows": 1067371,
+        "value": "22658685.708000"
+      },
+      "after": {
+        "rows": 1044848,
+        "value": "22158468.858000"
+      },
+      "excluded_rows": 22523,
+      "excluded_value": "500216.850000"
+    }
+  },
+  "controls": {
+    "before": {
+      "lines": 1067371,
+      "unique_ids": 1067371,
+      "missing_cells": 247389,
+      "completeness": {
+        "numerator": 8291579,
+        "denominator": 8538968,
+        "fraction": 0.9710282319830686
+      },
+      "column_completeness": {
+        "Invoice": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "StockCode": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "Description": {
+          "numerator": 1062989,
+          "denominator": 1067371,
+          "fraction": 0.9958945858562768
+        },
+        "Quantity": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "InvoiceDate": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "Price": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "Customer ID": {
+          "numerator": 824364,
+          "denominator": 1067371,
+          "fraction": 0.7723312700082726
+        },
+        "Country": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        }
+      },
+      "type_validity": {
+        "numerator": 8291575,
+        "denominator": 8291579,
+        "fraction": 0.9999995175828391
+      },
+      "repeat_candidates": {
+        "numerator": 67242,
+        "denominator": 1067371,
+        "fraction": 0.06299777678051961
+      },
+      "sign_exceptions": {
+        "numerator": 3458,
+        "denominator": 1067371,
+        "fraction": 0.003239735761979668
+      },
+      "magnitude_iqr": {
+        "numerator": 88228,
+        "denominator": 1067371,
+        "fraction": 0.08265916911739217
+      },
+      "extreme_q3": {
+        "numerator": 22,
+        "denominator": 2158,
+        "fraction": 0.010194624652455977
+      },
+      "q3_lines": 2158,
+      "q3_gbp": "131157.380000",
+      "quarantined": {
+        "numerator": 0,
+        "denominator": 1067371,
+        "fraction": 0.0
+      },
+      "corrected_cells": {
+        "numerator": 0,
+        "denominator": 8538968,
+        "fraction": 0.0
+      },
+      "preservation": {
+        "numerator": 1067371,
+        "denominator": 1067371,
+        "fraction": 1.0
+      },
+      "open_register_ids": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ]
+    },
+    "after": {
+      "lines": 1067371,
+      "unique_ids": 1067371,
+      "missing_cells": 247389,
+      "completeness": {
+        "numerator": 8291579,
+        "denominator": 8538968,
+        "fraction": 0.9710282319830686
+      },
+      "column_completeness": {
+        "Invoice": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "StockCode": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "Description": {
+          "numerator": 1062989,
+          "denominator": 1067371,
+          "fraction": 0.9958945858562768
+        },
+        "Quantity": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "InvoiceDate": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "Price": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        },
+        "Customer ID": {
+          "numerator": 824364,
+          "denominator": 1067371,
+          "fraction": 0.7723312700082726
+        },
+        "Country": {
+          "numerator": 1067371,
+          "denominator": 1067371,
+          "fraction": 1.0
+        }
+      },
+      "type_validity": {
+        "numerator": 8291575,
+        "denominator": 8291579,
+        "fraction": 0.9999995175828391
+      },
+      "repeat_candidates": {
+        "numerator": 67242,
+        "denominator": 1067371,
+        "fraction": 0.06299777678051961
+      },
+      "sign_exceptions": {
+        "numerator": 3458,
+        "denominator": 1067371,
+        "fraction": 0.003239735761979668
+      },
+      "magnitude_iqr": {
+        "numerator": 88228,
+        "denominator": 1067371,
+        "fraction": 0.08265916911739217
+      },
+      "extreme_q3": {
+        "numerator": 22,
+        "denominator": 2158,
+        "fraction": 0.010194624652455977
+      },
+      "q3_lines": 2158,
+      "q3_gbp": "131157.380000",
+      "quarantined": {
+        "numerator": 0,
+        "denominator": 1067371,
+        "fraction": 0.0
+      },
+      "corrected_cells": {
+        "numerator": 0,
+        "denominator": 8538968,
+        "fraction": 0.0
+      },
+      "preservation": {
+        "numerator": 1067371,
+        "denominator": 1067371,
+        "fraction": 1.0
+      },
+      "open_register_ids": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ]
+    },
+    "overlap": {
+      "scoped": 45046,
+      "unmatched": 0,
+      "suppressed": 22523,
+      "signed_gbp": "377488.450000",
+      "absolute_gbp": "500216.850000",
+      "q3_intersection": 0
+    },
+    "nonexclusive_flags": {
+      "missing_customer": 243007,
+      "missing_description": 4382,
+      "zero_price": 6202,
+      "negative_price": 5,
+      "unusual_description_type": 4,
+      "multiple_invoice_times": 5796,
+      "multiple_customer_countries": 2190,
+      "conflicting_description": 425126,
+      "quantity_iqr": 116489,
+      "price_iqr": 68105,
+      "invalid_time": 0,
+      "outside_q3": 942343,
+      "not_c": 1047877,
+      "invalid_code": 0,
+      "invalid_units": 0,
+      "invalid_price": 6207,
+      "eligible_positive": 0,
+      "eligible_negative": 2158
+    },
+    "source_mismatches": 0,
+    "classes": [
+      {
+        "classification": "AMBIGUOUS",
+        "lines": 107,
+        "codes": 7,
+        "gbp": "29533.340000"
+      },
+      {
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "lines": 5,
+        "codes": 5,
+        "gbp": "15.240000"
+      },
+      {
+        "classification": "PROVISIONAL_ADMINISTRATIVE_SERVICE",
+        "lines": 69,
+        "codes": 7,
+        "gbp": "50900.830000"
+      },
+      {
+        "classification": "SUPPORTED_MERCHANDISE",
+        "lines": 1977,
+        "codes": 878,
+        "gbp": "50707.970000"
+      }
+    ],
+    "sensitivity": {
+      "missing_lines": 42,
+      "missing_gbp": "54930.940000",
+      "extreme_gbp": "76266.300000",
+      "other_gbp": "80449.410000",
+      "repeated_lines": 12,
+      "known_customer": {
+        "numerator": "-54930.940000",
+        "denominator": "131157.380000",
+        "fraction": "-0.4188169968018574326507589584"
+      },
+      "without_extremes": {
+        "numerator": "-76266.300000",
+        "denominator": "131157.380000",
+        "fraction": "-0.5814869128980771040104643749"
+      },
+      "supported_products": {
+        "numerator": "-80449.410000",
+        "denominator": "131157.380000",
+        "fraction": "-0.6133807338938914455290277985"
+      },
+      "curated_vs_profiled": {
+        "numerator": "0.000000",
+        "denominator": "131157.380000",
+        "fraction": "0"
+      }
+    },
+    "unsupported_global_exclusions": 11812
+  },
+  "workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "parquet_sha256": "936efeb5e7a9874c4363e9f9c02e7bc9d5630b603d35951d536197579bc40daf",
+  "policy_sha256": "d91f14097911b3950262a203c499fd5c72717b125362f5f9cb8e3ecf382edab3",
+  "plan_sha256": "b3336ae4bdedbfb18b49bc690dcb30627105fa6fe3da7ac2d17712758a7873de",
+  "measure": "absolute line magnitude GBP"
+}

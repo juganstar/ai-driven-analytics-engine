@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "approval": "D015/P5/D016",
+  "minimum_positive_invoices": 5,
+  "service_descriptions": ["AMAZON FEE", "DISCOUNT", "BANK CHARGES", "CRUK COMMISSION", "POSTAGE", "NEXT DAY CARRIAGE", "PACKING CHARGE"],
+  "ambiguous_codes": ["M", "S"],
+  "ambiguous_descriptions": ["MANUAL", "SAMPLES"],
+  "required_fee_label": {"AMAZONFEE": "AMAZON FEE"}
+}

@@ -1,9 +1,9 @@
 # Current project state
 
-**M2.2 approved** — P5 and P6 accepted under D015. Three iterations completed. Nineteen tests passed. All 1,067,371 source rows remain intact.
+**M2.3 prepared for review** — [Six business views](docs/PREPARATION.md) reconcile. All 1,067,371 original lines remain intact. Historical view F counts 1,044,848 lines. The primary Q3 view contains 2,158 lines and £131,157.38 of cancellation-marked activity.
 
 **Scope** — One public-data demonstration within roughly 25 hours of human involvement. Keep the engine reusable.
 
-**Open checks** — P1–P3 approved, P4 investigation only. No permanent treatment applied. Fee and manual labels drive sensitivity. Business meaning, calendar completeness and accuracy require external evidence.
+**Open checks** — No implementation blocker. Business meaning, calendar completeness and accuracy require external evidence. Classifications remain provisional.
 
-**Next action** — Commit M2.2 before starting authorized M2.3 controlled preparation. Stop before M3.
+**Next action** — Owner reviews the reconciliations and provisional split, then decides whether to authorize M3. No M3 work has started.

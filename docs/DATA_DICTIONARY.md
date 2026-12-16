@@ -33,3 +33,10 @@ Downloaded from the [official ZIP](https://archive.ics.uci.edu/static/public/502
 - A nonempty trimmed stock code without any ASCII digit is a possible non-merchandise entry. The heuristic can miss service codes with digits and flag legitimate products. Quantity sign screens compare C and non-C lines. Neither screen establishes intent.
 - Full-history magnitudes use `abs(Quantity × Price)` for all calculable lines. The separate [D007](BUSINESS_REQUIREMENTS.md) screen uses Q3 2011 eligible C lines, including both quantity signs. Price is explicitly projected to six decimal places with a round-trip guard. Continuous P99 uses linear interpolation on double magnitudes, with strict greater-than comparisons and no displayed-value rounding in the test. This is diagnostic only.
 - Month screening checks the first and last calendar date of each month between the observed endpoints. It also flags months with no lines. It cannot certify daily completeness or identify business closures.
+
+## M2.3 analytical fields
+
+- `facts` adds typed `qty`, `price_gbp`, `stamp`, trimmed `code`, prefix flag `marked`, absolute line `magnitude` and D007 `eligible`. Original columns remain accessible. Monetary calculations use decimal arithmetic.
+- `profiled` adds the nonexclusive [quality flags](preparation.json), `investigation_refs` and `flag_approvals`. A4 indicates a missing timestamp or the final partial December. The period-level gap investigation remains in M2.2. A6 and A7 identify the eligible review population.
+- `curated` retains both members of every pair. `paired_id` points to the other source ID, `pair_ordinal` is one-based within the exact key, and `historical_copy` marks the later sheet only. A null paired ID means no verified counterpart.
+- Eligible lines carry `classification`, `reason`, `positive_invoices`, `descriptions`, `policy_version` and `policy_approval`. No matching positive activity gives a null support count, treated as zero for the support test only. See [policy and view definitions](PREPARATION.md).

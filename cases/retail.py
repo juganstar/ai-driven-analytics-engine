@@ -15,14 +15,12 @@ EXPECTED = {
 IDENTIFIERS = ("Invoice", "StockCode", "Customer ID")
 
 
-def retail_checks(db, fields):
-    if list(fields) != list(EXPECTED):
-        raise ValueError("Check workbook column order before applying retail rules")
+def activity_query(include_source=False):
     # Keep original values and create a typed projection only for supported tags.
-    db.execute("""
-        CREATE OR REPLACE TEMP VIEW activity AS
+    columns = "*" if include_source else "__id, __sheet"
+    return f"""
         WITH typed AS (
-            SELECT __id, __sheet, "Customer ID" IS NULL AS missing_customer,
+            SELECT {columns}, "Customer ID" IS NULL AS missing_customer,
                    CASE WHEN __type_0 IN ('int','str') AND trim(Invoice) <> ''
                         THEN starts_with(upper(trim(Invoice)), 'C') END AS marked,
                    CASE WHEN __type_1 IN ('int','str') THEN trim(StockCode) END AS code,
@@ -35,7 +33,13 @@ def retail_checks(db, fields):
                marked AND stamp >= '2011-07-01' AND stamp < '2011-10-01'
                AND code <> '' AND qty <> 0 AND price_gbp > 0 AS eligible
         FROM typed
-    """)
+    """
+
+
+def retail_checks(db, fields):
+    if list(fields) != list(EXPECTED):
+        raise ValueError("Check workbook column order before applying retail rules")
+    db.execute("CREATE OR REPLACE TEMP VIEW activity AS " + activity_query())
     # Abort instead of silently rounding an unseen price precision.
     if db.execute("""
         SELECT count(*) FROM records WHERE __type_5 IN ('int','float')
