@@ -81,12 +81,33 @@ The primary view contains 2,158 eligible lines and £131,157.38 in cancellation-
 
 **Attribution** — Chen, D. (2012). [Online Retail II](https://doi.org/10.24432/C5CG6D). UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reports summarize the original workbook. No source records are distributed here.
 
+## How reliable are the checks?
+
+[M5 evaluation](docs/EVALUATION.md) compares conventional profiling and configured diagnostics on four synthetic dispatch packets. The [frozen methodology](docs/EVALUATION_METHOD.md) separates anomaly detection, classification and escalation. Both approaches flagged five repeated groups. Neither could distinguish message replays from legitimate loads. Advanced checks found both fee errors but missed a subtle shift and raised one false shift alert.
+
+![Measured detection recall by problem category](docs/figures/detection.svg)
+
+The [machine-readable results](docs/evaluation.json) include per-category confusion matrices, seven blocked transformations and six timed runs. The first million-row XLSX run took 29.38 seconds on this machine. That measures a four-column test path through a small summary. It cannot establish analyst time savings. See the [runtime chart](docs/figures/runtime.svg) and [reuse audit](docs/REUSE_AUDIT.md).
+
+### Replay M5 without retail data
+
+Use the pinned environment from the setup above. Run from the repository root. Synthetic work files stay under ignored `artifacts/benchmark/` or the system temporary directory.
+
+```powershell
+.\.venv\Scripts\python.exe -m benchmark.evaluate
+.\.venv\Scripts\python.exe -m benchmark.performance
+.\.venv\Scripts\python.exe -m benchmark.report
+.\.venv\Scripts\python.exe -m pytest -q tests/test_benchmark.py
+```
+
+The first command verifies the freeze, recreates the fixtures, runs A and B separately from the answer key and scores saved predictions. The second runs two passes per size. The third replaces the M5 JSON, Markdown report and charts with the local measurements. Wall times, memory and generated workbook hashes can vary. The tests can run independently against checked-in evidence. See [participant instructions and limits](docs/DISCOVERY_TRIAL.md) before considering C.
+
 ## Accountability
 
-- **Implemented through M4** — Deterministic Python and SQL, independent replay, offline reporting and automated tests.
+- **Implemented through M5** — Deterministic Python and SQL, independent replay, offline reporting, controlled synthetic evaluation and automated tests.
 - **AI-assisted** — Codex proposed investigations, alternatives and presentation choices, wrote code and interpreted verified outcomes. No model executes inside the workflow.
-- **Human-approved** — The owner selected the source, KPI and preparation policy and provisionally accepted the D019 priority rule. Report sign-off is pending. No independently authored human hypothesis has been provided.
-- **Planned** — Evaluation against a measured baseline requires authorization. Autonomous AI investigation remains a future possibility. Productivity savings have not been measured.
+- **Human-approved** — The owner selected the source, KPI and preparation policy, provisionally accepted the D019 priority rule and approved M4 reporting. No independently authored human hypothesis has been provided.
+- **Pending** — Interactive AI uplift and a matched manual comparison require fresh participants. Autonomous investigation remains a future possibility. Productivity savings have not been measured.
 
 ## Portfolio constraints
 

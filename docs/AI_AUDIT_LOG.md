@@ -92,3 +92,11 @@ The owner approved the AI-proposed D019 rule provisionally, specifically keeping
 **Codex contribution** — Planned decision-focused charts, implemented reusable presentation components, selected the evidence shown, drafted the operational and technical interpretations, wrote tests and inspected desktop and narrow browser captures. Early inspection identified potential ambiguity in sensitivity labels. The final table states the denominator and displays all relative changes. The test selector was corrected to distinguish ranking and sensitivity rows sharing a label.
 
 **Boundary** — Python and SQL supplied the reviewed results. Codex proposed checks against account statements, order links and posting reasons. These explanations remain unverified. No autonomous inference at runtime, business intervention, data correction, external publication or productivity claim. M4 awaits human review.
+
+## 2026-12-16 | M5
+
+**Human contribution** — The owner approved D021, authorized M5 and required a held split, a separate manifest, evidence-based scoring and prospective effort measurement. No manual time trial, separate human hypothesis or model telemetry was supplied.
+
+**Codex contribution** — Authored synthetic fixtures, answer key, detectors, safety checks, timing worker, documentation and visualizations. The same agent ran the evaluation and authored the Python reference checks. Agreement with a separate implementation strengthens numerical evidence. It does not provide independent participant blinding. The advanced checks are deterministic application code, including the benchmark-specific fee and parent rules.
+
+**Disposition** — C has not run. Counts for verified AI-only additions, false or unsupported claims, rejections, redundant findings, unresolved observations and proposed or validated reusable checks remain unavailable. Neither the shift false alert nor the deterministic recall gains are AI discovery outcomes. The isolated participant archive is prepared locally. No handoff, external message or API call occurred. Productivity improvement NOT YET MEASURED. Approval, correction, time, token and cost logs for a future trial remain blank.

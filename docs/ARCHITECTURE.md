@@ -58,9 +58,15 @@ The approved registry, stored fingerprints and validation functions are trusted,
 
 [Components](../engine/reporting.py) accept trusted application markup and escaped text. Cards, proportional bars, tables, selectors and column series share [styles](../engine/report.css) and a [small client](../engine/report.js). Plotly is embedded in the dashboard. The renderer uses preformatted decimal labels and numerical coordinates. The browser only switches panels and draws the supplied series. No API, model, customer identifiers, invoices or row extracts travel with the dashboard. Reports link to repository evidence for review.
 
+## M5 · Isolated evaluation
+
+The [benchmark package](../benchmark/__init__.py) has no retail imports. The [evaluator](../benchmark/evaluate.py) verifies the frozen contract, materializes synthetic inputs and invokes a [packet-only detector](../benchmark/detect.py) in a subprocess. The evaluator saves predictions before consulting labels for [per-category scoring](../benchmark/score.py). The shared filesystem is not a security boundary. [Safety fixtures](../benchmark/safety.py) use disposable DuckDB transactions. The [timing worker](../benchmark/performance.py) uses a fresh process for each size. [Report generation](../benchmark/report.py) checks for drift in the scored evidence before publishing Markdown, SVG and JSON.
+
+The participant archive includes only the approved input types described in the [trial protocol](DISCOVERY_TRIAL.md). No AI model executes in any benchmark command. See the [reuse audit](REUSE_AUDIT.md) for limits and minimum future inputs.
+
 ## Later decisions
 
 - **Implemented for this case** — Codex-assisted suggestions, human decisions recorded in Git and a pinned policy. A separate approval service is outside scope.
-- **PROPOSED** — Retain the M4 offline format for future cases after the owner reviews this demonstration.
+- **Approved for the current case** — D021 accepts M4. Reuse of that format for a future case remains proposed.
 
 See the [decision log](DECISION_LOG.md) for approval status.

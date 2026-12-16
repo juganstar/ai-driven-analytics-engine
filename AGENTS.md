@@ -8,6 +8,8 @@
 
 ## During execution
 
+- For evaluation, preserve the [frozen protocol](docs/EVALUATION_METHOD.md), input hashes, held split and scoring units. Never tune on held results or expose answers to an investigator. Use the [prospective trial controls](docs/DISCOVERY_TRIAL.md) for AI discovery and effort measurement. Separate detection, adjudication and escalation. Keep unperformed measurements pending and report null denominators explicitly.
+
 - For reporting, use the [visualization plan](docs/REPORTING.md). Render only reconciled aggregate evidence. Label filters, denominators, recommendations and hypothetical treatments. Check every monetary label, ranking, filter and source checksum. Inspect rendered views when possible. Withhold a changed release pending evidence review and keep AI interpretation separate from human sign-off.
 
 - For business analysis, follow [BUSINESS_METHOD.md](docs/BUSINESS_METHOD.md). Record the plan before querying, use approved populations and preserve the primary KPI. Challenge decision-driving aggregates through appropriate segmentation and explicit denominator checks. Test plausible alternatives and influential events. Independently validate amounts, rankings and membership. Distinguish the proposal from an owner decision.

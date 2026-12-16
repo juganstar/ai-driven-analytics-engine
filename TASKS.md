@@ -1,6 +1,6 @@
 # Task register and preliminary roadmap
 
-M3 approved under D019. M4 delivered for owner review. No authorization for M5 or publication. Hours are estimates including review. No actual human time measurements are available.
+M4 approved under D021. M5 deterministic results await review. No authorization for M6 or publication. Hours are estimates including review. No actual human time measurements are available.
 
 | Task | Status | Human hours | Exit evidence |
 | --- | --- | ---: | --- |
@@ -9,7 +9,7 @@ M3 approved under D019. M4 delivered for owner review. No authorization for M5 o
 | M1 Ingest and profile | Complete | 4 | [Verified source](docs/DATA_DICTIONARY.md), [profile](docs/quality.md), [tests and replay](docs/TEST_RESULTS.md) |
 | M2 Investigate and clean | Complete | 4 | Three discovery iterations, [controlled preparation](docs/PREPARATION.md), reversible views and independent reconciliation |
 | M3 Analyze and challenge | Complete, provisional rule approved | 5 | [Plan](docs/ANALYSIS_PLAN.md), [results](docs/BUSINESS_FINDINGS.md), three iterations and independent replay. A separately authored human hypothesis is still absent |
-| M4 Visualize and report | Implemented and validated, human review pending | 4 | [Dashboard](reports/dashboard.html), [executive brief](reports/executive.html), [technical record](reports/technical.html), [screenshots and rationale](docs/REPORTING.md) |
-| M5 Evaluate and package | PROPOSED | 5 | Clean rerun, measured interventions, AI evaluation against baseline where available and portfolio walkthrough |
+| M4 Visualize and report | Complete, approved | 4 | [Dashboard](reports/dashboard.html), [executive brief](reports/executive.html), [technical record](reports/technical.html), [screenshots and rationale](docs/REPORTING.md) |
+| M5 Evaluate reliability and discovery | A/B, safety, scaling and reuse audit validated. C and matched effort trial pending | 5 | [Results](docs/EVALUATION.md), [trial requirements](docs/DISCOVERY_TRIAL.md), [M6 input contract](docs/REUSE_AUDIT.md) |
 
 **Total target** — 25 human hours. Begin recording effort and a comparable manual baseline before automating the selected task. If time runs short, seek approval to narrow the business question while retaining validation and review.

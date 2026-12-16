@@ -75,3 +75,8 @@ The owner APPROVED P5 and P6. Preserve every eligible cancellation line for the 
 ## 2026-12-16 | M4 review and M5 authorization
 
 **D021 APPROVED by the project owner.** Accept the M4 reporting package. Preserve the retail release, analytical policies and sources. Authorize M5 evaluation using separate controlled fixtures. No M6 work or publication.
+
+## 2026-12-16 | M5
+
+- **D022 Implemented by Codex under the M5 request** — Freeze benchmark v1 at `ec90c6c` before held evaluation. Keep A, B and future C distinct. Score finite category-specific universes, separate detection from classification and review, preserve all original results and publish observed failures. Use synthetic-only tests for preparation and scaling.
+- **D023 PROPOSED for owner review** — Accept the deterministic M5 results and limitations. Decide separately whether to authorize a fresh supervised discovery trial and a matched manual comparison. Confirm the evaluator, participants, isolation, resource limits and scoring process first. The current agent has seen the answers. No approval assumed for M6, paid services or publication.
