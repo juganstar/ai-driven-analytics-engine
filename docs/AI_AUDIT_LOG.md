@@ -43,3 +43,19 @@ These are untested possibilities. The owner has not authorized M2 or any interve
 **Disposition** — [Proposals P1–P4](INVESTIGATION.md) are awaiting review. No labels were applied to the snapshot, no records were suppressed and no individual identifiers appear in the evidence reports.
 
 **Subsequent human review** — The owner approved P1–P3 and investigation only for P4. See [D012 resolution](DECISION_LOG.md). Implementation of permanent cleaning remains out of scope.
+
+## 2026-12-16 · M2.2
+
+**Human inputs** — The owner supplied five candidate dependencies, required scenario comparisons and controls, accepted P1–P3 and authorized P4 investigation only. These are review questions and decisions. No additional human prediction, manual baseline or human minutes were supplied.
+
+**Codex work** — Audited reusable components, designed the diagnostic screens, implemented and ran the checks and proposed P5–P6. Deterministic Python and SQL produced [aggregate evidence](extended.json). See the [anomaly register](EXTENDED_REVIEW.md) for confidence, alternatives and limitations.
+
+| Iteration and priority | AI prediction tested | Check and disposition |
+| --- | --- | --- |
+| 1 · High value code interpretation | Digit-free format captures all fee and service labels | Replayed M1 and compared Q3 code and description combinations. Rejected by two digit-bearing charges. Broad keyword screening also matches product labels |
+| 2 · Baseline risk and conflicting fields | Dropping missing IDs is immaterial because the line share is small. Invoice timestamps are unique | Segmented exposures, dependency tests, time and outlier profiles. Rejected both. Missing IDs carry 41.88% of Q3 value. 83 invoices have multiple timestamps |
+| 3 · Challenge the scenarios | Overlap alone explains December missingness. Doubling support changes the product shortlist. Extreme and unknown-customer screens identify disjoint activity | Rejected all three. Counting the interval once still gives 36.80% missing. Five versus ten invoices retains the same top five. Ten lines worth £50,012.05 meet both flags. Direct Excel replay independently validated monetary calculations |
+
+**UNVERIFIED HYPOTHESIS** — Account relocation, entry timing, trading closures and inventory adjustment workflows could explain specific flags. The snapshot cannot confirm them. Classification support cutoffs and words are exploratory. Policy approval, AI effectiveness and time savings remain unmeasured or pending. No autonomous agent was invoked. Stop at three iterations. See the [evaluation contract](QUALITY_METHOD.md).
+
+**Human review** — P5 and P6 approved for controlled preparation with all activity as the primary KPI and provisional labels kept separate. See D015.

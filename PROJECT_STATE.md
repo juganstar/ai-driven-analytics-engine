@@ -1,9 +1,9 @@
 # Current project state
 
-**M2.1 reviewed** — P1–P3 approved and P4 investigation only. All 1,067,371 source rows remain intact. Thirteen tests passed.
+**M2.2 approved** — P5 and P6 accepted under D015. Three iterations completed. Nineteen tests passed. All 1,067,371 source rows remain intact.
 
 **Scope** — One public-data demonstration within roughly 25 hours of human involvement. Keep the engine reusable.
 
-**Open checks** — The 22,523 matched pairs fall outside Q3 2011. Sixteen of 22 extreme eligible Q3 lines have digit-free codes. Their business meaning is unresolved. No cleaning authorized or applied.
+**Open checks** — P1–P3 approved, P4 investigation only. No permanent treatment applied. Fee and manual labels drive sensitivity. Business meaning, calendar completeness and accuracy require external evidence.
 
-**Next action** — Commit M2.1 and start the authorized M2.2 extended investigation and reusable quality framework. Stop before permanent cleaning or M3.
+**Next action** — Commit M2.2 before starting authorized M2.3 controlled preparation. Stop before M3.

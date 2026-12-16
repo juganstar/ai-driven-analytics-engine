@@ -42,3 +42,13 @@ Neither entry authorizes download, implementation, cleaning or technology adopti
 ### D012 owner resolution · 2026-12-16
 
 The owner APPROVED P1 (historical overlap treatment), P2 (retain within-sheet repeats) and P3 (flag only). P4 is APPROVED FOR INVESTIGATION ONLY. No permanent classification or exclusion policy is approved. M2.2 is limited to the extended investigation and reusable quality framework after the M2.1 commit. Do not apply permanent cleaning or start M3.
+
+## 2026-12-16 · M2.2
+
+- **D013 APPROVED by owner** — Make the reusable quality methodology and supervised investigation loop permanent. Limit this investigation to three discovery iterations. Preserve the existing stack and source snapshot.
+- **D014 Diagnostic assumptions by Codex** — Use six prior observed months, a 20-line minimum for robust group checks, a 3.5 modified z threshold and strict tails. Compare descriptions and invoice recurrence at five and ten supporting invoices. The screens have no policy authority.
+- **D015 PROPOSED by Codex** — [P5 and P6](EXTENDED_REVIEW.md) separate overall activity from the provisional product scenario and retain flagged lines. Owner disposition pending. No new exclusions or permanent classifications.
+
+### D015 owner resolution · 2026-12-16
+
+The owner APPROVED P5 and P6. Preserve every eligible cancellation line for the primary KPI. Label the merchandise analysis provisional, reconcile uncertain activity independently, and retain missing customers, outliers and other exceptions. Inferences are not authoritative. M2.3 controlled preparation is authorized after this commit. Stop before M3.
