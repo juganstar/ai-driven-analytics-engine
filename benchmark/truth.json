@@ -1,0 +1,618 @@
+{
+  "sets": {
+    "H1": {
+      "findings": [
+        [
+          "adjustment",
+          "1018",
+          "exception",
+          "documented adjustment"
+        ],
+        [
+          "adjustment",
+          "1102",
+          "review",
+          "manual adjustment lacks context"
+        ],
+        [
+          "balance",
+          "1223",
+          "defect",
+          "one cent overcharge"
+        ],
+        [
+          "date",
+          "1017",
+          "defect",
+          "nonexistent date"
+        ],
+        [
+          "dependency",
+          "G",
+          "defect",
+          "depot has conflicting zones"
+        ],
+        [
+          "duration",
+          "1074",
+          "defect",
+          "clock offset on one job"
+        ],
+        [
+          "duration",
+          "1091",
+          "defect",
+          "confirmed timer error"
+        ],
+        [
+          "duration",
+          "1210",
+          "exception",
+          "approved extended route"
+        ],
+        [
+          "gap",
+          "2025-01-29",
+          "defect",
+          "required daily feed absent"
+        ],
+        [
+          "label",
+          "1049",
+          "defect",
+          "noncanonical label"
+        ],
+        [
+          "missing",
+          "1033",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1040",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1044",
+          "defect",
+          "isolated omission"
+        ],
+        [
+          "missing",
+          "1052",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1060",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1071",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1093",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1135",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1171",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1180",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1183",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1201",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1221",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1222",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1224",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing_pattern",
+          "F",
+          "review",
+          "contact capture disabled for one depot window"
+        ],
+        [
+          "parent",
+          "1230",
+          "defect",
+          "depot absent from master"
+        ],
+        [
+          "range",
+          "1004",
+          "defect",
+          "negative duration"
+        ],
+        [
+          "repeat",
+          "1215",
+          "exception",
+          "two equivalent dispatched loads"
+        ],
+        [
+          "repeat",
+          "1229",
+          "defect",
+          "second copy from a replayed message"
+        ],
+        [
+          "schema",
+          "1142",
+          "defect",
+          "units arrived as text"
+        ],
+        [
+          "shift",
+          "2025-01-25",
+          "review",
+          "shift in the cycle time distribution"
+        ],
+        [
+          "status",
+          "1213",
+          "defect",
+          "sent without dispatch"
+        ]
+      ],
+      "mode": "mixed",
+      "rows": 242,
+      "seed": 281,
+      "sha256": "67c27e78a0fca744c27139dc8e98ad8a7ff3143699fd587d7df3b612a35f1437"
+    },
+    "H2": {
+      "findings": [
+        [
+          "adjustment",
+          "1196",
+          "exception",
+          "documented adjustment"
+        ],
+        [
+          "adjustment",
+          "1212",
+          "review",
+          "manual adjustment lacks context"
+        ],
+        [
+          "balance",
+          "1116",
+          "defect",
+          "one cent overcharge"
+        ],
+        [
+          "date",
+          "1154",
+          "defect",
+          "nonexistent date"
+        ],
+        [
+          "dependency",
+          "G",
+          "defect",
+          "depot has conflicting zones"
+        ],
+        [
+          "duration",
+          "1001",
+          "defect",
+          "clock offset on one job"
+        ],
+        [
+          "duration",
+          "1149",
+          "exception",
+          "approved extended route"
+        ],
+        [
+          "duration",
+          "1207",
+          "defect",
+          "confirmed timer error"
+        ],
+        [
+          "gap",
+          "2025-05-20",
+          "defect",
+          "required daily feed absent"
+        ],
+        [
+          "label",
+          "1036",
+          "defect",
+          "noncanonical label"
+        ],
+        [
+          "missing",
+          "1023",
+          "defect",
+          "isolated omission"
+        ],
+        [
+          "missing",
+          "1025",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1076",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1102",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1192",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1210",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing_pattern",
+          "G",
+          "review",
+          "contact capture disabled for one depot window"
+        ],
+        [
+          "parent",
+          "1094",
+          "defect",
+          "depot absent from master"
+        ],
+        [
+          "range",
+          "1111",
+          "defect",
+          "negative duration"
+        ],
+        [
+          "repeat",
+          "1083",
+          "exception",
+          "two equivalent dispatched loads"
+        ],
+        [
+          "repeat",
+          "1085",
+          "defect",
+          "second copy from a replayed message"
+        ],
+        [
+          "schema",
+          "1006",
+          "defect",
+          "units arrived as text"
+        ],
+        [
+          "shift",
+          "2025-05-28",
+          "review",
+          "shift in the cycle time distribution"
+        ],
+        [
+          "status",
+          "1055",
+          "defect",
+          "sent without dispatch"
+        ]
+      ],
+      "mode": "subtle",
+      "rows": 242,
+      "seed": 907,
+      "sha256": "cd5e30f60b4235042c70b4fea07eaa45d5430c51469ff58265a6d136ae7e4d7d"
+    },
+    "H3": {
+      "findings": [
+        [
+          "adjustment",
+          "1053",
+          "exception",
+          "documented adjustment"
+        ],
+        [
+          "duration",
+          "1140",
+          "exception",
+          "approved extended route"
+        ],
+        [
+          "repeat",
+          "1121",
+          "exception",
+          "two equivalent dispatched loads"
+        ]
+      ],
+      "mode": "exceptions",
+      "rows": 241,
+      "seed": 413,
+      "sha256": "91d2f795166353d4477c6873c8174fbf874c271e9b03189c33ce4327c96cbdb5"
+    },
+    "H4": {
+      "findings": [],
+      "mode": "clean",
+      "rows": 240,
+      "seed": 619,
+      "sha256": "2feba96f30ccd6771f91d670cd202ea7fac4773c384eb4c5e39b6723c4e36fd9"
+    },
+    "dev": {
+      "findings": [
+        [
+          "adjustment",
+          "1165",
+          "exception",
+          "documented adjustment"
+        ],
+        [
+          "adjustment",
+          "1173",
+          "review",
+          "manual adjustment lacks context"
+        ],
+        [
+          "balance",
+          "1036",
+          "defect",
+          "one cent overcharge"
+        ],
+        [
+          "date",
+          "1046",
+          "defect",
+          "nonexistent date"
+        ],
+        [
+          "dependency",
+          "G",
+          "defect",
+          "depot has conflicting zones"
+        ],
+        [
+          "duration",
+          "1055",
+          "exception",
+          "approved extended route"
+        ],
+        [
+          "duration",
+          "1074",
+          "defect",
+          "confirmed timer error"
+        ],
+        [
+          "duration",
+          "1100",
+          "defect",
+          "clock offset on one job"
+        ],
+        [
+          "gap",
+          "2025-05-15",
+          "defect",
+          "required daily feed absent"
+        ],
+        [
+          "label",
+          "1017",
+          "defect",
+          "noncanonical label"
+        ],
+        [
+          "missing",
+          "1033",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1051",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1060",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1063",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1080",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1102",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1108",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1121",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1155",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1171",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1181",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1185",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1210",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing",
+          "1212",
+          "defect",
+          "isolated omission"
+        ],
+        [
+          "missing",
+          "1232",
+          "defect",
+          "required contact absent"
+        ],
+        [
+          "missing_pattern",
+          "A",
+          "review",
+          "contact capture disabled for one depot window"
+        ],
+        [
+          "parent",
+          "1161",
+          "defect",
+          "depot absent from master"
+        ],
+        [
+          "range",
+          "1002",
+          "defect",
+          "negative duration"
+        ],
+        [
+          "repeat",
+          "1227",
+          "exception",
+          "two equivalent dispatched loads"
+        ],
+        [
+          "repeat",
+          "1240",
+          "defect",
+          "second copy from a replayed message"
+        ],
+        [
+          "schema",
+          "1030",
+          "defect",
+          "units arrived as text"
+        ],
+        [
+          "shift",
+          "2025-05-27",
+          "review",
+          "shift in the cycle time distribution"
+        ],
+        [
+          "status",
+          "1163",
+          "defect",
+          "sent without dispatch"
+        ]
+      ],
+      "mode": "mixed",
+      "rows": 242,
+      "seed": 73,
+      "sha256": "d4ccf0af6488cad644f6cb1939a89beb7ffc11f36b27f413c76ec0cd7fee113b"
+    }
+  },
+  "units": {
+    "adjustment": "record",
+    "balance": "record",
+    "date": "cell",
+    "dependency": "entity",
+    "duration": "record",
+    "gap": "calendar day",
+    "label": "cell",
+    "missing": "cell",
+    "missing_pattern": "group",
+    "parent": "relationship",
+    "range": "cell",
+    "repeat": "group",
+    "schema": "cell",
+    "shift": "temporal pattern",
+    "status": "record"
+  }
+}

@@ -71,3 +71,7 @@ The owner APPROVED P5 and P6. Preserve every eligible cancellation line for the 
 
 - **D020 Implemented by Codex under the M4 brief** — Generate an offline Plotly dashboard and two HTML reports from [reviewed evidence](REPORTING.md). The browser switches among validated populations. Rendered labels and presentation ratios retain the agreed denominator. Preserve the D019 operational ranking and a separate product comparison. No policy changes, API service or remote publication.
 - **D021 PROPOSED for owner review** — Accept the M4 package for the portfolio. Confirm whether the operational and product distinction, uncertainty and investigative checks are sufficiently clear. Approval of the provisional priority method does not constitute report sign-off.
+
+## 2026-12-16 | M4 review and M5 authorization
+
+**D021 APPROVED by the project owner.** Accept the M4 reporting package. Preserve the retail release, analytical policies and sources. Authorize M5 evaluation using separate controlled fixtures. No M6 work or publication.
