@@ -1,0 +1,25 @@
+# Operating rules for AI-Driven Analytics Engine
+
+## Start every session
+
+1. Read AGENTS.md, then [PROJECT_STATE.md](PROJECT_STATE.md), then [TASKS.md](TASKS.md).
+2. Identify the next authorized task. If none is authorized, stop and request direction.
+3. Load additional documentation only when relevant. Avoid unnecessary repository-wide scans.
+
+## During execution
+
+- Work incrementally within the authorized task. Do not implement unrelated features or silently change scope.
+- Request human approval before consequential decisions, including source selection, architecture adoption, data cleaning, external data sharing and paid APIs. Mark unapproved designs PROPOSED. Record the decision and its owner.
+- Preserve all original data unchanged. Keep credentials and confidential information out of version control, AI prompts, logs and published outputs. Review staged content because ignore rules alone cannot protect secrets.
+- Use real public data. Prefer deterministic SQL and Python for calculations. Use AI for planning, investigation and hypothesis generation. Verify AI suggestions independently and keep human approval distinct from AI work.
+- Never invent data, findings or test results. Distinguish association from causation and completed capabilities from plans.
+- Use English for all code, documentation and Git commits.
+- Test implemented functionality and record actual evidence. After two failed attempts at the same problem, stop, document both attempts and request human guidance.
+
+## End every task
+
+- Refresh [PROJECT_STATE.md](PROJECT_STATE.md) with current facts, blockers and the exact next action. Keep it concise. Move history to the logs.
+- Update [TASKS.md](TASKS.md) with status and authorization.
+- Append checks and outcomes to [TEST_RESULTS.md](docs/TEST_RESULTS.md) when tests ran and decisions to [DECISION_LOG.md](docs/DECISION_LOG.md) when decisions were made.
+- Update [AI_AUDIT_LOG.md](docs/AI_AUDIT_LOG.md) for relevant AI involvement and revise any other affected documentation.
+- Verify Git status and report remaining changes. A task is complete only after implementation, validation and documentation are complete.
