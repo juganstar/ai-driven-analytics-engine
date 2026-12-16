@@ -1,6 +1,6 @@
 # Architecture
 
-**Approved boundary (D008)** — Keep the reusable engine independent of case rules. Use Python, Pandas, DuckDB, OpenPyXL, Parquet and Pytest with Codex for supervised investigation. Defer Plotly and Streamlit until reporting. The workflow below describes the target.
+**Approved boundary (D008)** — Keep the reusable engine independent of case rules. Use Python, Pandas, DuckDB, OpenPyXL, Parquet and Pytest with Codex for supervised investigation. M4 uses Plotly offline. No Streamlit service is required.
 
 | Stage | Proposed approach | Review evidence |
 | --- | --- | --- |
@@ -52,9 +52,15 @@ The approved registry, stored fingerprints and validation functions are trusted,
 
 [Case adapter](../cases/business.py) verifies inputs and the approved plan fingerprint, opens the local catalog read-only and uses session-only tables and views. It maps A and the curated positive comparison population to measures and runs twelve rankings. [Independent validation](../cases/validate_business.py) reads Parquet fields, replays eligibility and compares sets, Decimal sums and rank positions without using the primary analytical SQL. The [release](business.json) has no customer or invoice IDs. Only the aggregate JSON is generated. The short narrative is maintained separately. No credentials, new infrastructure, cleaning changes or autonomous agent are required.
 
+## M4 · Aggregate reporting
+
+[Case adapter](../cases/publish.py) reads five JSON releases. It compares source and policy references, checks Q3 totals, before and after controls and scenario arithmetic, then verifies a SHA-256 digest of selected evidence. The digest binds the narrative to the reviewed release. It omits variable timings and local file metadata. It detects drift, without authenticating a reviewer. Changes require new reconciliation and review. A failed check leaves earlier exports on disk.
+
+[Components](../engine/reporting.py) accept trusted application markup and escaped text. Cards, proportional bars, tables, selectors and column series share [styles](../engine/report.css) and a [small client](../engine/report.js). Plotly is embedded in the dashboard. The renderer uses preformatted decimal labels and numerical coordinates. The browser only switches panels and draws the supplied series. No API, model, customer identifiers, invoices or row extracts travel with the dashboard. Reports link to repository evidence for review.
+
 ## Later decisions
 
 - **Implemented for this case** — Codex-assisted suggestions, human decisions recorded in Git and a pinned policy. A separate approval service is outside scope.
-- **PROPOSED** — Choose the business visualization and reporting format in M4. The M1 quality report is a diagnostic artifact.
+- **PROPOSED** — Retain the M4 offline format for future cases after the owner reviews this demonstration.
 
 See the [decision log](DECISION_LOG.md) for approval status.

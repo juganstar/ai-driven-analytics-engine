@@ -2,11 +2,51 @@
 
 A portfolio project exploring how a data analyst at a small or medium-sized company can automate repetitive analysis while retaining responsibility for data quality, interpretation and business recommendations.
 
-**Implemented through M3** — The reusable engine ingests Excel, profiles quality, prepares approved views and compares business investigation priorities. [Read the manager's preliminary brief](docs/BUSINESS_FINDINGS.md) for the first case, [Online Retail II](docs/DATASET_SELECTION.md). The [plan](docs/ANALYSIS_PLAN.md), [method](docs/BUSINESS_METHOD.md) and [validated aggregates](docs/business.json) explain how the proposed five differ from a simple value ranking.
+## Which five cases should operations investigate?
+
+A simulated UK retailer has five review slots. The [Online Retail II](docs/DATASET_SELECTION.md) workbook contains £131,157.38 of eligible cancellation-marked activity in Q3 2011. Only £50,707.97 falls in the provisional merchandise class. The largest code describes marketplace fees. Treating every marked line as a product problem could send the investigation to the wrong team.
+
+**Open locally** — Double-click [dashboard.html](reports/dashboard.html) in a browser with JavaScript enabled. The Plotly dashboard works offline without a server or source data. Use the population selector for the cards and monthly chart. Change the investigation mandate independently. Wide tables scroll horizontally on phones. Read the [executive brief](reports/executive.html) or [technical report](reports/technical.html) alongside it. Keep the repository layout for evidence links.
+
+**Preview on GitHub** — HTML files need a local browser. These captures show the actual offline dashboard.
+
+| [Complete activity and rankings](docs/figures/dashboard.png) | [Merchandise selection](docs/figures/products.png) |
+| --- | --- |
+| [Data quality and preservation](docs/figures/quality.png) | [Hypothetical exclusions](docs/figures/sensitivity.png) |
+
+![Supported merchandise compared with the full quarter](docs/figures/products.png)
+
+## What the evidence changes
+
+- **Operational review** — AMAZONFEE, M, D, 71477 and 22423 cover £80,566.65, or 61.43% of complete marked value. Finance can reconcile the first three. Operations can trace the last two. The amounts establish neither losses nor savings.
+- **Decision sensitivity** — Two same-day invoices account for 98.70% of 71477. The owner retained that targeted check. POST is the alternative if activity across dates matters more. Only two choices carry over to a merchandise-only review. See the [five cases and challenges](docs/BUSINESS_FINDINGS.md).
+- **Data quality** — Cell completeness of 97.103% masks 243,007 missing customer IDs. Excluding unidentified Q3 lines would reduce the KPI by 41.88%. A blanket repeat rule would suppress 11,812 more workbook positions than the evidence supports.
+
+## How the workflow runs
+
+```mermaid
+flowchart LR
+  A[Unchanged UCI workbook] --> B[Typed Parquet + source positions]
+  B --> C[Profile and investigate]
+  C --> D[Owner approval]
+  D --> E[Reversible DuckDB views]
+  E --> F[SQL analysis]
+  B --> G[Python Decimal replay]
+  G --> H{Reconcile}
+  F --> H
+  H -->|Match| I[Aggregate JSON]
+  I --> J[Offline dashboard + reports]
+  J --> K[Human review]
+  H -->|Difference| L[Withhold release]
+```
+
+The [analysis plan](docs/ANALYSIS_PLAN.md), [method](docs/BUSINESS_METHOD.md), [validated aggregates](docs/business.json) and [visualization rationale](docs/REPORTING.md) connect each decision to its calculation. The generic engine handles ingestion, profiling, approved projections, ranking and presentation. Case adapters define retail rules and interpretations.
 
 All 1,067,371 source lines remain available. See the [preparation report](docs/PREPARATION.md), [quality profile](docs/quality.md), [overlap investigation](docs/INVESTIGATION.md), [extended review](docs/EXTENDED_REVIEW.md) and [quality method](docs/QUALITY_METHOD.md).
 
-## Reproduce the profile and business views
+## Reproduce the workflow
+
+For **reporting only**, run the first two setup commands and then `.\.venv\Scripts\python.exe -m cases.publish` using the checked-in evidence. The report command overwrites the three HTML files. It stops on evidence drift. For a full local replay, use the whole sequence below.
 
 Run from the repository root in PowerShell with Python 3.12. The reference environment used Python 3.12.16 on Windows. The source command downloads the [UCI archive](https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip) if absent. Subsequent runs reuse and verify local originals.
 
@@ -20,6 +60,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m cases.curate --dry-run
 .\.venv\Scripts\python.exe -m cases.curate
 .\.venv\Scripts\python.exe -m cases.business
+.\.venv\Scripts\python.exe -m cases.publish
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
@@ -36,15 +77,16 @@ with duckdb.connect("data/derived/analytics.duckdb", read_only=True) as db:
     print(db.execute("SELECT count(*), sum(magnitude) FROM q3_all").fetchall())
 ```
 
-The primary view contains 2,158 eligible lines and £131,157.38 in cancellation-marked activity. Merchandise is a separate provisional interpretation. With the M2.3 catalog already present, run only `python -m cases.business` in the project environment to replay M3. It reads approved data and writes aggregate JSON after independent validation. The manager's brief is maintained separately. The owner approved D019 as a provisional prioritization rule.
+The primary view contains 2,158 eligible lines and £131,157.38 in cancellation-marked activity. Merchandise is a separate provisional interpretation. With the M2.3 catalog already present, run `python -m cases.business` to replay M3. It reads approved data and writes aggregate JSON after independent validation. Run `python -m cases.publish` to regenerate the reports.
 
 **Attribution** — Chen, D. (2012). [Online Retail II](https://doi.org/10.24432/C5CG6D). UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reports summarize the original workbook. No source records are distributed here.
 
-## Planned demonstration
+## Accountability
 
-Follow one business question from a real public source to a report a reviewer can reproduce. Preserve the original records, flag quality issues and let AI propose explanations. A human reviews proposed changes before cleaning. Deterministic calculations produce the metrics. A separate check tests the findings before the analyst signs off.
-
-The portfolio will show which work the analyst performed, which suggestions AI contributed, what reviewers rejected and how much effort the process took. Claims about time savings require a measured baseline.
+- **Implemented through M4** — Deterministic Python and SQL, independent replay, offline reporting and automated tests.
+- **AI-assisted** — Codex proposed investigations, alternatives and presentation choices, wrote code and interpreted verified outcomes. No model executes inside the workflow.
+- **Human-approved** — The owner selected the source, KPI and preparation policy and provisionally accepted the D019 priority rule. Report sign-off is pending. No independently authored human hypothesis has been provided.
+- **Planned** — Evaluation against a measured baseline requires authorization. Autonomous AI investigation remains a future possibility. Productivity savings have not been measured.
 
 ## Portfolio constraints
 

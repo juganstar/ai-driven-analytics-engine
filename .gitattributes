@@ -1,0 +1,5 @@
+# Offline Plotly bundle embedded in the generated release
+reports/dashboard.html -diff -text linguist-generated=true
+reports/executive.html text eol=lf
+reports/technical.html text eol=lf
+reports/*.html linguist-generated=true

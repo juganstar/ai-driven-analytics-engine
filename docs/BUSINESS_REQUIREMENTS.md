@@ -4,7 +4,9 @@ The intended user is an analyst at a small or medium-sized company. The analyst 
 
 ## Initial portfolio acceptance criteria
 
-M1 delivered the source manifest and [quality report](quality.md). M2.3 delivered [approved analytical populations](PREPARATION.md). M3 delivered [preliminary findings](BUSINESS_FINDINGS.md) with [KPI definitions](BUSINESS_METHOD.md). All eligible cancellation activity remains primary. Merchandise is a provisional subset. The owner approved the five-slot rule provisionally under D019. A human-authored prediction, visualization, AI effort baseline and sign-off remain outstanding.
+M1 delivered the source manifest and [quality report](quality.md). M2.3 delivered [approved analytical populations](PREPARATION.md). M3 delivered [findings](BUSINESS_FINDINGS.md) with [KPI definitions](BUSINESS_METHOD.md). All eligible cancellation activity remains primary. Merchandise is a provisional subset. The owner approved the five-slot rule provisionally under D019.
+
+M4 delivered the [offline dashboard](../reports/dashboard.html), [management brief](../reports/executive.html) and [technical record](../reports/technical.html). Reviewers can compare the full KPI and provisional classes, inspect the five operational and product priorities separately, and check the ranking, quality and hypothetical treatment evidence. See [visualization choices](REPORTING.md) and [validation](TEST_RESULTS.md). Human report sign-off, an independently human-authored prediction with a test and an AI effort baseline remain outstanding.
 
 | Requirement | Evidence for human review |
 | --- | --- |
@@ -59,4 +61,4 @@ Use the same code and date conventions throughout. Report undefined shares as un
 
 **Limits** — The KPI measures recorded activity. It cannot establish refunds, lost revenue, margin, cancellation probability, reasons or linkage to original purchases. A large value may reflect bulk transactions, high prices or high volume. The historical records cover one retailer. No causal inference or extrapolation to current performance is justified.
 
-**Complexity estimate** — Moderate, conditional on reliable workbook ingestion and interpretable codes. The [roadmap](../TASKS.md) allocates 22 human hours to M1–M5 after three planned setup and selection hours. Keep one quarter, one ranking and one chart. Forecasting, refund matching and automated corrective actions are outside this proposal.
+**Complexity estimate** — Moderate. The [roadmap](../TASKS.md) allocates 22 human hours to M1–M5 after three planned setup and selection hours. M4 extends the original single-chart proposal to linked views of the same historical quarter and supporting source controls. Forecasting, refund matching and automated corrective actions remain outside scope.

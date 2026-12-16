@@ -8,6 +8,8 @@
 
 ## During execution
 
+- For reporting, use the [visualization plan](docs/REPORTING.md). Render only reconciled aggregate evidence. Label filters, denominators, recommendations and hypothetical treatments. Check every monetary label, ranking, filter and source checksum. Inspect rendered views when possible. Withhold a changed release pending evidence review and keep AI interpretation separate from human sign-off.
+
 - For business analysis, follow [BUSINESS_METHOD.md](docs/BUSINESS_METHOD.md). Record the plan before querying, use approved populations and preserve the primary KPI. Challenge decision-driving aggregates through appropriate segmentation and explicit denominator checks. Test plausible alternatives and influential events. Independently validate amounts, rankings and membership. Distinguish the proposal from an owner decision.
 
 - Keep reusable analytics components independent of dataset-specific configuration and business rules. Retail cancellation analysis is the first demonstration only.
