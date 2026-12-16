@@ -1,6 +1,6 @@
 # Architecture
 
-**PROPOSED** — No implementation or technology choice has been approved. The design below is a candidate for one small, reproducible workflow.
+**Approved boundary (D008)** — Keep the reusable engine independent of case rules. Use Python, Pandas, DuckDB, OpenPyXL, Parquet and Pytest with Codex for supervised investigation. Defer Plotly and Streamlit until reporting. The workflow below describes the target.
 
 | Stage | Proposed approach | Review evidence |
 | --- | --- | --- |
@@ -13,7 +13,6 @@
 
 ## Open choices
 
-- **PROPOSED** — Local files and an embedded SQL engine. Assess data size and formats before selecting storage, engine and Python libraries.
 - **PROPOSED** — A manual AI review step with a versioned approval record. Decide the AI interface, safe inputs and approval format before use.
 - **PROPOSED** — A local repeatable run producing a static report. Decide the runner, environment pinning, visualization format and independent validation tolerances after defining the KPI.
 

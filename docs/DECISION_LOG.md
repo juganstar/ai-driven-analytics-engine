@@ -11,3 +11,20 @@ Use dated entries with status, owner, rationale and consequences. Preserve earli
 | D003 | PROPOSED by AI | Evaluate local files, embedded SQL and Python | Minimize setup. Source size, formats and reproducibility needs will guide selection |
 | D004 | PROPOSED by AI | Review AI suggestions manually and record cleaning approvals | Keep accountability visible. Interface and approval format remain open |
 | D005 | PROPOSED by AI | Use a repeatable local run, independent metric check and static report | Simplify review. Runner, validation tolerances and presentation format remain open |
+
+## 2026-12-16 · M0.2
+
+The project owner authorized research and a proposal only. The owner will decide both entries below.
+
+| ID | Status and owner | Proposal | Rationale and consequence |
+| --- | --- | --- | --- |
+| D006 | PROPOSED by AI | Select [UCI Online Retail II](DATASET_SELECTION.md) | Explicit attribution terms and scope for measurable review decisions outweigh workbook complexity. Confirm source structure and missingness in M1 if authorized |
+| D007 | PROPOSED by AI | Adopt the [Q3 2011 operations brief, KPI and acceptance tests](BUSINESS_REQUIREMENTS.md) | Prioritize up to five stock codes by gross cancellation-marked line value. Test sensitivity to individual invoices before recommending follow-up. No inference of losses |
+
+Neither entry authorizes download, implementation, cleaning or technology adoption.
+
+### Human review · 2026-12-16
+
+- **D006 APPROVED** by the project owner. Use the official UCI Online Retail II source.
+- **D007 APPROVED with conditions** by the project owner. Keep cancellation activity distinct from financial loss. Preserve originals, types and lineage. Treat statistical flags and repeated lines as observations pending review. No cleaning, imputation or removals in M1.
+- **D008 APPROVED** by the project owner. Separate reusable engine code from case logic permanently. Python, Pandas, DuckDB, OpenPyXL, Pytest, Parquet and Codex are approved for the initial stack, resolving D003. Defer Plotly and Streamlit to reporting. M1 ingestion and profiling are authorized after the M0.2 commit. M2 requires a new decision.

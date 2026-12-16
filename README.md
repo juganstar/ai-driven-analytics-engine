@@ -2,7 +2,7 @@
 
 A portfolio project exploring how a data analyst at a small or medium-sized company can automate repetitive analysis while retaining responsibility for data quality, interpretation and business recommendations.
 
-**Current scope** — M0.1 establishes project documentation and working rules. There is no runnable pipeline, selected dataset or analytical result yet.
+**Current scope** — The owner approved [UCI Online Retail II](docs/DATASET_SELECTION.md) and a review of cancellation-marked lines by stock code, subject to [methodological safeguards](docs/DECISION_LOG.md). M1 ingestion and profiling are next.
 
 ## Planned demonstration
 

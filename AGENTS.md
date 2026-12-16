@@ -8,6 +8,8 @@
 
 ## During execution
 
+- Keep reusable analytics components independent of dataset-specific configuration and business rules. Retail cancellation analysis is the first demonstration only.
+
 - Work incrementally within the authorized task. Do not implement unrelated features or silently change scope.
 - Request human approval before consequential decisions, including source selection, architecture adoption, data cleaning, external data sharing and paid APIs. Mark unapproved designs PROPOSED. Record the decision and its owner.
 - Preserve all original data unchanged. Keep credentials and confidential information out of version control, AI prompts, logs and published outputs. Review staged content because ignore rules alone cannot protect secrets.

@@ -1,9 +1,9 @@
 # Current project state
 
-**M0.1 complete** — Documentation and Git ignore rules are in place. No dataset, runtime dependencies, pipeline or remote repository has been added.
+**M0.2 complete** — Owner approved UCI Online Retail II and the conditional Q3 2011 cancellation activity brief. See [D006–D008](docs/DECISION_LOG.md).
 
-**Scope** — One public-data business case within roughly 25 hours of human involvement. Architecture remains PROPOSED.
+**Scope** — One public-data demonstration within roughly 25 hours of human involvement. Keep the engine reusable.
 
-**Blockers** — None for M0.1. Further work awaits human authorization.
+**Open checks** — UCI missingness metadata conflicts. Workbook layout, actual fields, coverage and sign conventions remain unverified. No blocker to proposal review.
 
-**Next action** — The human project owner authorizes M0.2 to compare public dataset candidates and propose one business question, decision and primary metric before any download. See [TASKS.md](TASKS.md).
+**Next action** — After committing M0.2, begin authorized M1 setup, acquisition and profiling. Stop before cleaning.
