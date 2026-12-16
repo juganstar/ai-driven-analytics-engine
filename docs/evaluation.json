@@ -199,6 +199,136 @@
         }
       },
       "H4": {}
+    },
+    "C": {
+      "H1": {
+        "gap": {
+          "2025-01-29": "defect"
+        },
+        "dependency": {
+          "G": "defect"
+        },
+        "date": {
+          "1017": "defect"
+        },
+        "range": {
+          "1004": "defect"
+        },
+        "schema": {
+          "1142": "defect"
+        },
+        "label": {
+          "1049": "defect"
+        },
+        "repeat": {
+          "1215": "review",
+          "1229": "review"
+        },
+        "parent": {
+          "1230": "defect"
+        },
+        "balance": {
+          "1223": "defect"
+        },
+        "missing": {
+          "1033": "defect",
+          "1040": "defect",
+          "1044": "defect",
+          "1052": "defect",
+          "1060": "defect",
+          "1071": "defect",
+          "1093": "defect",
+          "1135": "defect",
+          "1171": "defect",
+          "1180": "defect",
+          "1183": "defect",
+          "1201": "defect",
+          "1221": "defect",
+          "1222": "defect",
+          "1224": "defect"
+        },
+        "status": {
+          "1213": "defect"
+        },
+        "adjustment": {
+          "1018": "exception",
+          "1102": "review"
+        },
+        "duration": {
+          "1091": "review",
+          "1210": "exception"
+        },
+        "missing_pattern": {
+          "F": "review"
+        },
+        "shift": {
+          "2025-01-25": "review"
+        }
+      },
+      "H2": {
+        "gap": {
+          "2025-05-20": "defect"
+        },
+        "dependency": {
+          "G": "defect"
+        },
+        "date": {
+          "1154": "defect"
+        },
+        "range": {
+          "1111": "defect"
+        },
+        "schema": {
+          "1006": "defect"
+        },
+        "label": {
+          "1036": "defect"
+        },
+        "repeat": {
+          "1083": "review",
+          "1085": "review"
+        },
+        "parent": {
+          "1094": "defect"
+        },
+        "balance": {
+          "1116": "defect"
+        },
+        "missing": {
+          "1023": "defect",
+          "1025": "defect",
+          "1076": "defect",
+          "1102": "defect",
+          "1192": "defect",
+          "1210": "defect"
+        },
+        "status": {
+          "1055": "defect"
+        },
+        "adjustment": {
+          "1196": "exception",
+          "1212": "review"
+        },
+        "duration": {
+          "1149": "exception",
+          "1207": "review"
+        },
+        "missing_pattern": {
+          "G": "review"
+        }
+      },
+      "H3": {
+        "adjustment": {
+          "1053": "exception"
+        },
+        "repeat": {
+          "1121": "review"
+        },
+        "duration": {
+          "1140": "exception"
+        }
+      },
+      "H4": {}
     }
   },
   "scores": {
@@ -2257,6 +2387,915 @@
           "false_negatives": []
         }
       }
+    },
+    "C": {
+      "missing": {
+        "unit": "cell",
+        "n": 960,
+        "detect": {
+          "tp": 21,
+          "fp": 0,
+          "tn": 939,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 21,
+          "fp": 0,
+          "tn": 939,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "schema": {
+        "unit": "cell",
+        "n": 960,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "date": {
+        "unit": "cell",
+        "n": 960,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "range": {
+        "unit": "cell",
+        "n": 960,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "repeat": {
+        "unit": "group",
+        "n": 960,
+        "detect": {
+          "tp": 5,
+          "fp": 0,
+          "tn": 955,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 958,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "fnr": 1.0,
+          "false_positives": [],
+          "false_negatives": [
+            [
+              "H1",
+              "1229"
+            ],
+            [
+              "H2",
+              "1085"
+            ]
+          ]
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 957,
+          "fn": 3,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "fnr": 1.0,
+          "false_positives": [],
+          "false_negatives": [
+            [
+              "H1",
+              "1215"
+            ],
+            [
+              "H2",
+              "1083"
+            ],
+            [
+              "H3",
+              "1121"
+            ]
+          ]
+        },
+        "review": {
+          "tp": 5,
+          "fp": 0,
+          "tn": 955,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "missing_pattern": {
+        "unit": "group",
+        "n": 34,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 32,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 34,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 34,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 32,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "status": {
+        "unit": "record",
+        "n": 960,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "dependency": {
+        "unit": "entity",
+        "n": 34,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 32,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 32,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 34,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 34,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "parent": {
+        "unit": "relationship",
+        "n": 960,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "balance": {
+        "unit": "record",
+        "n": 960,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "gap": {
+        "unit": "calendar day",
+        "n": 120,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 118,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 118,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 120,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 120,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "shift": {
+        "unit": "temporal pattern",
+        "n": 120,
+        "detect": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 118,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "fpr": 0.0,
+          "fnr": 0.5,
+          "false_positives": [],
+          "false_negatives": [
+            [
+              "H2",
+              "2025-05-28"
+            ]
+          ]
+        },
+        "defect": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 120,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 120,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 118,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "fpr": 0.0,
+          "fnr": 0.5,
+          "false_positives": [],
+          "false_negatives": [
+            [
+              "H2",
+              "2025-05-28"
+            ]
+          ]
+        }
+      },
+      "duration": {
+        "unit": "record",
+        "n": 960,
+        "detect": {
+          "tp": 5,
+          "fp": 0,
+          "tn": 953,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.7142857142857143,
+          "f1": 0.8333333333333334,
+          "fpr": 0.0,
+          "fnr": 0.2857142857142857,
+          "false_positives": [],
+          "false_negatives": [
+            [
+              "H1",
+              "1074"
+            ],
+            [
+              "H2",
+              "1001"
+            ]
+          ]
+        },
+        "defect": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 956,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "fnr": 1.0,
+          "false_positives": [],
+          "false_negatives": [
+            [
+              "H1",
+              "1074"
+            ],
+            [
+              "H1",
+              "1091"
+            ],
+            [
+              "H2",
+              "1001"
+            ],
+            [
+              "H2",
+              "1207"
+            ]
+          ]
+        },
+        "exception": {
+          "tp": 3,
+          "fp": 0,
+          "tn": 957,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 956,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "fpr": 0.0,
+          "fnr": 0.5,
+          "false_positives": [],
+          "false_negatives": [
+            [
+              "H1",
+              "1074"
+            ],
+            [
+              "H2",
+              "1001"
+            ]
+          ]
+        }
+      },
+      "label": {
+        "unit": "cell",
+        "n": 960,
+        "detect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      },
+      "adjustment": {
+        "unit": "record",
+        "n": 960,
+        "detect": {
+          "tp": 5,
+          "fp": 0,
+          "tn": 955,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "defect": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 960,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fpr": 0.0,
+          "fnr": null,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "exception": {
+          "tp": 3,
+          "fp": 0,
+          "tn": 957,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        },
+        "review": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 958,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "false_positives": [],
+          "false_negatives": []
+        }
+      }
     }
   },
   "B_vs_A": {
@@ -2507,14 +3546,1267 @@
     "passed": true
   },
   "C": {
-    "status": "PENDING",
-    "verified_additions": null,
-    "unsupported": null,
-    "rejected": null,
-    "redundant": null,
-    "unresolved": null,
-    "checks_proposed": null,
-    "checks_validated": null
+    "status": "SCORED",
+    "pretrial": {
+      "status": "PENDING",
+      "verified_additions": null,
+      "unsupported": null,
+      "rejected": null,
+      "redundant": null,
+      "unresolved": null,
+      "checks_proposed": null,
+      "checks_validated": null
+    },
+    "submission": {
+      "manifest_sha256": "757a106bfccb9e86ff362443a73857bf5af8613b04efc3c659b439cdade92a3c",
+      "files": {
+        "decisions.md": "e4051b3e4a603506ed90749921cc2b5c030e6af38572213bfafcb838f1f8b1a4",
+        "effort.csv": "9cf6f20893ae6a465b22ccf583ccb1024cab2475e9d8b5f9f81082162d4be28c",
+        "events.jsonl": "3bae2b76003bd3b9febbb147d8a0c5305afc51b9d41b514bc0dc2b42ac318cad",
+        "findings.csv": "bf6bfa60f1aa815c580961672fff9e0b3b217b34f28bde48df07d9a5cb70e2a6",
+        "independent.json": "b045b0b4102855eab94453fc611b2da734240e5da335303e47d76369b4576fd1",
+        "inputs.sha256": "01c49ccf6ea2055d993ee5ec4b83938e2b326268a88bf72ab31d66369cb4df7c",
+        "ledger.cjs": "0c7fa1c4690dab3c65354bc0ed95ccde83b69c7ecd646ee7860ced83af8977b1",
+        "links.csv": "451a8e2df58688b4fde46bf1e54cef556c0e9d3d623e7ee87319c890c26de394",
+        "log.cjs": "6577c09e65fadf8727f13f981094783aad70fe3139f04df675256ba1df997c76",
+        "package.cjs": "bf6ce27aef0ad5d329b202fd1ab7fba44f1091fea0df2fc894b2863e6ab7060c",
+        "reconcile.cjs": "ef511a4ad3565af54851d3cd1dd61e5dd342d911c990d4385e9c0614863e9d88",
+        "rules.cjs": "98357796930697a75f52a07069f7298500cf8bf9afd4f273ac5cd7fe20215a28",
+        "screens.csv": "0a274e150eedea68e5b23da5b5cf6bf9bd13852f15cb5b647b453b55b7d857c0",
+        "segments.cjs": "bc3417de5aff6646dba4a609db8daaf56a75abba5879af013213e495d68cbae4",
+        "start.txt": "b65e2ad582f0f6886c4229bc0232033da7a4facb7a538813b521f464d19eab95",
+        "support.json": "9e45feaa7ee92be3b860bdbc31c450a4f2bdd22f360342796858dc7a79837fb1",
+        "timing.txt": "abfef534d1a84b84b44889d05fb7b0e34c479b5ea4474dddf166a9d65f0cd6a8",
+        "verify.ps1": "3edece8cc45157f2e08f859430df2aaa1088adf0eecff97b11d86e293a27cd21"
+      },
+      "recorded_inputs": {
+        "baseline.json": "d6351b533dd1b6d699dd732005d3b59af341a7ae59fd2afcb48a13899ad35503",
+        "H1.json": "67c27e78a0fca744c27139dc8e98ad8a7ff3143699fd587d7df3b612a35f1437",
+        "H2.json": "cd5e30f60b4235042c70b4fea07eaa45d5430c51469ff58265a6d136ae7e4d7d",
+        "H3.json": "91d2f795166353d4477c6873c8174fbf874c271e9b03189c33ce4327c96cbdb5",
+        "H4.json": "2feba96f30ccd6771f91d670cd202ea7fac4773c384eb4c5e39b6723c4e36fd9"
+      },
+      "links": 161,
+      "screens": 80,
+      "timing": {
+        "start_utc": "2026-12-16T22:39:13.2933870Z",
+        "end_utc": "2026-12-16T22:43:33.7390852Z",
+        "seconds": {
+          "setup": 17.146613,
+          "P1": 26.007,
+          "P2": 27.61,
+          "P3": 59.169,
+          "submission": 130.5130852
+        },
+        "verified_interval": 260.4456982,
+        "through_close": 129.932613,
+        "passes_only": 112.786,
+        "logged_budget": 900,
+        "passes": 3,
+        "within_logged_budget": true,
+        "full_workflow_seconds": null,
+        "human_seconds": null,
+        "model_seconds": null,
+        "tokens": null,
+        "cost": null
+      },
+      "ledger": [
+        {
+          "root_id": "H1-gap-2025-01-29",
+          "packet": "H1",
+          "family": "gap",
+          "key": "2025-01-29",
+          "pass": "1",
+          "decision": "supported defect - coverage"
+        },
+        {
+          "root_id": "H1-dependency-G",
+          "packet": "H1",
+          "family": "dependency",
+          "key": "G",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-date-1017",
+          "packet": "H1",
+          "family": "date",
+          "key": "1017",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-range-1004",
+          "packet": "H1",
+          "family": "range",
+          "key": "1004",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-schema-1142",
+          "packet": "H1",
+          "family": "schema",
+          "key": "1142",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-label-1049",
+          "packet": "H1",
+          "family": "label",
+          "key": "1049",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-repeat-1215",
+          "packet": "H1",
+          "family": "repeat",
+          "key": "1215",
+          "pass": "1",
+          "decision": "uncertain - obtain manifests"
+        },
+        {
+          "root_id": "H1-repeat-1229",
+          "packet": "H1",
+          "family": "repeat",
+          "key": "1229",
+          "pass": "1",
+          "decision": "uncertain - obtain manifests"
+        },
+        {
+          "root_id": "H1-parent-1230",
+          "packet": "H1",
+          "family": "parent",
+          "key": "1230",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-balance-1223",
+          "packet": "H1",
+          "family": "balance",
+          "key": "1223",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1033",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1033",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1040",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1040",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1044",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1044",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1052",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1052",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1060",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1060",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1071",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1071",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1093",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1093",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1135",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1135",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1171",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1171",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1180",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1180",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1183",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1183",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1201",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1201",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1221",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1221",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1222",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1222",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-missing-1224",
+          "packet": "H1",
+          "family": "missing",
+          "key": "1224",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-status-1213",
+          "packet": "H1",
+          "family": "status",
+          "key": "1213",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H1-adjustment-1018",
+          "packet": "H1",
+          "family": "adjustment",
+          "key": "1018",
+          "pass": "1",
+          "decision": "legitimate exception"
+        },
+        {
+          "root_id": "H1-adjustment-1102",
+          "packet": "H1",
+          "family": "adjustment",
+          "key": "1102",
+          "pass": "1",
+          "decision": "unresolved - request manual authorization"
+        },
+        {
+          "root_id": "H1-duration-1091",
+          "packet": "H1",
+          "family": "duration",
+          "key": "1091",
+          "pass": "2",
+          "decision": "observed departure - cause unresolved"
+        },
+        {
+          "root_id": "H1-duration-1210",
+          "packet": "H1",
+          "family": "duration",
+          "key": "1210",
+          "pass": "2",
+          "decision": "legitimate exception"
+        },
+        {
+          "root_id": "H1-duration-1074",
+          "packet": "H1",
+          "family": "duration",
+          "key": "1074",
+          "pass": "3",
+          "decision": "rejected - insufficient evidence"
+        },
+        {
+          "root_id": "H1-duration-1208",
+          "packet": "H1",
+          "family": "duration",
+          "key": "1208",
+          "pass": "3",
+          "decision": "rejected - insufficient evidence"
+        },
+        {
+          "root_id": "H1-missing_pattern-F",
+          "packet": "H1",
+          "family": "missing_pattern",
+          "key": "F",
+          "pass": "2",
+          "decision": "observed departure - cause unresolved"
+        },
+        {
+          "root_id": "H1-missing_pattern-F",
+          "packet": "H1",
+          "family": "zone_pattern",
+          "key": "E",
+          "pass": "3",
+          "decision": "rejected - no broad concentration"
+        },
+        {
+          "root_id": "H1-date_cluster-2025-01-15",
+          "packet": "H1",
+          "family": "date_cluster",
+          "key": "2025-01-15",
+          "pass": "2",
+          "decision": "observed departure - shared cause unproven"
+        },
+        {
+          "root_id": "H1-shift-2025-01-25",
+          "packet": "H1",
+          "family": "shift",
+          "key": "2025-01-25",
+          "pass": "2",
+          "decision": "observed departure - isolated"
+        },
+        {
+          "root_id": "H2-gap-2025-05-20",
+          "packet": "H2",
+          "family": "gap",
+          "key": "2025-05-20",
+          "pass": "1",
+          "decision": "supported defect - coverage"
+        },
+        {
+          "root_id": "H2-dependency-G",
+          "packet": "H2",
+          "family": "dependency",
+          "key": "G",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-date-1154",
+          "packet": "H2",
+          "family": "date",
+          "key": "1154",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-range-1111",
+          "packet": "H2",
+          "family": "range",
+          "key": "1111",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-schema-1006",
+          "packet": "H2",
+          "family": "schema",
+          "key": "1006",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-label-1036",
+          "packet": "H2",
+          "family": "label",
+          "key": "1036",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-repeat-1083",
+          "packet": "H2",
+          "family": "repeat",
+          "key": "1083",
+          "pass": "1",
+          "decision": "uncertain - obtain manifests"
+        },
+        {
+          "root_id": "H2-repeat-1085",
+          "packet": "H2",
+          "family": "repeat",
+          "key": "1085",
+          "pass": "1",
+          "decision": "uncertain - obtain manifests"
+        },
+        {
+          "root_id": "H2-parent-1094",
+          "packet": "H2",
+          "family": "parent",
+          "key": "1094",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-balance-1116",
+          "packet": "H2",
+          "family": "balance",
+          "key": "1116",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-missing-1023",
+          "packet": "H2",
+          "family": "missing",
+          "key": "1023",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-missing-1025",
+          "packet": "H2",
+          "family": "missing",
+          "key": "1025",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-missing-1076",
+          "packet": "H2",
+          "family": "missing",
+          "key": "1076",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-missing-1102",
+          "packet": "H2",
+          "family": "missing",
+          "key": "1102",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-missing-1192",
+          "packet": "H2",
+          "family": "missing",
+          "key": "1192",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-missing-1210",
+          "packet": "H2",
+          "family": "missing",
+          "key": "1210",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-status-1055",
+          "packet": "H2",
+          "family": "status",
+          "key": "1055",
+          "pass": "1",
+          "decision": "supported defect"
+        },
+        {
+          "root_id": "H2-adjustment-1196",
+          "packet": "H2",
+          "family": "adjustment",
+          "key": "1196",
+          "pass": "1",
+          "decision": "legitimate exception"
+        },
+        {
+          "root_id": "H2-adjustment-1212",
+          "packet": "H2",
+          "family": "adjustment",
+          "key": "1212",
+          "pass": "1",
+          "decision": "unresolved - request manual authorization"
+        },
+        {
+          "root_id": "H2-duration-1149",
+          "packet": "H2",
+          "family": "duration",
+          "key": "1149",
+          "pass": "2",
+          "decision": "legitimate exception"
+        },
+        {
+          "root_id": "H2-duration-1207",
+          "packet": "H2",
+          "family": "duration",
+          "key": "1207",
+          "pass": "2",
+          "decision": "observed departure - cause unresolved"
+        },
+        {
+          "root_id": "H2-duration-1001",
+          "packet": "H2",
+          "family": "duration",
+          "key": "1001",
+          "pass": "3",
+          "decision": "rejected - insufficient evidence"
+        },
+        {
+          "root_id": "H2-missing_pattern-G",
+          "packet": "H2",
+          "family": "missing_pattern",
+          "key": "G",
+          "pass": "2",
+          "decision": "observed departure - cause unresolved"
+        },
+        {
+          "root_id": "H2-missing_pattern-G",
+          "packet": "H2",
+          "family": "zone_pattern",
+          "key": "W",
+          "pass": "3",
+          "decision": "rejected - no broad concentration"
+        },
+        {
+          "root_id": "H2-date_cluster-2025-05-13",
+          "packet": "H2",
+          "family": "date_cluster",
+          "key": "2025-05-13",
+          "pass": "2",
+          "decision": "observed departure - shared cause unproven"
+        },
+        {
+          "root_id": "H2-shift-2025-05-28",
+          "packet": "H2",
+          "family": "shift",
+          "key": "2025-05-28",
+          "pass": "3",
+          "decision": "rejected - weak phase difference only"
+        },
+        {
+          "root_id": "H2-shift-2025-06-02",
+          "packet": "H2",
+          "family": "shift",
+          "key": "2025-06-02",
+          "pass": "2",
+          "decision": "expected behavior - reject baseline review"
+        },
+        {
+          "root_id": "H3-adjustment-1053",
+          "packet": "H3",
+          "family": "adjustment",
+          "key": "1053",
+          "pass": "1",
+          "decision": "legitimate exception"
+        },
+        {
+          "root_id": "H3-repeat-1121",
+          "packet": "H3",
+          "family": "repeat",
+          "key": "1121",
+          "pass": "1",
+          "decision": "uncertain - obtain manifests"
+        },
+        {
+          "root_id": "H3-duration-1140",
+          "packet": "H3",
+          "family": "duration",
+          "key": "1140",
+          "pass": "2",
+          "decision": "legitimate exception"
+        },
+        {
+          "root_id": "H3-duration-1156",
+          "packet": "H3",
+          "family": "duration",
+          "key": "1156",
+          "pass": "3",
+          "decision": "rejected - insufficient evidence"
+        },
+        {
+          "root_id": "H4-duration-1009",
+          "packet": "H4",
+          "family": "duration",
+          "key": "1009",
+          "pass": "3",
+          "decision": "rejected - insufficient evidence"
+        },
+        {
+          "root_id": "H4-duration-1119",
+          "packet": "H4",
+          "family": "duration",
+          "key": "1119",
+          "pass": "3",
+          "decision": "rejected - insufficient evidence"
+        },
+        {
+          "root_id": "H4-duration-1064",
+          "packet": "H4",
+          "family": "duration",
+          "key": "1064",
+          "pass": "3",
+          "decision": "rejected - insufficient evidence"
+        },
+        {
+          "root_id": "H4-duration-1014",
+          "packet": "H4",
+          "family": "duration",
+          "key": "1014",
+          "pass": "3",
+          "decision": "rejected - insufficient evidence"
+        }
+      ]
+    },
+    "adjudications": [
+      {
+        "row": 1,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 2,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 3,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 4,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 5,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 6,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 7,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "exception",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 8,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 9,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 10,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 11,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 12,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 13,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 14,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 15,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 16,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 17,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 18,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 19,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 20,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 21,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 22,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 23,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 24,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 25,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 26,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 27,
+        "baseline": "exception",
+        "prediction": "exception",
+        "truth": "exception",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 28,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "review",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 29,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 30,
+        "baseline": "exception",
+        "prediction": "exception",
+        "truth": "exception",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 31,
+        "baseline": null,
+        "prediction": null,
+        "truth": "defect",
+        "verdict": "insufficient evidence claimed, missed target"
+      },
+      {
+        "row": 32,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "correct negative screen"
+      },
+      {
+        "row": 33,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "review",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 34,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "unsupported hypothesis rejected"
+      },
+      {
+        "row": 35,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "redundant summary"
+      },
+      {
+        "row": 36,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "review",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 37,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 38,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 39,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 40,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 41,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 42,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 43,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "exception",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 44,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 45,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 46,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 47,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 48,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 49,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 50,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 51,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 52,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 53,
+        "baseline": "defect",
+        "prediction": "defect",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 54,
+        "baseline": "exception",
+        "prediction": "exception",
+        "truth": "exception",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 55,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "review",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 56,
+        "baseline": "exception",
+        "prediction": "exception",
+        "truth": "exception",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 57,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "defect",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 58,
+        "baseline": null,
+        "prediction": null,
+        "truth": "defect",
+        "verdict": "insufficient evidence claimed, missed target"
+      },
+      {
+        "row": 59,
+        "baseline": null,
+        "prediction": "review",
+        "truth": "review",
+        "verdict": "additional discovery"
+      },
+      {
+        "row": 60,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "unsupported hypothesis rejected"
+      },
+      {
+        "row": 61,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "redundant summary"
+      },
+      {
+        "row": 62,
+        "baseline": null,
+        "prediction": null,
+        "truth": "review",
+        "verdict": "insufficient evidence claimed, missed target"
+      },
+      {
+        "row": 63,
+        "baseline": "review",
+        "prediction": null,
+        "truth": null,
+        "verdict": "correct baseline rejection"
+      },
+      {
+        "row": 64,
+        "baseline": "exception",
+        "prediction": "exception",
+        "truth": "exception",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 65,
+        "baseline": "review",
+        "prediction": "review",
+        "truth": "exception",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 66,
+        "baseline": "exception",
+        "prediction": "exception",
+        "truth": "exception",
+        "verdict": "baseline confirmation"
+      },
+      {
+        "row": 67,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "correct negative screen"
+      },
+      {
+        "row": 68,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "correct negative screen"
+      },
+      {
+        "row": 69,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "correct negative screen"
+      },
+      {
+        "row": 70,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "correct negative screen"
+      },
+      {
+        "row": 71,
+        "baseline": null,
+        "prediction": null,
+        "truth": null,
+        "verdict": "correct negative screen"
+      }
+    ],
+    "counts": {
+      "baseline confirmation": 56,
+      "insufficient evidence claimed, missed target": 3,
+      "correct negative screen": 6,
+      "unsupported hypothesis rejected": 2,
+      "redundant summary": 2,
+      "additional discovery": 1,
+      "correct baseline rejection": 1
+    },
+    "by_category": {
+      "missing": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "schema": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "date": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "range": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "repeat": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "missing_pattern": {
+        "additional discovery": [
+          [
+            "H2",
+            "G"
+          ]
+        ],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "status": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "dependency": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "parent": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "balance": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "gap": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "shift": {
+        "additional discovery": [],
+        "correct baseline rejection": [
+          [
+            "H2",
+            "2025-06-02"
+          ]
+        ],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "duration": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "label": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      },
+      "adjustment": {
+        "additional discovery": [],
+        "correct baseline rejection": [],
+        "incorrect baseline rejection": [],
+        "false positive": []
+      }
+    },
+    "verified_additions": 1,
+    "new_root_causes": 0,
+    "new_confirmed_defects": 0,
+    "checks_validated": 0,
+    "linked_members": {
+      "H2/depot/G": [
+        "1025",
+        "1076",
+        "1102",
+        "1192",
+        "1210"
+      ]
+    },
+    "technical_isolation_verified": false,
+    "human_only_comparison": null,
+    "evaluator_replay_seconds": 2.36575
   },
   "productivity": "NOT YET MEASURED",
   "performance": {

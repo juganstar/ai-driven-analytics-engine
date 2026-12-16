@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="776" viewBox="0 0 1020 776" role="img">
+<title>Detection F1 by category for the three trial arms</title>
+<rect width="1020" height="776" rx="16" fill="#f3f7f8"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#16364b">
+<text x="26" y="40" font-weight="700" font-size="26">Where did the assisted review change detection?</text>
+<text x="26" y="69" font-size="16">Detection F1 by category · 0–100% · Four synthetic packets · Highlights show changes from B to C</text>
+<text x="253" y="113" font-weight="700">A   Basic</text>
+<text x="499" y="113" font-weight="700">B   Advanced</text>
+<text x="745" y="113" font-weight="700">C   Assisted review</text>
+<text x="26" y="149" font-size="16">Missing contacts</text>
+<rect x="253" y="136" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="136" width="141.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="149" font-size="15">100.00%</text>
+<rect x="499" y="136" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="136" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="149" font-size="15">100.00%</text>
+<rect x="745" y="136" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="136" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="149" font-size="15">100.00%</text>
+<text x="26" y="186" font-size="16">Invalid types</text>
+<rect x="253" y="173" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="173" width="141.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="186" font-size="15">100.00%</text>
+<rect x="499" y="173" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="173" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="186" font-size="15">100.00%</text>
+<rect x="745" y="173" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="173" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="186" font-size="15">100.00%</text>
+<text x="26" y="223" font-size="16">Invalid dates</text>
+<rect x="253" y="210" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="210" width="141.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="223" font-size="15">100.00%</text>
+<rect x="499" y="210" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="210" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="223" font-size="15">100.00%</text>
+<rect x="745" y="210" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="210" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="223" font-size="15">100.00%</text>
+<text x="26" y="260" font-size="16">Range breaches</text>
+<rect x="253" y="247" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="247" width="141.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="260" font-size="15">100.00%</text>
+<rect x="499" y="247" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="247" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="260" font-size="15">100.00%</text>
+<rect x="745" y="247" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="247" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="260" font-size="15">100.00%</text>
+<text x="26" y="297" font-size="16">Repeated groups</text>
+<rect x="253" y="284" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="284" width="141.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="297" font-size="15">100.00%</text>
+<rect x="499" y="284" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="284" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="297" font-size="15">100.00%</text>
+<rect x="745" y="284" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="284" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="297" font-size="15">100.00%</text>
+<rect x="14" y="311" width="990" height="34" rx="6" fill="#cdece5"/>
+<text x="26" y="334" font-size="16">Segmented gaps</text>
+<rect x="253" y="321" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="321" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="334" font-size="15">0.00%</text>
+<rect x="499" y="321" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="321" width="94.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="334" font-size="15">66.67%</text>
+<rect x="745" y="321" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="321" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="334" font-size="15">100.00%</text>
+<text x="26" y="371" font-size="16">Status conflicts</text>
+<rect x="253" y="358" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="358" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="371" font-size="15">0.00%</text>
+<rect x="499" y="358" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="358" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="371" font-size="15">100.00%</text>
+<rect x="745" y="358" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="358" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="371" font-size="15">100.00%</text>
+<text x="26" y="408" font-size="16">Zone dependencies</text>
+<rect x="253" y="395" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="395" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="408" font-size="15">0.00%</text>
+<rect x="499" y="395" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="395" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="408" font-size="15">100.00%</text>
+<rect x="745" y="395" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="395" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="408" font-size="15">100.00%</text>
+<text x="26" y="445" font-size="16">Missing parents</text>
+<rect x="253" y="432" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="432" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="445" font-size="15">0.00%</text>
+<rect x="499" y="432" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="432" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="445" font-size="15">100.00%</text>
+<rect x="745" y="432" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="432" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="445" font-size="15">100.00%</text>
+<text x="26" y="482" font-size="16">Fee mismatches</text>
+<rect x="253" y="469" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="469" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="482" font-size="15">0.00%</text>
+<rect x="499" y="469" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="469" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="482" font-size="15">100.00%</text>
+<rect x="745" y="469" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="469" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="482" font-size="15">100.00%</text>
+<text x="26" y="519" font-size="16">Feed gaps</text>
+<rect x="253" y="506" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="506" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="519" font-size="15">0.00%</text>
+<rect x="499" y="506" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="506" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="519" font-size="15">100.00%</text>
+<rect x="745" y="506" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="506" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="519" font-size="15">100.00%</text>
+<rect x="14" y="533" width="990" height="34" rx="6" fill="#cdece5"/>
+<text x="26" y="556" font-size="16">Distribution shifts</text>
+<rect x="253" y="543" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="543" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="556" font-size="15">0.00%</text>
+<rect x="499" y="543" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="543" width="70.500" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="556" font-size="15">50.00%</text>
+<rect x="745" y="543" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="543" width="94.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="556" font-size="15">66.67%</text>
+<text x="26" y="593" font-size="16">Unusual durations</text>
+<rect x="253" y="580" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="580" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="593" font-size="15">0.00%</text>
+<rect x="499" y="580" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="580" width="117.500" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="593" font-size="15">83.33%</text>
+<rect x="745" y="580" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="580" width="117.500" height="14" rx="3" fill="#007669"/>
+<text x="896" y="593" font-size="15">83.33%</text>
+<text x="26" y="630" font-size="16">Service labels</text>
+<rect x="253" y="617" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="617" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="630" font-size="15">0.00%</text>
+<rect x="499" y="617" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="617" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="630" font-size="15">100.00%</text>
+<rect x="745" y="617" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="617" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="630" font-size="15">100.00%</text>
+<text x="26" y="667" font-size="16">Manual entries</text>
+<rect x="253" y="654" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="253" y="654" width="0.000" height="14" rx="3" fill="#7b90a3"/>
+<text x="404" y="667" font-size="15">0.00%</text>
+<rect x="499" y="654" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="499" y="654" width="141.000" height="14" rx="3" fill="#426eab"/>
+<text x="650" y="667" font-size="15">100.00%</text>
+<rect x="745" y="654" width="141" height="14" rx="3" fill="#dee6eb"/>
+<rect x="745" y="654" width="141.000" height="14" rx="3" fill="#007669"/>
+<text x="896" y="667" font-size="15">100.00%</text>
+<text x="26" y="718" font-size="16" font-weight="600">One more depot pattern found. One false shift alert removed. Three targets still missed.</text>
+<text x="26" y="746" font-size="15">A zero score can reflect an absent check. A detected repeat still needs evidence to establish a defect.</text>
+</g></svg>

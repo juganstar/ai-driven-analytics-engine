@@ -80,3 +80,8 @@ The owner APPROVED P5 and P6. Preserve every eligible cancellation line for the 
 
 - **D022 Implemented by Codex under the M5 request** — Freeze benchmark v1 at `ec90c6c` before held evaluation. Keep A, B and future C distinct. Score finite category-specific universes, separate detection from classification and review, preserve all original results and publish observed failures. Use synthetic-only tests for preparation and scaling.
 - **D023 PROPOSED for owner review** — Accept the deterministic M5 results and limitations. Decide separately whether to authorize a fresh supervised discovery trial and a matched manual comparison. Confirm the evaluator, participants, isolation, resource limits and scoring process first. The current agent has seen the answers. No approval assumed for M6, paid services or publication.
+
+## 2026-12-16 | M5.2
+
+- **D023 scope clarification from the owner** — The owner confirmed authorization and completion of the separate assisted trial and requested evaluation. No sign-off on a matched manual comparison or all M5 results is inferred.
+- **D024 PROPOSED for owner review** — Accept the [single-trial adjudication](TRIAL_EVALUATION.md). Count one additional depot pattern and one removed false alert. Preserve three misses, zero new confirmed causes and unmeasured productivity. Decide separately whether to authorize a fresh, preregistered replication with masked adjudication and matched manual work. No threshold change, new detector, M6 or publication.

@@ -14,6 +14,7 @@ from benchmark.handoff import pack
 from benchmark.performance import worker
 from benchmark.report import write
 from benchmark.score import TASKS, metrics, score
+from benchmark.trial import original
 
 
 @pytest.fixture(scope="module")
@@ -24,7 +25,7 @@ def result():
 def test_replay(result, tmp_path):
     # The released JSON represents packet/key tuples as arrays.
     replay = json.loads(json.dumps(evaluate(tmp_path), allow_nan=False))
-    assert replay == {k: v for k, v in result.items() if k != "performance"}
+    assert replay == {k: v for k, v in original(result).items() if k != "performance"}
     assert set(replay["inputs"]) == {"H1", "H2", "H3", "H4"}
     assert replay["C"]["verified_additions"] is None
     assert replay["predictions"]["B"]["H4"] == {}
@@ -153,7 +154,7 @@ def test_scale_smoke_and_evidence(result):
 
 def test_visuals_and_release(result, tmp_path):
     write(result, tmp_path)
-    for name in ["EVALUATION.md", "figures/detection.svg", "figures/runtime.svg"]:
+    for name in ["EVALUATION.md", "figures/detection.svg", "figures/runtime.svg", "figures/discovery.svg"]:
         assert (tmp_path / name).read_text(encoding="utf-8") == (ROOT / "docs" / name).read_text(encoding="utf-8")
         if name.endswith(".svg"):
             assert ET.parse(tmp_path / name).getroot().tag.endswith("svg")

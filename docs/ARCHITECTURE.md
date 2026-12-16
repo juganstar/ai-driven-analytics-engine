@@ -64,6 +64,10 @@ The [benchmark package](../benchmark/__init__.py) has no retail imports. The [ev
 
 The participant archive includes only the approved input types described in the [trial protocol](DISCOVERY_TRIAL.md). No AI model executes in any benchmark command. See the [reuse audit](REUSE_AUDIT.md) for limits and minimum future inputs.
 
+## M5.2 · Sealed decision evaluation
+
+The [trial adapter](../benchmark/trial.py) checks the participant manifest and input references, verifies links and UTC intervals and maps final decisions to the original schema. The original scorer handles all three arms. The [release](evaluation.json) stores a pinned extract of the synthetic decisions, their verdicts and the pretrial status. The report renderer checks original A/B evidence and recomputes C before writing. Submission verification is separate and read-only. No participant scripts run as part of regeneration. [Trial audit](TRIAL_EVALUATION.md) documents the separate manual replay and limits of isolation.
+
 ## Later decisions
 
 - **Implemented for this case** — Codex-assisted suggestions, human decisions recorded in Git and a pinned policy. A separate approval service is outside scope.

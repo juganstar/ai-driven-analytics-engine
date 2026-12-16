@@ -85,7 +85,9 @@ The primary view contains 2,158 eligible lines and £131,157.38 in cancellation-
 
 [M5 evaluation](docs/EVALUATION.md) compares conventional profiling and configured diagnostics on four synthetic dispatch packets. The [frozen methodology](docs/EVALUATION_METHOD.md) separates anomaly detection, classification and escalation. Both approaches flagged five repeated groups. Neither could distinguish message replays from legitimate loads. Advanced checks found both fee errors but missed a subtle shift and raised one false shift alert.
 
-![Measured detection recall by problem category](docs/figures/detection.svg)
+In [one assisted trial](docs/TRIAL_EVALUATION.md), a separate Codex session found a depot pattern among five already flagged contacts and correctly rejected the false shift alert. It dismissed a genuine shift and two timing errors that the advanced engine had also missed. No additional defect or root cause was confirmed. The evaluator also designed the benchmark. Technical isolation was unverified.
+
+![Measured detection F1 by problem category](docs/figures/discovery.svg)
 
 The [machine-readable results](docs/evaluation.json) include per-category confusion matrices, seven blocked transformations and six timed runs. The first million-row XLSX run took 29.38 seconds on this machine. That measures a four-column test path through a small summary. It cannot establish analyst time savings. See the [runtime chart](docs/figures/runtime.svg) and [reuse audit](docs/REUSE_AUDIT.md).
 
@@ -97,17 +99,19 @@ Use the pinned environment from the setup above. Run from the repository root. S
 .\.venv\Scripts\python.exe -m benchmark.evaluate
 .\.venv\Scripts\python.exe -m benchmark.performance
 .\.venv\Scripts\python.exe -m benchmark.report
-.\.venv\Scripts\python.exe -m pytest -q tests/test_benchmark.py
+.\.venv\Scripts\python.exe -m pytest -q tests/test_benchmark.py tests/test_trial.py
 ```
 
-The first command verifies the freeze, recreates the fixtures, runs A and B separately from the answer key and scores saved predictions. The second runs two passes per size. The third replaces the M5 JSON, Markdown report and charts with the local measurements. Wall times, memory and generated workbook hashes can vary. The tests can run independently against checked-in evidence. See [participant instructions and limits](docs/DISCOVERY_TRIAL.md) before considering C.
+The first command verifies the freeze, recreates the fixtures and reproduces the original A/B evaluation. The second runs two passes per size. The third re-scores the checked-in C decision extract and replaces the evaluation JSON, report and charts with the local measurements. It runs no model. Wall times, memory and generated workbook hashes can vary. Tests work independently against checked-in evidence.
+
+Evaluators with access to the original sealed submission can also run `python -m benchmark.trial <submission-directory>` to verify hashes, evidence links, decision mapping and time logs without running participant scripts. See the [original protocol](docs/DISCOVERY_TRIAL.md) and [actual review](docs/TRIAL_EVALUATION.md).
 
 ## Accountability
 
-- **Implemented through M5** — Deterministic Python and SQL, independent replay, offline reporting, controlled synthetic evaluation and automated tests.
+- **Implemented through M5.2** — Deterministic Python and SQL, independent replay, offline reporting, controlled synthetic evaluation, assisted trial scoring and automated tests.
 - **AI-assisted** — Codex proposed investigations, alternatives and presentation choices, wrote code and interpreted verified outcomes. No model executes inside the workflow.
 - **Human-approved** — The owner selected the source, KPI and preparation policy, provisionally accepted the D019 priority rule and approved M4 reporting. No independently authored human hypothesis has been provided.
-- **Pending** — Interactive AI uplift and a matched manual comparison require fresh participants. Autonomous investigation remains a future possibility. Productivity savings have not been measured.
+- **Pending** — A matched manual comparison and independent replication require fresh participants. Autonomous investigation remains a future possibility. Productivity savings have not been measured.
 
 ## Portfolio constraints
 

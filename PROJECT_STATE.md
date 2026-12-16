@@ -1,9 +1,9 @@
 # Current project state
 
-**M5 deterministic evaluation delivered for human review.** M4 approved under D021. See the [evaluation](docs/EVALUATION.md), [machine evidence](docs/evaluation.json) and [reuse audit](docs/REUSE_AUDIT.md). Retail results and policies are unchanged.
+**M5.2 evaluated, awaiting owner review.** A separate Codex session located one additional depot pattern and correctly removed one false shift alert. Three targets remained missed. See the [evaluation](docs/EVALUATION.md), [submission audit](docs/TRIAL_EVALUATION.md) and [machine evidence](docs/evaluation.json). Frozen rules and retail outputs are unchanged.
 
 **Scope** — One public-data demonstration within roughly 25 hours of human involvement. Keep the engine reusable.
 
-**Open checks** — The controlled benchmark was authored and scored by Codex. Interactive discovery uplift requires a separate participant. Human effort, tokens, cost and productivity remain unmeasured. An independent human prediction is still absent. Retail interpretations remain provisional.
+**Open checks** — One assisted trial. Designer and evaluator overlap. Technical isolation is unverified. Human effort, tokens, cost and productivity remain unmeasured. An independent human prediction is still absent.
 
-**Next action** — Owner reviews D023 and decides whether to authorize the [isolated discovery and effort trial](docs/DISCOVERY_TRIAL.md), including evaluator, participants and budget. No M6 work or publication.
+**Next action** — Owner reviews D024 and decides whether to commission a replication with fresh inputs, separate adjudication and a matched manual arm. No detector changes, M6 work or publication authorized.

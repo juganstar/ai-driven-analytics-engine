@@ -6,7 +6,7 @@ The intended user is an analyst at a small or medium-sized company. The analyst 
 
 M1 delivered the source manifest and [quality report](quality.md). M2.3 delivered [approved analytical populations](PREPARATION.md). M3 delivered [findings](BUSINESS_FINDINGS.md) with [KPI definitions](BUSINESS_METHOD.md). All eligible cancellation activity remains primary. Merchandise is a provisional subset. The owner approved the five-slot rule provisionally under D019.
 
-The owner approved M4 under D021, including the [offline dashboard](../reports/dashboard.html), [management brief](../reports/executive.html) and [technical record](../reports/technical.html). See [visualization choices](REPORTING.md) and [validation](TEST_RESULTS.md). [M5](EVALUATION.md) measures deterministic checks and cleaning safety on isolated synthetic inputs. An independently human-authored prediction, AI discovery trial and a matched effort baseline remain outstanding.
+The owner approved M4 under D021, including the [offline dashboard](../reports/dashboard.html), [management brief](../reports/executive.html) and [technical record](../reports/technical.html). See [visualization choices](REPORTING.md) and [validation](TEST_RESULTS.md). [M5](EVALUATION.md) measures deterministic checks and cleaning safety on synthetic inputs. [M5.2](TRIAL_EVALUATION.md) evaluates one authorized assisted review. An independently human-authored prediction and a matched effort baseline remain outstanding.
 
 | Requirement | Evidence for human review |
 | --- | --- |
