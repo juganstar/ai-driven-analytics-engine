@@ -4,7 +4,7 @@ The intended user is an analyst at a small or medium-sized company. The analyst 
 
 ## Initial portfolio acceptance criteria
 
-These are targets for the future demonstration. None has been tested on data.
+M1 delivered the source manifest, quality checks and repeatable profiling run. Each source row remains present once per original position. The [quality report](quality.md) includes a Q3 screening population, with no business ranking or cleaning decisions. Independent KPI validation and all later acceptance criteria remain pending.
 
 | Requirement | Evidence for human review |
 | --- | --- |

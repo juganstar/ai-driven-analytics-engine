@@ -2,7 +2,23 @@
 
 A portfolio project exploring how a data analyst at a small or medium-sized company can automate repetitive analysis while retaining responsibility for data quality, interpretation and business recommendations.
 
-**Current scope** — The owner approved [UCI Online Retail II](docs/DATASET_SELECTION.md) and a review of cancellation-marked lines by stock code, subject to [methodological safeguards](docs/DECISION_LOG.md). M1 ingestion and profiling are next.
+**Implemented through M1** — A reusable Excel ingestion and profiling engine and its first case, [Online Retail II](docs/DATASET_SELECTION.md). Inspect the [quality report](docs/quality.md) or [aggregate JSON](docs/quality.json). The pipeline preserves all 1,067,371 source lines. Cleaning and business analysis await human authorization.
+
+## Reproduce the profile
+
+Run from the repository root in PowerShell with Python 3.12. The reference environment used Python 3.12.16 on Windows. The source command downloads the [UCI archive](https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip) if absent. Subsequent runs reuse and verify local originals.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m cases.source
+.\.venv\Scripts\python.exe -m cases.report
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+The last command also works before acquisition, skipping the real snapshot test. The source command rebuilds ignored Parquet and manifest files in `data/derived/`. The report command overwrites both aggregate reports in `docs/`. Timings, local download timestamp and derived file hash may vary. Compare the JSON `profile` and `retail` sections for reproducibility. A source hash mismatch requires human review. Keep raw and derived records local.
+
+**Attribution** — Chen, D. (2012). [Online Retail II](https://doi.org/10.24432/C5CG6D). UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reports summarize the original workbook. No source records are distributed here.
 
 ## Planned demonstration
 
@@ -17,5 +33,5 @@ Target approximately 25 hours of human involvement. Prioritize a working end-to-
 ## Project guide
 
 - Start with [current state](PROJECT_STATE.md), [roadmap](TASKS.md) and [operating rules](AGENTS.md).
-- Review [business requirements](docs/BUSINESS_REQUIREMENTS.md), [data dictionary](docs/DATA_DICTIONARY.md) and [proposed architecture](docs/ARCHITECTURE.md).
+- Review [business requirements](docs/BUSINESS_REQUIREMENTS.md), [data dictionary](docs/DATA_DICTIONARY.md) and [architecture](docs/ARCHITECTURE.md).
 - Inspect [decisions](docs/DECISION_LOG.md), [validation evidence](docs/TEST_RESULTS.md) and [AI contributions](docs/AI_AUDIT_LOG.md).

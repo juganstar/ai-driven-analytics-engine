@@ -15,3 +15,21 @@ Record task, inputs, human and AI roles, verification, disposition and limitatio
 - **AI contribution** — Codex compared publisher documentation, identified metadata uncertainties, proposed a retail review scenario and defined the KPI, sensitivity analysis and validation targets. The quarter, five-code capacity and anomaly threshold are AI proposals.
 - **Evidence and limits** — The [source review](DATASET_SELECTION.md) separates publisher claims from judgments. No dataset was retrieved, no records were shared and no analysis or human time measurement was performed.
 - **Human review** — The owner approved D006 and conditionally approved D007 with methodological safeguards. The owner also mandated separation of engine and case and selected the initial stack in D008.
+
+## 2026-12-16 · M1
+
+**Human contribution** — The owner approved the case and stack, specified the controls and authorized M1 only. Human review time and a manual comparison baseline were not measured. No AI effectiveness or time-saving estimate is available.
+
+**Codex contribution** — Implemented acquisition, ingestion, checks, reports and tests, corrected DuckDB result handling and reviewed [verified aggregates](quality.md). Python and SQL calculated the figures. No raw records were sent to an AI service or included in public reports.
+
+### Questions for review before M2
+
+| Observed evidence | AI hypothesis and alternative | Proposed check if authorized |
+| --- | --- | --- |
+| 22,202 identical groups span sheets with overlapping timestamps in December 2010 | Exports may cover the same activity. Legitimate repeated line entries may also occur | Compare within-sheet and cross-sheet multiplicities by date and invoice locally. Keep all occurrences until the owner decides. The overlap dates lie outside Q3 2011 |
+| One positive C line and 3,457 negative non-C lines | Reversals or stock adjustments could explain sign exceptions. Entry errors remain possible | Compare price, timing, description patterns and other lines on each invoice before proposing a rule |
+| 243,007 missing customer IDs and 4,382 missing descriptions | Anonymous sales or internal entries could explain some gaps. Extraction issues could also contribute | Compare missingness by sheet, period and transaction category. Avoid imputing identities |
+| 6,202 zero prices, five negative prices and 5,579 digit-free code lines | Administrative adjustments or promotions may be present alongside genuine goods | Review price and code combinations against descriptions and request a code reference if needed |
+| 22 eligible Q3 lines exceed the continuous P99 | Wholesale activity or an isolated recording issue may drive extremes | Compare invoice concentration and sign context before interpreting any ranking |
+
+These are untested possibilities. The owner has not authorized M2 or any intervention.

@@ -11,6 +11,9 @@ secrets/
 
 # Original data, local derivatives and generated artifacts
 /data/
+*.xlsx
+*.parquet
+retail.zip
 /outputs/
 /artifacts/
 /logs/

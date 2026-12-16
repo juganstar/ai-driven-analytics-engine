@@ -11,9 +11,18 @@
 | Analyze | Calculate metrics in SQL and reproduce key totals independently in Python | Query, parameters, differences and resolution |
 | Report | Render a chart and short decision brief from verified outputs | Run identifier, limitations and human sign-off |
 
-## Open choices
+## Implemented through M1
+
+1. [Case acquisition](../cases/source.py) pins the UCI archive and workbook hashes. Original files are created only when absent. A mismatch stops the run. The local manifest connects the source hash to a derived Parquet hash.
+2. [Generic ingestion](../engine/ingest.py) streams OpenPyXL cells in batches of 25,000 through Pandas into DuckDB. DuckDB writes one local Parquet file. Each value has a decoded type tag. Sheet, Excel row and a workbook-scoped source ID travel with it.
+3. [Generic profiling](../engine/profile.py) consumes the DuckDB records view, optional expected types and fields excluded from range reporting. It has no case imports. Another consumer can call it with an unrelated workbook as shown by the weather fixture.
+4. [Retail configuration](../cases/retail.py) defines the schema and uses a separate typed SQL view to screen lines. [Report generation](../cases/report.py) verifies the hashes, sheet counts and lineage, then runs the checks with a single DuckDB thread and emits aggregate Markdown and JSON. Only the local snapshot carries row identifiers.
+
+**Scope limits** — The reader expects trusted rectangular XLSX sheets, one shared header on row one and reliable worksheet dimensions. Blank rows inside those dimensions retain their positions. The in-memory DuckDB table and repeat grouping require memory proportional to the data. The workbook remains authoritative for formatting, precision and original Excel representation. No general file-format adapter, orchestrator or autonomous agent is implemented.
+
+## Later decisions
 
 - **PROPOSED** — A manual AI review step with a versioned approval record. Decide the AI interface, safe inputs and approval format before use.
-- **PROPOSED** — A local repeatable run producing a static report. Decide the runner, environment pinning, visualization format and independent validation tolerances after defining the KPI.
+- **PROPOSED** — Choose the business visualization and reporting format in M4. The M1 quality report is a diagnostic artifact.
 
 See the [decision log](DECISION_LOG.md) for approval status.

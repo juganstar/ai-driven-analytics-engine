@@ -1,0 +1,270 @@
+{
+  "source": {
+    "source": "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip",
+    "attribution": "Chen, D. (2012). Online Retail II. UCI. https://doi.org/10.24432/C5CG6D",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "archive_modified_utc": "2026-12-16T11:59:34.074592+00:00",
+    "archive_bytes": 45622418,
+    "archive_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+    "workbook_bytes": 45622278,
+    "published_rows": 1067371,
+    "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+    "fields": [
+      "Invoice",
+      "StockCode",
+      "Description",
+      "Quantity",
+      "InvoiceDate",
+      "Price",
+      "Customer ID",
+      "Country"
+    ],
+    "sheets": {
+      "Year 2009-2010": 525461,
+      "Year 2010-2011": 541910
+    },
+    "ingest_seconds": 38.856,
+    "parquet_sha256": "936efeb5e7a9874c4363e9f9c02e7bc9d5630b603d35951d536197579bc40daf"
+  },
+  "profile": {
+    "rows": 1067371,
+    "unique_source_ids": 1067371,
+    "column_count": 8,
+    "columns": {
+      "Invoice": {
+        "inferred": "number",
+        "source_types": {
+          "int": 1047871,
+          "str": 19500
+        },
+        "missing": 0,
+        "allowed_types": [
+          "int",
+          "str"
+        ],
+        "unexpected": 0,
+        "distinct_non_null": 53628
+      },
+      "StockCode": {
+        "inferred": "number",
+        "source_types": {
+          "int": 932385,
+          "str": 134986
+        },
+        "missing": 0,
+        "allowed_types": [
+          "int",
+          "str"
+        ],
+        "unexpected": 0,
+        "distinct_non_null": 5305
+      },
+      "Description": {
+        "inferred": "str",
+        "source_types": {
+          "int": 4,
+          "str": 1062985
+        },
+        "missing": 4382,
+        "allowed_types": [
+          "str"
+        ],
+        "unexpected": 4,
+        "distinct_non_null": 5698
+      },
+      "Quantity": {
+        "inferred": "number",
+        "source_types": {
+          "int": 1067371
+        },
+        "missing": 0,
+        "allowed_types": [
+          "int"
+        ],
+        "unexpected": 0,
+        "distinct_non_null": 1057,
+        "numeric": {
+          "observations": 1067371,
+          "minimum": -80995.0,
+          "q1": 1.0,
+          "median": 3.0,
+          "q3": 10.0,
+          "maximum": 80995.0,
+          "mean": 9.9388984711033,
+          "sample_sd": 172.70579407675038,
+          "lower_fence": -12.5,
+          "upper_fence": 23.5,
+          "outside_fences": 116489
+        }
+      },
+      "InvoiceDate": {
+        "inferred": "datetime",
+        "source_types": {
+          "datetime": 1067371
+        },
+        "missing": 0,
+        "allowed_types": [
+          "datetime"
+        ],
+        "unexpected": 0,
+        "distinct_non_null": 47635,
+        "dates": {
+          "minimum": "2009-12-01T07:45:00",
+          "maximum": "2011-12-09T12:50:00"
+        }
+      },
+      "Price": {
+        "inferred": "number",
+        "source_types": {
+          "float": 1057347,
+          "int": 10024
+        },
+        "missing": 0,
+        "allowed_types": [
+          "int",
+          "float"
+        ],
+        "unexpected": 0,
+        "distinct_non_null": 2807,
+        "numeric": {
+          "observations": 1067371,
+          "minimum": -53594.36,
+          "q1": 1.25,
+          "median": 2.1,
+          "q3": 4.15,
+          "maximum": 38970.0,
+          "mean": 4.649387727429348,
+          "sample_sd": 123.55305872146526,
+          "lower_fence": -3.1000000000000005,
+          "upper_fence": 8.5,
+          "outside_fences": 68105
+        }
+      },
+      "Customer ID": {
+        "inferred": "number",
+        "source_types": {
+          "int": 824364
+        },
+        "missing": 243007,
+        "allowed_types": [
+          "int",
+          "str"
+        ],
+        "unexpected": 0,
+        "distinct_non_null": 5942
+      },
+      "Country": {
+        "inferred": "str",
+        "source_types": {
+          "str": 1067371
+        },
+        "missing": 0,
+        "allowed_types": [
+          "str"
+        ],
+        "unexpected": 0,
+        "distinct_non_null": 43
+      }
+    },
+    "exact_repeats": {
+      "repeated_groups": 32907,
+      "rows_in_groups": 67242,
+      "beyond_first": 34335,
+      "groups_across_sheets": 22202
+    }
+  },
+  "retail": {
+    "c_prefix": 19494,
+    "other_prefix": 1047877,
+    "unknown_prefix": 0,
+    "c_negative": 19493,
+    "c_positive": 1,
+    "other_negative": 3457,
+    "other_positive": 1044420,
+    "zero_quantity": 0,
+    "zero_price": 6202,
+    "negative_price": 5,
+    "missing_customer": 243007,
+    "no_digit_lines": 5579,
+    "no_digit_codes": 17,
+    "all_line_magnitude": {
+      "n": 1067371,
+      "max_gbp": 168469.6,
+      "p99_gbp": 195.6,
+      "above_p99": 10666
+    },
+    "eligible_q3_magnitude": {
+      "n": 2158,
+      "max_gbp": 7427.97,
+      "p99_gbp": 971.7029999999947,
+      "above_p99": 22
+    },
+    "sheet_dates": {
+      "Year 2009-2010": [
+        "2009-12-01 07:45:00",
+        "2010-12-09 20:01:00"
+      ],
+      "Year 2010-2011": [
+        "2010-12-01 08:26:00",
+        "2011-12-09 12:50:00"
+      ]
+    },
+    "months_to_review": [
+      {
+        "month": "2009-12",
+        "first": "2009-12-01",
+        "last": "2009-12-23",
+        "lines": 45228
+      },
+      {
+        "month": "2010-01",
+        "first": "2010-01-04",
+        "last": "2010-01-31",
+        "lines": 31555
+      },
+      {
+        "month": "2010-05",
+        "first": "2010-05-02",
+        "last": "2010-05-30",
+        "lines": 35323
+      },
+      {
+        "month": "2010-07",
+        "first": "2010-07-01",
+        "last": "2010-07-30",
+        "lines": 33383
+      },
+      {
+        "month": "2010-12",
+        "first": "2010-12-01",
+        "last": "2010-12-23",
+        "lines": 65004
+      },
+      {
+        "month": "2011-01",
+        "first": "2011-01-04",
+        "last": "2011-01-31",
+        "lines": 35147
+      },
+      {
+        "month": "2011-04",
+        "first": "2011-04-01",
+        "last": "2011-04-28",
+        "lines": 29916
+      },
+      {
+        "month": "2011-10",
+        "first": "2011-10-02",
+        "last": "2011-10-31",
+        "lines": 60742
+      },
+      {
+        "month": "2011-12",
+        "first": "2011-12-01",
+        "last": "2011-12-09",
+        "lines": 25526
+      }
+    ]
+  },
+  "profile_seconds": 2.526
+}

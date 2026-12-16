@@ -28,3 +28,8 @@ Neither entry authorizes download, implementation, cleaning or technology adopti
 - **D006 APPROVED** by the project owner. Use the official UCI Online Retail II source.
 - **D007 APPROVED with conditions** by the project owner. Keep cancellation activity distinct from financial loss. Preserve originals, types and lineage. Treat statistical flags and repeated lines as observations pending review. No cleaning, imputation or removals in M1.
 - **D008 APPROVED** by the project owner. Separate reusable engine code from case logic permanently. Python, Pandas, DuckDB, OpenPyXL, Pytest, Parquet and Codex are approved for the initial stack, resolving D003. Defer Plotly and Streamlit to reporting. M1 ingestion and profiling are authorized after the M0.2 commit. M2 requires a new decision.
+
+## 2026-12-16 · M1 implementation
+
+- **D009 Implemented by Codex under D008** — Use an untouched local ZIP and workbook, with a tagged text representation in Parquet for mixed Excel types. Include source hash, worksheet and row in each local ID. Compare repeated records using all decoded source values and types without lineage. This avoids merging numbers with similar text.
+- **D010 Implemented as diagnostics only** — Use strict 1.5 IQR fences, continuous P99 screens, digit-free code flags and calendar boundary checks. Report their definitions and limitations in the dictionary. No flag changes the source population or establishes a cleaning rule.
