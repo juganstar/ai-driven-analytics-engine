@@ -4,7 +4,7 @@ The intended user is an analyst at a small or medium-sized company. The analyst 
 
 ## Initial portfolio acceptance criteria
 
-M1 delivered the source manifest and [quality report](quality.md). M2.3 delivered [approved analytical populations](PREPARATION.md) and independent reconciliation to the source. All eligible cancellation activity remains primary. Merchandise is a provisional subset and uncertainty stays separately visible. Business interpretation, formal M3 analysis, visualization and sign-off remain pending.
+M1 delivered the source manifest and [quality report](quality.md). M2.3 delivered [approved analytical populations](PREPARATION.md). M3 delivered [preliminary findings](BUSINESS_FINDINGS.md) with [KPI definitions](BUSINESS_METHOD.md). All eligible cancellation activity remains primary. Merchandise is a provisional subset. The owner approved the five-slot rule provisionally under D019. A human-authored prediction, visualization, AI effort baseline and sign-off remain outstanding.
 
 | Requirement | Evidence for human review |
 | --- | --- |
@@ -44,7 +44,7 @@ The owner approved D007 subject to preserving all records and lineage. Flags do 
 
 Use the same code and date conventions throughout. Report undefined shares as unavailable. Distinct invoices can span codes. Do not sum those counts across codes.
 
-**Initial hypothesis to test** — The leading code remains in the top five after removing its largest contributing invoice across all codes. For ties use the lowest invoice ID. Compare both rankings on a separate copy. Also test whether suspect repeats or quantity signs materially change membership. An unstable ranking warrants invoice review before a product-level response. No result is presumed.
+**Initial hypothesis and result** — The leading code remains in the top five after removing its largest contributing invoice across all codes. Ties use the lowest invoice ID. M3 confirmed the prediction for AMAZONFEE. The value ranking retains all five codes. All eligible quantities have the same negative sign. The [prior repeat sensitivity](EXTENDED_REVIEW.md) already showed unchanged gross membership. No production records were altered. The [plan](ANALYSIS_PLAN.md) challenges recurrence and the operational usefulness of monetary ordering separately.
 
 ### Expected deliverables and measurable acceptance criteria
 

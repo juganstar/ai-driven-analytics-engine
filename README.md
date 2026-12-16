@@ -2,7 +2,9 @@
 
 A portfolio project exploring how a data analyst at a small or medium-sized company can automate repetitive analysis while retaining responsibility for data quality, interpretation and business recommendations.
 
-**Implemented through M2.3** — The reusable engine ingests Excel, profiles quality and prepares approved analytical views. [Online Retail II](docs/DATASET_SELECTION.md) is the first case. See the [preparation and reconciliation report](docs/PREPARATION.md), [quality profile](docs/quality.md), [overlap investigation](docs/INVESTIGATION.md), [extended review](docs/EXTENDED_REVIEW.md) and [quality method](docs/QUALITY_METHOD.md). All 1,067,371 source lines remain available. No underlying value was corrected.
+**Implemented through M3** — The reusable engine ingests Excel, profiles quality, prepares approved views and compares business investigation priorities. [Read the manager's preliminary brief](docs/BUSINESS_FINDINGS.md) for the first case, [Online Retail II](docs/DATASET_SELECTION.md). The [plan](docs/ANALYSIS_PLAN.md), [method](docs/BUSINESS_METHOD.md) and [validated aggregates](docs/business.json) explain how the proposed five differ from a simple value ranking.
+
+All 1,067,371 source lines remain available. See the [preparation report](docs/PREPARATION.md), [quality profile](docs/quality.md), [overlap investigation](docs/INVESTIGATION.md), [extended review](docs/EXTENDED_REVIEW.md) and [quality method](docs/QUALITY_METHOD.md).
 
 ## Reproduce the profile and business views
 
@@ -17,6 +19,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m cases.extended
 .\.venv\Scripts\python.exe -m cases.curate --dry-run
 .\.venv\Scripts\python.exe -m cases.curate
+.\.venv\Scripts\python.exe -m cases.business
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
@@ -33,7 +36,7 @@ with duckdb.connect("data/derived/analytics.duckdb", read_only=True) as db:
     print(db.execute("SELECT count(*), sum(magnitude) FROM q3_all").fetchall())
 ```
 
-The primary view contains 2,158 eligible lines and £131,157.38 in cancellation-marked activity. Merchandise is a separate provisional interpretation. M3 analysis and reporting remain pending.
+The primary view contains 2,158 eligible lines and £131,157.38 in cancellation-marked activity. Merchandise is a separate provisional interpretation. With the M2.3 catalog already present, run only `python -m cases.business` in the project environment to replay M3. It reads approved data and writes aggregate JSON after independent validation. The manager's brief is maintained separately. The owner approved D019 as a provisional prioritization rule.
 
 **Attribution** — Chen, D. (2012). [Online Retail II](https://doi.org/10.24432/C5CG6D). UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reports summarize the original workbook. No source records are distributed here.
 

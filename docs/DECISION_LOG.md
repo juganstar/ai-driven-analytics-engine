@@ -57,3 +57,12 @@ The owner APPROVED P5 and P6. Preserve every eligible cancellation line for the 
 
 - **D016 APPROVED by project owner** — Four logical layers, reversible approved rules and six scopes. Count paired overlap once only in F. Keep AMAZONFEE provisional administrative and M and S ambiguous. Maintain four evidence classes, the full D007 KPI and the earlier merchandise regression totals. Preserve all original values. No additional exclusions or M3.
 - **D017 Implementation by Codex under D016** — Use DuckDB views with compact local lookups, an exact registered plan and pinned [policy v1.0.0](../cases/retail_policy.json). Reuse M2.2 support at five invoices. Treat conflicting labels and owner overrides as ambiguous and weak support as insufficient evidence. This subdivision preserves D as a whole. It remains an analytical interpretation for owner review.
+
+## 2026-12-16 · M3
+
+- **D018 APPROVED by project owner** — M2.3 accepted. Authorize M3 investigation of Q3 2011 using the approved views, with at most five recommendations and three discovery iterations. Preserve the primary KPI and cleaning policy. Recommendations require human review. M4 remains unauthorized.
+- **D019 PROPOSED by Codex** — Prioritize AMAZONFEE, M, D, 71477 and 22423. Use at least three invoices over two months and order by GBP beyond each code's largest invoice. A same-day sensitivity challenge displaces 71477 with POST. Decide whether to investigate the pair of July postings or prioritize a more dispersed pattern. See [F01–F09](BUSINESS_FINDINGS.md). These are proposed actions with no approved operational change, altered eligibility or savings claim.
+
+## 2026-12-16 | M3 human review
+
+**D019 APPROVED provisionally by the owner** for this investigation. Preserve the complete D007 KPI. Retain AMAZONFEE, M, D, 71477 and 22423, including the targeted same-day check. Substitute POST only for a date-dispersed mandate. Keep merchandise priorities separate. No universal optimum or business process change is implied. M4 reporting authorized.

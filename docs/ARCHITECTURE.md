@@ -46,6 +46,12 @@ The engine accepts a DuckDB relation, column names and trusted developer-authore
 
 The approved registry, stored fingerprints and validation functions are trusted, reviewed application code. They control accidental or unauthorized plan changes through the runner. They do not authenticate reviewers or protect against modification of the program itself. Do not execute arbitrary SQL from a policy file, user or model. The checked-in report is written after database commit. If writing the report fails, rerun and verify before release. Use the same frozen inputs and rebuild after relocation. The DuckDB file is a local derivative, not a second source of truth.
 
+## M3 · Reproducible business analysis
+
+[Reusable summaries and ranking](../engine/analysis.py) take a normalized event stream, segment dimensions, ordering and support thresholds. They compute event, account, geographic and daily concentration at the requested grain. No retail codes, dates or policy labels are embedded in the engine.
+
+[Case adapter](../cases/business.py) verifies inputs and the approved plan fingerprint, opens the local catalog read-only and uses session-only tables and views. It maps A and the curated positive comparison population to measures and runs twelve rankings. [Independent validation](../cases/validate_business.py) reads Parquet fields, replays eligibility and compares sets, Decimal sums and rank positions without using the primary analytical SQL. The [release](business.json) has no customer or invoice IDs. Only the aggregate JSON is generated. The short narrative is maintained separately. No credentials, new infrastructure, cleaning changes or autonomous agent are required.
+
 ## Later decisions
 
 - **Implemented for this case** — Codex-assisted suggestions, human decisions recorded in Git and a pinned policy. A separate approval service is outside scope.

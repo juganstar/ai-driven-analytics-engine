@@ -66,3 +66,21 @@ These are untested possibilities. The owner has not authorized M2 or any interve
 - **AI proposals** — Earlier Codex investigations proposed the sensitivity comparisons and supported product threshold. Codex implemented SQL projections, evidence classes, matching, tests and documentation. The weak-support split is an interpretation, not a verified master-data correction.
 - **ChatGPT-assisted architecture** — No independently documented ChatGPT design contribution was supplied. The architecture requirements are attributed to the owner and implementation choices to Codex. No standalone agent or paid integration was introduced.
 - **Deterministic checks** — DuckDB applies the reviewed plan. Separate Python and Decimal logic examines original Excel values, positions and memberships. These separate implementations are technical checks, not independent human sign-off. [Evidence](PREPARATION.md) and [timings](TEST_RESULTS.md) are recorded. No new discovery iteration or M3 analysis.
+
+## 2026-12-16 · M3
+
+**Owner contribution** — Accepted M2.3, set capacity to five codes, authorized three iterations and requested aggregate challenges and evidence-based recommendations. No independent human hypothesis, time measurement or baseline was supplied. The D007 prediction originated in the earlier AI-authored brief. Approval does not transfer authorship.
+
+**AI plan and tests** — Codex wrote the [plan](ANALYSIS_PLAN.md) before M3 queries. D007 and prior quality evidence were known. The thresholds are management assumptions proposed for discussion.
+
+| Pass | Prediction, alternative and outcome | Evidence |
+| --- | --- | --- |
+| 1 · Magnitude | The monetary leader would survive removal of its largest invoice. Supported. The five monetary leaders would all remain recurrent priorities. Rejected, three overlap | F01, F02, F08 |
+| 2 · Segments | The gross peak would coincide with peak invoice count. Rejected. A common ratio of marked to positive GBP would describe both selected merchandise codes. Rejected descriptively. 22423 has more positive activity but much lower intensity than 71477. One known ID represents a majority of identified value for 22423. This is absent for M, D and 71477 and unassessable for AMAZONFEE | F02–F08 |
+| 3 · Robustness | Tightening recurrence would preserve the shortlist. Supported within tested limits. Two same-day extreme lines prompted a date challenge. The list did not survive it intact. Classification and extreme sensitivity are also material | F05, F09 |
+
+**Scope of evidence** — Verified counts and relationships are observed patterns. Candidate settlement, discount, batch and correction explanations are UNVERIFIED HYPOTHESIS entries. Causal interpretation has INSUFFICIENT EVIDENCE. [Tests](TEST_RESULTS.md) and [results](business.json) distinguish deterministic calculations from AI interpretation. D019 is pending. Stop after three passes. No executed business actions, autonomous integration, measured savings or M4 work.
+
+## 2026-12-16 | M3 human review
+
+The owner approved the AI-proposed D019 rule provisionally, specifically keeping 71477 and the POST alternative. M4 authorized. No separately authored human hypothesis supplied.
