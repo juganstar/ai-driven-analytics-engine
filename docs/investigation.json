@@ -1,0 +1,234 @@
+{
+  "whole_workbook": {
+    "source_lines": 1067371,
+    "shared_groups": 22202,
+    "paired_occurrences": 22523,
+    "all_excess_occurrences": 34335,
+    "excess_beyond_pairing": 11812,
+    "single_sheet_repeat_groups": 10705,
+    "shared_lines": 45046,
+    "shared_q3_groups": 0
+  },
+  "window": {
+    "first_lines": 22523,
+    "second_lines": 22523,
+    "unequal_groups": 0,
+    "one_sided_groups": 0,
+    "unmatched_lines": 0,
+    "invoices": 1088,
+    "unequal_invoices": 0,
+    "paired_signed_gbp": "377488.450000",
+    "paired_absolute_gbp": "500216.850000",
+    "start": "2010-12-01T08:26:00",
+    "end": "2010-12-09T20:01:00",
+    "frequencies": [
+      {
+        "first": 1,
+        "second": 1,
+        "groups": 21906
+      },
+      {
+        "first": 2,
+        "second": 2,
+        "groups": 273
+      },
+      {
+        "first": 3,
+        "second": 3,
+        "groups": 22
+      },
+      {
+        "first": 5,
+        "second": 5,
+        "groups": 1
+      }
+    ],
+    "by_day": [
+      {
+        "day": "2010-12-01",
+        "first": 3108,
+        "second": 3108,
+        "shared_groups": 3064,
+        "unmatched": 0
+      },
+      {
+        "day": "2010-12-02",
+        "first": 2109,
+        "second": 2109,
+        "shared_groups": 2068,
+        "unmatched": 0
+      },
+      {
+        "day": "2010-12-03",
+        "first": 2202,
+        "second": 2202,
+        "shared_groups": 2185,
+        "unmatched": 0
+      },
+      {
+        "day": "2010-12-05",
+        "first": 2725,
+        "second": 2725,
+        "shared_groups": 2620,
+        "unmatched": 0
+      },
+      {
+        "day": "2010-12-06",
+        "first": 3878,
+        "second": 3878,
+        "shared_groups": 3830,
+        "unmatched": 0
+      },
+      {
+        "day": "2010-12-07",
+        "first": 2963,
+        "second": 2963,
+        "shared_groups": 2946,
+        "unmatched": 0
+      },
+      {
+        "day": "2010-12-08",
+        "first": 2647,
+        "second": 2647,
+        "shared_groups": 2608,
+        "unmatched": 0
+      },
+      {
+        "day": "2010-12-09",
+        "first": 2891,
+        "second": 2891,
+        "shared_groups": 2881,
+        "unmatched": 0
+      }
+    ]
+  },
+  "signals": {
+    "positive_c": {
+      "lines": 1,
+      "invoices": 1,
+      "missing_customer": 1,
+      "missing_description": 0,
+      "zero_price": 0,
+      "digit_free": 1,
+      "digit_free_manual": 1,
+      "digit_free_service_term": 0,
+      "digit_free_no_customer": 1,
+      "q3_eligible": 0
+    },
+    "negative_other": {
+      "lines": 3457,
+      "invoices": 3393,
+      "missing_customer": 3457,
+      "missing_description": 2689,
+      "zero_price": 3457,
+      "digit_free": 5,
+      "digit_free_manual": 0,
+      "digit_free_service_term": 0,
+      "digit_free_no_customer": 5,
+      "q3_eligible": 0
+    },
+    "zero_price": {
+      "lines": 6202,
+      "invoices": 5379,
+      "missing_customer": 6131,
+      "missing_description": 4382,
+      "zero_price": 6202,
+      "digit_free": 29,
+      "digit_free_manual": 7,
+      "digit_free_service_term": 5,
+      "digit_free_no_customer": 21,
+      "q3_eligible": 0
+    },
+    "negative_price": {
+      "lines": 5,
+      "invoices": 5,
+      "missing_customer": 5,
+      "missing_description": 0,
+      "zero_price": 0,
+      "digit_free": 5,
+      "digit_free_manual": 0,
+      "digit_free_service_term": 0,
+      "digit_free_no_customer": 5,
+      "q3_eligible": 0
+    },
+    "missing_customer": {
+      "lines": 243007,
+      "invoices": 8752,
+      "missing_customer": 243007,
+      "missing_description": 4382,
+      "zero_price": 6131,
+      "digit_free": 2121,
+      "digit_free_manual": 311,
+      "digit_free_service_term": 1640,
+      "digit_free_no_customer": 2121,
+      "q3_eligible": 42
+    },
+    "missing_description": {
+      "lines": 4382,
+      "invoices": 4275,
+      "missing_customer": 4382,
+      "missing_description": 4382,
+      "zero_price": 4382,
+      "digit_free": 14,
+      "digit_free_manual": 0,
+      "digit_free_service_term": 0,
+      "digit_free_no_customer": 14,
+      "q3_eligible": 0
+    },
+    "nontext_description": {
+      "lines": 4,
+      "invoices": 4,
+      "missing_customer": 4,
+      "missing_description": 0,
+      "zero_price": 4,
+      "digit_free": 0,
+      "digit_free_manual": 0,
+      "digit_free_service_term": 0,
+      "digit_free_no_customer": 0,
+      "q3_eligible": 0
+    },
+    "digit_free": {
+      "lines": 5579,
+      "invoices": 5172,
+      "missing_customer": 2121,
+      "missing_description": 14,
+      "zero_price": 29,
+      "digit_free": 5579,
+      "digit_free_manual": 1426,
+      "digit_free_service_term": 3964,
+      "digit_free_no_customer": 2121,
+      "q3_eligible": 139
+    },
+    "q3_eligible": {
+      "lines": 2158,
+      "invoices": 881,
+      "missing_customer": 42,
+      "missing_description": 0,
+      "zero_price": 0,
+      "digit_free": 139,
+      "digit_free_manual": 67,
+      "digit_free_service_term": 67,
+      "digit_free_no_customer": 33,
+      "q3_eligible": 2158
+    },
+    "q3_above_p99": {
+      "lines": 22,
+      "invoices": 22,
+      "missing_customer": 10,
+      "missing_description": 0,
+      "zero_price": 0,
+      "digit_free": 16,
+      "digit_free_manual": 8,
+      "digit_free_service_term": 8,
+      "digit_free_no_customer": 10,
+      "q3_eligible": 22
+    },
+    "q3_repeat_sensitivity": {
+      "lines": 2158,
+      "repeated_groups": 6,
+      "beyond_first": 6,
+      "beyond_first_gbp": "68.940000"
+    }
+  },
+  "workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+}

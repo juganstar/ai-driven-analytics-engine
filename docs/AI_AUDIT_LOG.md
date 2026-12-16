@@ -33,3 +33,13 @@ Record task, inputs, human and AI roles, verification, disposition and limitatio
 | 22 eligible Q3 lines exceed the continuous P99 | Wholesale activity or an isolated recording issue may drive extremes | Compare invoice concentration and sign context before interpreting any ranking |
 
 These are untested possibilities. The owner has not authorized M2 or any intervention.
+
+## 2026-12-16 · M2.1
+
+**Human contribution** — The owner approved M1, prioritized cross-sheet repeats and restricted M2.1 to investigation and proposals. No time measurement or independent human hypothesis was supplied.
+
+**Codex contribution** — Tested the M1 hypotheses using aggregate DuckDB comparisons and a direct Python workbook check. Identical counts for every key support a shared export interval. The extremes span 22 invoices, ruling out a single invoice as the explanation for all 22. Manual and service labels warrant code review. The exploratory word list was chosen after reviewing aggregates. Transaction intent remains unverified.
+
+**Disposition** — [Proposals P1–P4](INVESTIGATION.md) are awaiting review. No labels were applied to the snapshot, no records were suppressed and no individual identifiers appear in the evidence reports.
+
+**Subsequent human review** — The owner approved P1–P3 and investigation only for P4. See [D012 resolution](DECISION_LOG.md). Implementation of permanent cleaning remains out of scope.

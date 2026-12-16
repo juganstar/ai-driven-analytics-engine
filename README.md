@@ -2,7 +2,7 @@
 
 A portfolio project exploring how a data analyst at a small or medium-sized company can automate repetitive analysis while retaining responsibility for data quality, interpretation and business recommendations.
 
-**Implemented through M1** — A reusable Excel ingestion and profiling engine and its first case, [Online Retail II](docs/DATASET_SELECTION.md). Inspect the [quality report](docs/quality.md) or [aggregate JSON](docs/quality.json). The pipeline preserves all 1,067,371 source lines. Cleaning and business analysis await human authorization.
+**Implemented through M2.1** — A reusable Excel ingestion and profiling engine and its first case, [Online Retail II](docs/DATASET_SELECTION.md). Inspect the [quality report](docs/quality.md), [aggregate profile](docs/quality.json) and [anomaly investigation](docs/INVESTIGATION.md). All 1,067,371 source lines are preserved. Cleaning proposals await human review.
 
 ## Reproduce the profile
 
@@ -13,10 +13,11 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m cases.source
 .\.venv\Scripts\python.exe -m cases.report
+.\.venv\Scripts\python.exe -m cases.investigate
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-The last command also works before acquisition, skipping the real snapshot test. The source command rebuilds ignored Parquet and manifest files in `data/derived/`. The report command overwrites both aggregate reports in `docs/`. Timings, local download timestamp and derived file hash may vary. Compare the JSON `profile` and `retail` sections for reproducibility. A source hash mismatch requires human review. Keep raw and derived records local.
+The last command also works before acquisition, skipping snapshot tests. The source command rebuilds ignored Parquet and manifest files in `data/derived/`. The report command overwrites the quality reports and the investigation command regenerates [aggregate evidence](docs/investigation.json). Timings, local download timestamp and derived file hash may vary. Compare the quality JSON `profile` and `retail` sections for reproducibility. A source hash mismatch requires human review. Keep raw and derived records local.
 
 **Attribution** — Chen, D. (2012). [Online Retail II](https://doi.org/10.24432/C5CG6D). UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reports summarize the original workbook. No source records are distributed here.
 

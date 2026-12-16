@@ -29,3 +29,10 @@ Git inspection confirmed the expected repository root, an unborn master branch a
 - **Execution** — First ingestion 38.755 s and profile 2.527 s. Rerun from the unchanged archive via `python -m cases.source` and `python -m cases.report` took 42.998 s wall time including startup and report output, excluding network, installation and tests. Internal timers measured 38.856 s ingestion and 2.526 s verification and profiling. Both runs produced identical Parquet SHA-256 and matching JSON profile and retail sections.
 - **Limits** — The regression check recomputes the same logic. Only the XML count is an independent source count. No production KPI, human effort, data correction or defect classification was tested.
 - **Publication checks** — Verified 12 Markdown documents, 46 local links, exact Markdown regeneration from aggregate JSON and both documented source hashes. Git excludes the archive, workbook, Parquet, local manifest and environment.
+
+## 2026-12-16 · M2.1
+
+- **Source verification** — The case checks the original archive, workbook and local Parquet hashes, verifies source IDs and worksheet positions and reconciles the M1 cross-sheet group count and retail checks before publishing aggregates.
+- **Independent check** — The direct OpenPyXL scan compared typed Python tuples from both December 2010 blocks without SQL or Parquet. One test passed in 29.75 s. Each copy had 22,523 lines and the same 22,202 groups and frequencies across 1,088 invoices. Comparing in sheet order showed 3,551 differing positions.
+- **Replay** — Repeating `python -m cases.investigate` took 3.808 s wall time and yielded identical SHA-256 for [aggregate evidence](investigation.json).
+- **Suite** — `python -m pytest -q --tb=short` passed all 13 tests in 43.27 s. New checks cover unequal counts, unmatched keys, nulls, numeric versus text identifiers, reconciliation, independent workbook evidence and snapshot regression. No cleaning or post-cleaning tests were run.

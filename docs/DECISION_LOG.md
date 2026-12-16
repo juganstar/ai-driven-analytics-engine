@@ -33,3 +33,12 @@ Neither entry authorizes download, implementation, cleaning or technology adopti
 
 - **D009 Implemented by Codex under D008** — Use an untouched local ZIP and workbook, with a tagged text representation in Parquet for mixed Excel types. Include source hash, worksheet and row in each local ID. Compare repeated records using all decoded source values and types without lineage. This avoids merging numbers with similar text.
 - **D010 Implemented as diagnostics only** — Use strict 1.5 IQR fences, continuous P99 screens, digit-free code flags and calendar boundary checks. Report their definitions and limitations in the dictionary. No flag changes the source population or establishes a cleaning rule.
+
+## 2026-12-16 · M2.1
+
+- **D011 APPROVED by project owner** — M1 accepted. M2.1 evidence gathering and cleaning proposals authorized, starting with cross-sheet repeats. Stop for another human decision before any cleaning.
+- **D012 PROPOSED by Codex** — [P1–P4](INVESTIGATION.md) cover a historical overlap view, preservation of within-sheet repeats, exception flags and Q3 code review. Each is pending owner review. No transformation, exclusion or altered KPI definition has been approved.
+
+### D012 owner resolution · 2026-12-16
+
+The owner APPROVED P1 (historical overlap treatment), P2 (retain within-sheet repeats) and P3 (flag only). P4 is APPROVED FOR INVESTIGATION ONLY. No permanent classification or exclusion policy is approved. M2.2 is limited to the extended investigation and reusable quality framework after the M2.1 commit. Do not apply permanent cleaning or start M3.
