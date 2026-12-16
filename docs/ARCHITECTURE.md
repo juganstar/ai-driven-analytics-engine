@@ -74,3 +74,9 @@ The [trial adapter](../benchmark/trial.py) checks the participant manifest and i
 - **Approved for the current case** — D021 accepts M4. Reuse of that format for a future case remains proposed.
 
 See the [decision log](DECISION_LOG.md) for approval status.
+
+## M6 | Separate NYC 311 intake
+
+[NYC 311](NYC311_INTAKE.md) uses a restricted server-side field list and source-time window, an ignored local JSON snapshot, a tracked manifest and a case-specific DuckDB view adapter. The reusable engine and retail adapter are unchanged. D027 exercises the interface on the pinned cohort in memory. [Case diagnostics](NYC311_FINDINGS.md) add no shared catalog or persistent transformed population.
+
+[NYC reporting](../cases/nyc311/publish.py) replays the frozen screen, requires SQL and raw Python agreement, checks approved aggregates and renders local pages through engine.reporting. [Reuse accounting](REUSE_AUDIT.md).

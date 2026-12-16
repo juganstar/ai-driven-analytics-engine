@@ -3,3 +3,4 @@ reports/dashboard.html -diff -text linguist-generated=true
 reports/executive.html text eol=lf
 reports/technical.html text eol=lf
 reports/*.html linguist-generated=true
+reports/nyc311/*.html text eol=lf linguist-generated=true

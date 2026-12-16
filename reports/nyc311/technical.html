@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NYC 311 | Technical</title><style>*{box-sizing:border-box}
+:root{--ink:#132f43;--muted:#516779;--line:#dce5e9;--teal:#08796f;--ice:#e3f5ef;--blue:#497cc2;--gold:#d99232;--plum:#9473ae}
+body{margin:0;color:var(--ink);background:#f2f6f7;font:15px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+.wrap{width:min(1190px,93%);margin:auto}
+header{background:#102e41;color:white}
+.brand,.split,.nav,[data-select]:not(select){display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-size:17px;font-weight:650;width:100%;padding:16px 0}
+.brand span{color:#bbd1dc;font-size:14px;font-weight:400;border-left:1px solid #688292;padding-left:14px}
+.brand div{margin-left:auto;display:flex;gap:22px}
+.brand a{color:white;font-size:14px;font-weight:500}
+a{color:#006e69;text-underline-offset:3px}
+.brand a:not(:hover){text-decoration:none}
+.split{justify-content:space-between}
+main{padding:18px 0 0}
+footer{padding:22px 0 32px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:22px!important}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(28px,3vw,38px);letter-spacing:-.04em;line-height:1.16;margin:5px 0 8px}
+h2{font-size:21px;letter-spacing:-.025em;line-height:1.3}
+h3{font-size:16px;margin:12px 0 4px}
+p{margin-top:7px;color:var(--muted)}
+small,.tag{font-size:12px;font-weight:700;letter-spacing:.085em;text-transform:uppercase;color:var(--teal)}
+button,select{font:600 14px "Segoe UI",Arial,sans-serif;color:var(--muted);cursor:pointer;border:none;border-radius:6px;background:transparent;padding:8px 13px}
+button:hover,select:hover{color:var(--teal);background:#e2edee}
+:focus-visible{outline:3px solid #b46b13;outline-offset:3px}
+[data-select]:not(select){background:#edf2f4;border-radius:9px;padding:4px;gap:3px}
+button[aria-pressed=true]{color:white;background:var(--teal)}
+[data-select="section"]{background:none!important;padding:0!important;border-bottom:1px solid #cbd9df;border-radius:0!important;gap:25px!important;margin-bottom:20px}
+[data-select="section"] button{padding:3px 1px 12px;border-radius:0;border-bottom:3px solid transparent;font-size:15px}
+[data-select="section"] button[aria-pressed=true]{color:var(--teal);background:none;border-color:var(--teal)}
+select{background:white;color:var(--ink);border:1px solid #b7c8ce;padding:11px 20px 11px 12px;max-width:100%}
+.cards,.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.cards{grid-template-columns:1.45fr 1fr 1fr 1fr}
+.cards>div,article{background:white;border:1px solid var(--line);border-radius:14px;padding:21px 24px;min-width:0;box-shadow:0 2px 3px #19374604}
+.cards>div{padding:17px 21px}
+.cards>div:first-child{background:#104f52;color:white;border-color:#104f52}
+.cards>div:first-child small,.cards>div:first-child span{color:#bceee1}
+.cards strong,.cards span{display:block}
+.cards strong{font-size:clamp(25px,2.4vw,33px);letter-spacing:-.03em;line-height:1.25;margin:4px 0}
+.cards span,.note,td span{color:var(--muted);font-size:14px}
+article+article{margin-top:16px}
+.grid article{margin:0}
+.plot{height:214px;margin:10px 0}
+.compare{display:grid;grid-template-columns:1fr auto;align-items:baseline;margin:15px 0;gap:5px 12px}
+.track{display:block;border-radius:5px;height:9px;overflow:hidden;background:#eaf0f3;grid-column:1/-1}
+.track i{display:block;height:100%;border-radius:inherit}
+.teal{background:#14897e}.blue{background:var(--blue)}.gold{background:var(--gold)}.plum{background:var(--plum)}
+.callout{padding:13px 18px;margin:15px 0 0;background:#e2f4ef;border-left:4px solid var(--teal);border-radius:0 8px 8px 0;color:#194844}
+.caution{background:#fff4df;color:#724513;border-color:var(--gold)}
+.scroll{overflow:auto;max-width:100%;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:right}
+td,th{padding:10px 9px;border-bottom:1px solid #e6edef;white-space:nowrap}
+td:first-child,th:first-child{text-align:left;padding-left:2px}
+th{font-size:12px;font-weight:650;color:var(--muted);background:#f6f9fa}
+td:last-child,th:last-child{padding-right:4px}
+td .track{margin-top:5px;height:6px;min-width:84px}
+td .detail{display:block;text-align:left;color:var(--muted);font-size:13px}
+td .wraptext{display:block;text-align:left;white-space:normal;min-width:190px}
+td mark{color:#794b00;background:#ffefce;border-radius:4px;padding:3px 6px}
+tbody tr:hover{background:#f2faf8}
+summary{cursor:pointer;color:var(--teal);font-weight:600;margin:12px 0 0}
+ul,ol{padding-left:22px;margin:9px 0 0}
+li{margin:6px 0}
+code{overflow-wrap:anywhere;font-size:13px}
+.paper{background:white;font-size:16px}
+.paper .wrap{width:min(910px,92%)}
+.paper main{padding-top:32px}
+.paper h1{font-size:clamp(32px,4vw,46px);max-width:830px}
+.paper h2{margin:26px 0 6px;padding-top:16px;border-top:1px solid var(--line)}
+.paper p,.paper li{color:#304d5e}
+.paper .lede{font-size:19px;margin:15px 0}
+.paper .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.paper .cards strong{font-size:26px}
+.paper .cards>div{padding:13px}
+@media(max-width:900px){
+.grid{grid-template-columns:1fr}
+.cards,.paper .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.brand div{margin:0}
+.cards>div,article{padding:15px}
+}
+@media(max-width:575px){
+.scroll:before{content:"Scroll across for all columns →";display:block;font-size:12px;color:var(--teal);margin-bottom:5px}
+.scroll table{min-width:450px}
+.brand span{display:none}
+.brand{gap:9px}
+.brand div{width:100%}
+[data-select="section"]{gap:13px!important}
+[data-select="section"] button{font-size:13px}
+.cards>div{padding:12px 9px}
+.cards strong,.paper .cards strong{font-size:clamp(18px,5.1vw,25px)}
+.cards small,.cards span{font-size:11px;letter-spacing:0}
+.paper .cards{grid-template-columns:1fr}
+.plot{height:185px}
+.compare{font-size:13px}
+}
+@media print{
+.scroll:before{display:none}
+@page{margin:14mm}
+body,.paper{font-size:11pt;background:white}
+header,.brand,footer,button,select{display:none}
+main,.wrap,.paper .wrap{width:100%;padding:0}
+.paper h1{font-size:24pt}
+.paper h2{font-size:15pt;margin-top:12px;padding-top:9px}
+.paper .lede{font-size:12pt}
+h1,h2,h3{break-after:avoid}
+.cards,.paper .cards{grid-template-columns:repeat(3,1fr)}
+.cards>div:first-child,.cards>div:first-child *{color:var(--ink)!important;background:white}
+.scroll{overflow:visible}
+table{font-size:9pt}
+td,th{white-space:normal;padding:5px}
+tr,.cards,.callout{break-inside:avoid}
+}
+</style></head>
+<body class="paper">
+<header><div class="wrap split"><div class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+<path fill="#66e5c4" d="M1 13h6v12H1zM10 6h6v19h-6zM19 1h6v24h-6z"/></svg>
+NYC 311 <span>Service requests</span><div><a href="executive.html">Executive report</a></div></div></div></header>
+<main class="wrap">
+    <small>Technical record · January 2025 creations</small><h1>Reproducing the seven-day screen</h1>
+    <p>Count one request per source key. Include closures from creation through 168 hours
+    inclusive in NYC wall time. Flags combine later valid dates, absent dates and invalid
+    dates (unparseable, reversed or after capture). All 99 invalid dates were reversed.
+    Status is separate. Rank 174 agency and problem groups by flags, breaking ties alphabetically.</p>
+    <div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Scope</th><th scope="col">Requests</th><th scope="col">Late</th><th scope="col">Missing</th><th scope="col">Invalid</th><th scope="col">Flags</th></tr></thead><tbody><tr><td>City</td><td>348,241</td><td>49,046</td><td>2,639</td><td>99</td><td>51,784</td></tr><tr><td>Unsanitary condition</td><td>10,000</td><td>7,048</td><td>28</td><td>0</td><td>7,076</td></tr><tr><td>Plumbing</td><td>7,409</td><td>4,290</td><td>25</td><td>0</td><td>4,315</td></tr><tr><td>Door/window</td><td>4,925</td><td>3,507</td><td>23</td><td>0</td><td>3,530</td></tr></tbody></table></div>
+    <p>The HPD rows are subsets of the city. Status and closure presence disagree on 1,319
+    requests, which may overlap flags. This screen establishes neither compliance nor historical backlog.</p>
+    <h2>Why exactly 10,000?</h2>
+    <p>Both source counts were 348,241. Eight pages of 40,000 and one of 28,241
+    contained individual requests. No problem filter, grouped query or top-10,000 limit
+    applied. DuckDB and direct Python replay matched every source position, all distinct
+    keys and group counts. The total is local to this snapshot.</p>
+    <h2>HPD plumbing · channel comparison</h2>
+    <p>Phone (2,511/4,041) exceeded online (1,804/3,368) by 8.58 percentage points.
+    Within each supported borough and nonblank detail cell, weight both channel rates
+    by the cell's share of pooled supported requests. Raw counts below use that subset.</p>
+    <div class="scroll" tabindex="0"><table><thead><tr><th scope="col">Min per channel</th><th scope="col">Cells</th><th scope="col">Phone flags / n</th><th scope="col">Online flags / n</th><th scope="col">Adj. phone</th><th scope="col">Adj. online</th></tr></thead><tbody><tr><td>20</td><td>24</td><td>2,466 / 3,952</td><td>1,769 / 3,303</td><td>59.23%</td><td>57.05%</td></tr><tr><td>50</td><td>17</td><td>2,294 / 3,577</td><td>1,678 / 3,076</td><td>60.50%</td><td>58.46%</td></tr></tbody></table></div>
+    <p>At 20 per channel the adjusted gap is 2.18 points across 7,255 requests.
+    The five-point prediction failed. Phone was higher in 12 of 24 cells. Selection and coding
+    differences remain possible. No causal effect can be inferred.</p>
+    <h2>Offline verification</h2><p>Run <code>python -m cases.nyc311.publish</code>
+    with the preserved pages. Ordered response SHA-256 <code>47cd9baed5e3cbe31b8414ab806f91913dcf789f41baace614e39e54b9b55e0a</code>.
+    Same author, independent SQL and Python calculations. Three of three iterations used.</p></main>
+<footer class="wrap">City of New York · NYC Open Data · erm2-nwe9 · Captured 16 December 2026. Codex-assisted interpretation · Internal review only.</footer>
+</body></html>

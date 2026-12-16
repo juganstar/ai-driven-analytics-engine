@@ -1,9 +1,5 @@
 # Current project state
 
-**M5.2 evaluated, awaiting owner review.** A separate Codex session located one additional depot pattern and correctly removed one false shift alert. Three targets remained missed. See the [evaluation](docs/EVALUATION.md), [submission audit](docs/TRIAL_EVALUATION.md) and [machine evidence](docs/evaluation.json). Frozen rules and retail outputs are unchanged.
+M6 closed. [NYC 311](docs/NYC311_FINDINGS.md) reconciled all 348,241 requests. D028 approves the recommendation only. All three iterations used. No new access, cleaning, exploration, intervention or external release. Preserve local inputs. [Checks](docs/TEST_RESULTS.md).
 
-**Scope** — One public-data demonstration within roughly 25 hours of human involvement. Keep the engine reusable.
-
-**Open checks** — One assisted trial. Designer and evaluator overlap. Technical isolation is unverified. Human effort, tokens, cost and productivity remain unmeasured. An independent human prediction is still absent.
-
-**Next action** — Owner reviews D024 and decides whether to commission a replication with fresh inputs, separate adjudication and a matched manual arm. No detector changes, M6 work or publication authorized.
+**Next action** Implement the owner-authorized M7 unified CLI for both approved cases, test reproducibility and stop for review. No known blocker.

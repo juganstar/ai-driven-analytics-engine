@@ -2,6 +2,8 @@
 
 A portfolio project exploring how a data analyst at a small or medium-sized company can automate repetitive analysis while retaining responsibility for data quality, interpretation and business recommendations.
 
+**NYC 311** — The [January 2025 diagnostic](docs/NYC311_FINDINGS.md) reconciles 348,241 requests. Read the [executive brief](reports/nyc311/executive.html) and [technical record](reports/nyc311/technical.html). D028 approves a recommendation for future review only. The workflow below concerns the original retail demonstration.
+
 ## Which five cases should operations investigate?
 
 A simulated UK retailer has five review slots. The [Online Retail II](docs/DATASET_SELECTION.md) workbook contains £131,157.38 of eligible cancellation-marked activity in Q3 2011. Only £50,707.97 falls in the provisional merchandise class. The largest code describes marketplace fees. Treating every marked line as a product problem could send the investigation to the wrong team.

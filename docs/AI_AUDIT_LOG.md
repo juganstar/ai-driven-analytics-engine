@@ -108,3 +108,15 @@ The owner approved the AI-proposed D019 rule provisionally, specifically keeping
 **Evaluator** — The original Codex benchmark designer acted as evaluator with prior knowledge of the answers. Verified the participant's recorded inputs against the original handoff and freeze, replayed reviewed scripts on temporary copies, independently checked key evidence in Python and applied the original scoring functions. A separate conversation is reported by the owner. Enforced isolation, exact model identity, masked judging and independent timestamps cannot be established.
 
 **Outcome** — 56 baseline confirmations, one additional group, one correctly rejected alert and no dropped true B alerts. The participant dismissed three actual targets missed by B. Six other negative screens were correct. Two broader zone hypotheses were rejected and two summaries repeated existing evidence. No new credited cause, defect classification or reusable check validation. The [trial audit](TRIAL_EVALUATION.md) records limitations. This updates the earlier pending C status. Productivity remains NOT YET MEASURED.
+
+## 2026-12-16 | D024 approved and M6 intake
+
+The owner accepted M5.2 and specified the NYC source, creation month, privacy boundary and acquisition-only scope. Codex selected twelve operational fields, borough-only geography, ordered API pages, integrity checks and a minimal JSON adapter. Source request references remain local. No request rows were sent to an AI service, printed in the handoff or committed. No operational conclusions, KPI, transformation, profiling result or investigation budget were inferred.
+
+## 2026-12-16 | D027 assisted operational review
+
+Owner supplied objective and budget then approved the diagnostic gate. Codex authored the [predictions](NYC311_PLAN.md), support and display thresholds, implementation, separate Python check and [interpretation](NYC311_FINDINGS.md). Pass 1 and 2 supported predictions. Pass 3 rejected a five-point residual. No independent investigator or human-authored prediction. Three review items pending, no owner adjudication of findings, acceptance fraction undefined. D028 pending. No row exports or policy changes. Machine timings only. No human intervals, attributable billing, model waits, matched baseline or productivity estimate available.
+
+## 2026-12-16 | M6 closure
+
+The owner accepted the recommendation only. Codex replayed the frozen checks, added release guards, generated both reports and inspected layout. No fourth investigation, new prediction, independent human validation, causal conclusion or measured labor saving.

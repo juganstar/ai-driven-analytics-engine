@@ -85,3 +85,20 @@ The owner APPROVED P5 and P6. Preserve every eligible cancellation line for the 
 
 - **D023 scope clarification from the owner** — The owner confirmed authorization and completion of the separate assisted trial and requested evaluation. No sign-off on a matched manual comparison or all M5 results is inferred.
 - **D024 PROPOSED for owner review** — Accept the [single-trial adjudication](TRIAL_EVALUATION.md). Count one additional depot pattern and one removed false alert. Preserve three misses, zero new confirmed causes and unmeasured productivity. Decide separately whether to authorize a fresh, preregistered replication with masked adjudication and matched manual work. No threshold change, new detector, M6 or publication.
+
+## 2026-12-16 | M5.2 approval and M6 intake
+
+- **D024 APPROVED by the project owner.** M5.2 is complete. Retain the single-trial limitations. No replication, matched manual run or change to the detectors was requested.
+- **D025 APPROVED scope from the owner** — Prepare a separate January 2025 NYC 311 case from official dataset erm2-nwe9. Acquire all requests by creation date with a limited operational projection, record provenance and prepare the framework handoff. No profiling, investigation, cleaning or analysis.
+
+- **D026 Implemented by Codex under D025** — Use the [twelve-field projection](NYC311_INTAKE.md), source calendar timestamps, borough-only geography and ordered raw response pages. Preserve the request key locally for linkage and generate positional lineage independently. Keep the analytical objective and KPIs unset pending owner direction.
+
+## 2026-12-16 | D027 approved by project owner
+
+Investigate NYC 311 handling bottlenecks and recommend opportunities within three iterations. Owner explicitly approved the [read-only screen](NYC311_PLAN.md) across January creations by agency and problem, seven days primary with one and thirty day comparisons and separate date exceptions. No approval for interventions or publication.
+
+- **D028 PROPOSED by Codex, project owner decision pending** Review [N1-N3](NYC311_FINDINGS.md). Decide whether to scope an HPD unsanitary condition workflow review and request steward clarification on status and dates. No changes to channel routing proposed. Additional data access, sharing, interventions and publication require separate authorization.
+
+## 2026-12-16 | D028 APPROVED by project owner
+
+Accept the HPD unsanitary condition workflow review and steward questions as recommendations for future investigation only. The three iterations are exhausted. Owner authorized final verification and local reports. No further inquiry, operational intervention, access, cleaning or external release.

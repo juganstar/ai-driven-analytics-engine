@@ -26,3 +26,7 @@ Open [dashboard.html](../reports/dashboard.html) locally. Its scripts and styles
 Run `python -m cases.publish` after installing [pinned dependencies](../requirements.txt). The case adapter checks the input digest, totals and validation status. It formats existing comparisons, without reranking codes or selecting new exclusions. Reproduce captures by opening the local dashboard in Chrome at 1360 × 1000 CSS pixels and capturing full pages with default controls. The product preview uses the visible viewport with Supported merchandise selected. Captures are review evidence, separate from deterministic HTML generation.
 
 **Owner review pending** — Confirm that five assignments are clear, the scopes and scenarios cannot be confused and the recommended document checks are appropriate. Record approval or requested revisions before proceeding.
+
+## M6 | NYC 311 local release
+
+[Executive](../reports/nyc311/executive.html) uses a common zero-based count scale for three HPD groups and separate denominator labels. [Technical](../reports/nyc311/technical.html) separates late, absent and invalid dates, records page controls and gives raw support for both standardized comparisons. Fixed January population, no filters or financial measures. D028 concerns the recommendation only. Reproduce with `python -m cases.nyc311.publish` from the repository root using the pinned [snapshot](NYC311_INTAKE.md).

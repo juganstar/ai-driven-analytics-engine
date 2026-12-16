@@ -89,3 +89,24 @@ Git inspection confirmed the expected repository root, an unborn master branch a
 - `python -m pytest -q tests/test_trial.py tests/test_benchmark.py --tb=short` passed 13 tests in 5.82 s. Full `python -m pytest -q --tb=short --durations=6` passed all 60 tests in 126.82 s. The [comparison](figures/discovery.svg) was inspected in offline Chrome. All 15 rows and three labels per row fit. Only the two changed categories were highlighted.
 
 - Final verification rechecked the external seal and found no changes. All five generated files reproduced byte for byte. Original M5 evidence matched commit `cefbf6e` after removing the C extension. Verified 26 Markdown files and 237 local links. Retail code, policies, five JSON releases, reports, original archive, workbook and Parquet identities were unchanged.
+
+## 2026-12-16 | M6 intake only
+
+- Python urllib could not validate the NYC endpoint certificate on this machine. PowerShell 7.7 with normal Windows HTTPS validation succeeded. No certificate bypass was used.
+- [Official API receipt](../cases/nyc311/snapshot.json) covers 22:58:09–22:59:21 UTC. Before and after counts were both 348,241. The publisher update timestamp remained unchanged. Nine ordered raw pages totaled 130,734,254 bytes. The field allowlist, creation month, order, response lengths and checksum controls passed.
+- Python and PowerShell independently produced ordered SHA-256 `47cd9baed5e3cbe31b8414ab806f91913dcf789f41baace614e39e54b9b55e0a`. Raw files and the local receipt are ignored by Git.
+- `python -m pytest -q tests/test_nyc311.py --tb=short` passed four tests in 0.17 s. Synthetic input exercised lineage, source strings and empty versus omitted properties, scope and projection rejection, digest mismatch and pin enforcement. No live request records were used in adapter tests. No profiling, investigation, cleaning or analytical commands were run.
+
+## 2026-12-16 | D027 NYC 311 diagnostics
+
+- Offline source verification matched the D025 digest, nine pages, 348,241 records and 130,734,254 bytes. Final python -m pytest -q tests/test_nyc311.py tests/test_nyc311_screen.py passed 5 tests in 0.15 s including inclusive windows, nulls, invalid, reversed and future dates and ties.
+- python -m cases.nyc311.screen reproduced [the results](NYC311_FINDINGS.md) after config update. Final machine timing 4.01 s through SQL including verification and 4.46 s remaining validation before summary printing. Prior full run 5.77 and 5.81 s. Incremental runs used 5.41+2.85, 5.13+5.88 and 5.36+5.51 seconds through the initial replay only. No human time inferred.
+- Raw Python and DuckDB matched source position sets, field missing counts, date parse failures, all group count vectors, rank order, calendar coverage and duration quartiles. Independent SQL peak-day comparison matched Python. Matched cell totals agreed exactly and standardized rates within 1e-10. No source accuracy claim. Only NYC tests run.
+- SHA-256 screen.py C2CD6CEB62ACA9D4C02CF824F3C3F598A42240F15348D79B3F35E14E47E20C80 and test_nyc311_screen.py 2FD352CF7D2F3E346AC420076F1FA2FE3FD1ED3E642ED49B24D21762E6A43615.
+
+## 2026-12-16 | D028 final verification
+
+- `python -m cases.nyc311.publish` took 14.06 s including interpreter startup, independent replay and rehash. Nine original page hashes and ordered SHA-256 matched [the pin](../cases/nyc311/snapshot.json). Retail ZIP, workbook and Parquet also matched via verify_inputs.
+- Rechecked actual receipt parameters, ordered offsets 0 through 320,000 by 40,000, page sizes eight times 40,000 plus 28,241, both counts 348,241, unchanged update stamp, 348,241 unique keys and equal position sets. Only creation month filtered the individual rows. A direct ungrouped Python count and independent SQL returned 10,000 HPD unsanitary requests. No API group or page cap explains that value. No claim about omissions upstream.
+- 51,784 flags equal 49,046 late plus 2,639 absent plus 99 invalid, all reversed. Leader 7,076 equals 7,048 late plus 28 absent. Exactly 168 hours is within. SQL and Python rates matched within 1e-10 at both minimum supports. Pooled 24-cell phone 59.23% vs online 57.05%, 17-cell sensitivity 60.50% vs 58.46%. Descriptive only.
+- `python -m pytest -q --tb=short --durations=5` passed 66 tests in 121.58 s. Offline Chrome inspected both reports at 1,200 px and checked 375 px widths without page overflow. Executive SHA-256 971d90e7d31b57fc61de844d2f42b65ba1708c728670c69985ce1b9107d159f4 and technical f22e36932916ea0ad011766c45b795ee727885cd20351d9a6084147c4ce0b182.
