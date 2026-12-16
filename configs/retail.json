@@ -1,0 +1,25 @@
+{
+  "case": "retail",
+  "dataset": "uci-502",
+  "objective": "Prioritize five Q3 cancellation activity reviews without inferring loss.",
+  "period": {
+    "start_inclusive": "2011-07-01",
+    "end_exclusive": "2011-10-01"
+  },
+  "rules": [
+    "D007 all eligible marked lines in GBP",
+    "D016 reversible views",
+    "D019 provisional five-code ranking"
+  ],
+  "approval_required": true,
+  "decisions": [
+    "D006",
+    "D007",
+    "D016",
+    "D018",
+    "D019",
+    "D021"
+  ],
+  "iteration_budget": 3,
+  "output": "outputs/retail-v1"
+}

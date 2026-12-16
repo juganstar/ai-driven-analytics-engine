@@ -1,8 +1,37 @@
 # AI-Driven Analytics Engine
 
-A portfolio project exploring how a data analyst at a small or medium-sized company can automate repetitive analysis while retaining responsibility for data quality, interpretation and business recommendations.
+A supervised analytics framework for an analyst who needs to recommend where limited review time should go. Python and DuckDB verify the inputs, calculate results and reconcile offline reports. Codex helped design and implement the system, propose hypotheses and interpret evidence. The project owner selected the cases and approved the scope, preparation rules and recommendations.
 
-**NYC 311** — The [January 2025 diagnostic](docs/NYC311_FINDINGS.md) reconciles 348,241 requests. Read the [executive brief](reports/nyc311/executive.html) and [technical record](reports/nyc311/technical.html). D028 approves a recommendation for future review only. The workflow below concerns the original retail demonstration.
+## Five-minute tour
+
+1. **Look at the decisions.** Open the HTML files locally after cloning. The reports work offline without source files. On GitHub, use the Markdown findings and screenshots.
+2. **Check the evidence.** Compare the denominators and competing explanations in the two case studies. Each recommendation has an independent calculation and an explicit human decision.
+3. **Try the CLI.** The commands below need Python 3.12 and the pinned dependencies. Listing, validation and the Codex request work without raw data.
+
+| Decision | Result | Explore |
+| --- | --- | --- |
+| Which five retail codes merit review? | Five codes account for 61.43% of Q3 cancellation-marked value. The largest represents fees. | [Dashboard](reports/dashboard.html) · [Findings](docs/BUSINESS_FINDINGS.md) |
+| Where should NYC 311 handling be reviewed? | HPD unsanitary conditions account for 7,076 of 51,784 seven-day flags. The records cannot identify the cause. | [Executive](reports/nyc311/executive.html) · [Technical](reports/nyc311/technical.html) · [Findings](docs/NYC311_FINDINGS.md) |
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m cases list
+.\.venv\Scripts\python.exe -m cases validate configs/retail.json
+.\.venv\Scripts\python.exe -m cases request configs/nyc311.json
+```
+
+[Run both workflows](docs/EXECUTION.md) with the pinned local inputs. A single entry point handles intake, profiling, quality checks, a manual Codex handoff, the owner decision, preparation, analysis, validation, reporting and audit. It pauses before preparation and resumes from verified checkpoints. No model is called. New sources require reviewed adapters. The NYC snapshot may be impossible to reconstruct from today's live feed.
+
+**Measured reuse.** NYC reused the existing profiling, quality and reporting helpers with zero changes to the engine during M6. It required a JSON adapter, operational calculations, independent replay and a new report narrative. M7 added the shared runner and two adapters. [Reuse accounting](docs/REUSE_AUDIT.md) · [Architecture](docs/ARCHITECTURE.md) · [Test evidence](docs/TEST_RESULTS.md)
+
+**What did AI add?** One supervised synthetic trial uncovered a depot pattern and removed a false alert. Three targets remained undetected. The investigation established no new root cause. [Benchmark and limitations](docs/EVALUATION.md)
+
+## NYC 311 · Which part of the workflow needs evidence?
+
+Of [348,241 January 2025 requests](docs/NYC311_INTAKE.md), 49,046 closed after seven days, 2,639 had no closure date and 99 had reversed dates. Among 10,000 HPD unsanitary requests, 7,048 closed late and 28 lacked a date. Door/window had a higher rate but fewer flags. D028 approves a recommendation for future investigation only.
+
+For plumbing, the phone versus online difference fell from 8.58 to 2.18 percentage points after weighting supported groups to the same borough and problem-detail mix. The predicted five-point residual failed. This descriptive comparison cannot justify changing call routing. [Read the diagnostic](docs/NYC311_FINDINGS.md).
 
 ## Which five cases should operations investigate?
 
@@ -46,9 +75,9 @@ The [analysis plan](docs/ANALYSIS_PLAN.md), [method](docs/BUSINESS_METHOD.md), [
 
 All 1,067,371 source lines remain available. See the [preparation report](docs/PREPARATION.md), [quality profile](docs/quality.md), [overlap investigation](docs/INVESTIGATION.md), [extended review](docs/EXTENDED_REVIEW.md) and [quality method](docs/QUALITY_METHOD.md).
 
-## Reproduce the workflow
+## Retail maintenance commands
 
-For **reporting only**, run the first two setup commands and then `.\.venv\Scripts\python.exe -m cases.publish` using the checked-in evidence. The report command overwrites the three HTML files. It stops on evidence drift. For a full local replay, use the whole sequence below.
+For **reporting only**, run the first two setup commands and then `.\.venv\Scripts\python.exe -m cases.publish` using the checked-in evidence. The report command overwrites the three HTML files. It stops on evidence drift. Use [the CLI](docs/EXECUTION.md) for a normal replay. The legacy sequence below regenerates tracked evidence and is intended only for authorized maintenance in a separate checkout. Stop for review between preview and publication.
 
 Run from the repository root in PowerShell with Python 3.12. The reference environment used Python 3.12.16 on Windows. The source command downloads the [UCI archive](https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip) if absent. Subsequent runs reuse and verify local originals.
 
@@ -110,14 +139,14 @@ Evaluators with access to the original sealed submission can also run `python -m
 
 ## Accountability
 
-- **Implemented through M5.2** — Deterministic Python and SQL, independent replay, offline reporting, controlled synthetic evaluation, assisted trial scoring and automated tests.
+- **Implemented through M7** — Two pinned case workflows, supervised CLI, independent calculations, offline reporting, controlled synthetic evaluation, assisted trial scoring and automated tests.
 - **AI-assisted** — Codex proposed investigations, alternatives and presentation choices, wrote code and interpreted verified outcomes. No model executes inside the workflow.
-- **Human-approved** — The owner selected the source, KPI and preparation policy, provisionally accepted the D019 priority rule and approved M4 reporting. No independently authored human hypothesis has been provided.
+- **Human-approved** — The owner selected the source, KPI and preparation policy, provisionally accepted the D019 priority rule and approved M4 reporting. D028 accepts the NYC recommendation only. M7 awaits final human review. No independently authored human hypothesis has been provided.
 - **Pending** — A matched manual comparison and independent replication require fresh participants. Autonomous investigation remains a future possibility. Productivity savings have not been measured.
 
 ## Portfolio constraints
 
-Target approximately 25 hours of human involvement. Prioritize a working end-to-end example and defer extra infrastructure. Protect credentials and confidential information. Paid API dependencies require prior approval. Report uncertainty and avoid causal claims from correlations.
+The original M0–M5 target was approximately 25 hours of human involvement. Human effort was not measured. Prioritize a working end-to-end example and defer extra infrastructure. Protect credentials and confidential information. Paid API dependencies require prior approval. Report uncertainty and avoid causal claims from correlations.
 
 ## Project guide
 

@@ -120,3 +120,7 @@ Owner supplied objective and budget then approved the diagnostic gate. Codex aut
 ## 2026-12-16 | M6 closure
 
 The owner accepted the recommendation only. Codex replayed the frozen checks, added release guards, generated both reports and inspected layout. No fourth investigation, new prediction, independent human validation, causal conclusion or measured labor saving.
+
+## 2026-12-16 | M7 supervised implementation
+
+The project owner set the execution requirements, accepted D028 as a recommendation only and authorized local tests. Codex designed and implemented the CLI, configuration checks, handoff generator, replay adapters, tests and documentation. CLI tests cited existing approvals. They created no owner decisions. Both handoffs report exhausted budgets. No additional discovery pass, API call, human effort measurement, productivity claim or external release. Final acceptance remains with the owner.

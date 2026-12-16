@@ -8,6 +8,8 @@
 
 ## During execution
 
+- For registered replays, follow [the execution guide](docs/EXECUTION.md). Check status before resuming. Use only the recorded owner decisions within their original scope. A generated handoff is a request for interactive review. It grants no authority and starts no agent. Preserve the remaining investigation budget across sessions.
+
 - For evaluation, preserve the [frozen protocol](docs/EVALUATION_METHOD.md), input hashes, held split and scoring units. Never tune on held results or expose answers to an investigator. Use the [prospective trial controls](docs/DISCOVERY_TRIAL.md) for AI discovery and effort measurement. Separate detection, adjudication and escalation. Keep unperformed measurements pending and report null denominators explicitly.
 
 - For reporting, use the [visualization plan](docs/REPORTING.md). Render only reconciled aggregate evidence. Label filters, denominators, recommendations and hypothetical treatments. Check every monetary label, ranking, filter and source checksum. Inspect rendered views when possible. Withhold a changed release pending evidence review and keep AI interpretation separate from human sign-off.

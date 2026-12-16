@@ -1,6 +1,8 @@
-# Reusability audit and proposed M6 input contract
+# Reusability audit through M7
 
-**Evidence boundary** — The dispatch fixtures exercise a different synthetic schema. The scale test uses a four-column XLSX, and the detector adapter builds a tagged relation from synthetic JSON. No second real-world case was implemented.
+## M5 baseline before NYC 311
+
+**Evidence boundary** — The dispatch fixtures exercise a different synthetic schema. The scale test uses a four-column XLSX, and the detector adapter builds a tagged relation from synthetic JSON. The second real-world case followed in M6.
 
 | Component | Evidence of reuse | Remaining assumptions or work |
 | --- | --- | --- |
@@ -12,7 +14,7 @@
 | [Reporting](../engine/reporting.py) | Generic cards and static summary reused at all sizes | Narrative and evidence pins belong to a case. M4 charts and navigation need a new case adapter |
 | Retail application | Workbook checksums, sheet names, fixed overlap, cancellation rules, Q3, GBP, overrides, support and five slots remain in cases | Never assume applicability to another dataset. The benchmark fee and depot rules likewise stay in benchmark |
 
-Current commands are separate modules. There is no generic intake validator, discovery scheduler, run registry, secure approval service or automated cross-case report builder. A benchmark subprocess is local test isolation. No production orchestrator or autonomous agent was added.
+At M5 commands were separate modules. There was no generic intake validator, discovery scheduler, run registry, secure approval service or automated cross-case report builder. A benchmark subprocess is local test isolation. No production orchestrator or autonomous agent was added.
 
 ## Minimum proposed handoff
 
@@ -36,3 +38,9 @@ Relative to the existing uncommitted D025 intake, 215 physical lines in [screen.
 Compared with 6aa3a19, zero existing engine lines changed. Physical lines include blanks. The JSON source and view preparation adapter uses 117 Python lines plus 71 PowerShell acquisition lines, a 37-line configuration and 92-line provenance manifest. No curated output was permitted. The diagnostic and independent replay take 228 lines after adding release checks, report composition 111, package marker one and three test files 87. Counts exclude generated HTML and documentation.
 
 Shared code actually called includes identifier quoting, profile and distribution, rule and gap checks, and offline page, cards, comparison, percent and table helpers with the same stylesheet. Workbook parsing, retail overlap policy, monetary rankings, curated catalog, interactive dashboard and benchmark were not used. Adapting the domain required fresh SQL, replay, operational definitions and narrative. Line counts measure implementation surface only.
+
+## M7 | Two cases through one interface
+
+The same ten-stage runner completed both cases. Shared coordination and request generation comprise 246 physical lines in engine/workflow.py. Registry and CLI take 82, retail adapter 72 and NYC adapter 74. Workflow tests take 119. Counts include blanks and exclude configuration, docs and generated outputs. Two existing retail functions received a keyword parameter for a run-local DuckDB path. Their legacy defaults are unchanged.
+
+Each case still needs an intake contract, deterministic checks, review history, analysis, independent replay and presentation logic. NYC has an explicit read-only preparation stage. The two adapters reused existing case-specific calculations, including their internal integrity checks. No generic discovery automation, authenticated approval or arbitrary dataset support was demonstrated. See [timed replays](TEST_RESULTS.md).

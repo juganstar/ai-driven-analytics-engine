@@ -1,5 +1,9 @@
 # Data dictionary
 
+The [NYC 311 field dictionary and lineage](NYC311_INTAKE.md) describe the separate January 2025 source. The [D027 plan](NYC311_PLAN.md) defines the time windows and exceptional dates.
+
+## Online Retail II
+
 **APPROVED source** — Daqing Chen, [Online Retail II, UCI](https://archive.ics.uci.edu/dataset/502/online+retail+ii), [DOI](https://doi.org/10.24432/C5CG6D). Observed headers differ from some publisher labels. See the [profile](quality.md) for counts, ranges and decoded source types.
 
 | Publisher label | Meaning and proposed checks |

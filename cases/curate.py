@@ -160,7 +160,7 @@ def controls(db, rules, baseline, meta, config):
                                              - pair_control["suppressed"]}
 
 
-def build(dry_run=False):
+def build(dry_run=False, *, database=DATABASE):
     config = approved_policy()
     steps = plan(config)
     if fingerprint(steps) != APPROVED_PLAN_HASH:
@@ -169,7 +169,7 @@ def build(dry_run=False):
     baseline = json.loads(REPORT.with_suffix(".json").read_text(encoding="utf-8"))
     meta = json.loads(MANIFEST.read_text())
     verify_inputs(meta)
-    with duckdb.connect(":memory:" if dry_run else str(DATABASE)) as db:
+    with duckdb.connect(":memory:" if dry_run else str(database)) as db:
         db.execute("SET threads=1")
         db.read_parquet(str(TABLE.resolve())).create_view("records", replace=True)
         verify(db, meta)

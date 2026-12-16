@@ -62,3 +62,9 @@ Use the same code and date conventions throughout. Report undefined shares as un
 **Limits** — The KPI measures recorded activity. It cannot establish refunds, lost revenue, margin, cancellation probability, reasons or linkage to original purchases. A large value may reflect bulk transactions, high prices or high volume. The historical records cover one retailer. No causal inference or extrapolation to current performance is justified.
 
 **Complexity estimate** — Moderate. The [roadmap](../TASKS.md) allocates 22 human hours to M1–M5 after three planned setup and selection hours. M4 extends the original single-chart proposal to linked views of the same historical quarter and supporting source controls. Forecasting, refund matching and automated corrective actions remain outside scope.
+
+## M6 and M7 | Supervised reuse
+
+The owner selected [NYC 311](NYC311_INTAKE.md) to test whether a second operational decision can use the engine. Prioritize a future workflow review using counts of requests lacking a valid closure within seven days. Preserve all January creations, distinguish missing and inconsistent dates, and report supported comparisons as descriptive. D028 accepts the recommendation only.
+
+Both registered cases must use the same [local execution contract](EXECUTION.md), preserve sources, pause for existing approvals, reconcile the published aggregates and expose an auditable status. New policies, exploratory work and external release require separate decisions.

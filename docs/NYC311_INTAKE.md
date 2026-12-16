@@ -52,9 +52,9 @@ One offset per request. The system row ID breaks ordering ties and is excluded f
 
 The query excludes personal contact data, street and incident addresses, intersections, ZIP codes, building and parcel references, fine geographic subdivisions, coordinates, spatial objects, additional details and resolution narratives. Request keys and combinations of fields can still enable linkage. Keep raw pages in ignored `data/nyc311/2025-01/`. Never submit rows to an AI service or commit them.
 
-## Framework interface for later use
+## Framework interface
 
-The [adapter](../cases/nyc311/source.py) exposes `register(db)` for a fresh in-memory DuckDB connection. It first verifies the snapshot, then defines a temporary `records` view over the pinned pages. Only synthetic tests have exercised that view. No analytical task starts automatically.
+The [adapter](../cases/nyc311/source.py) exposes `register(db)` for a fresh in-memory DuckDB connection. It first verifies the snapshot, then defines a temporary `records` view over the pinned pages. D027 and the [unified CLI](EXECUTION.md) exercised the real cohort. No analytical task starts automatically.
 
 - The original JSON pages are authoritative. Page filename maps to `__sheet`, one-based array position to `__row` and page SHA-256 plus position to `__id`. This lineage is independent of request key uniqueness.
 - Field ordering follows config. Timestamps remain source strings. `EXPECTED` covers transport tags and `IDENTIFIERS` identifies the request key. Missing properties and JSON null both project to SQL NULL with the null tag. Empty strings remain distinct. The original pages preserve any distinction absent from the projection.

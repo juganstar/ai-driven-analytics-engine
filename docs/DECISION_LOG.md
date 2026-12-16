@@ -102,3 +102,8 @@ Investigate NYC 311 handling bottlenecks and recommend opportunities within thre
 ## 2026-12-16 | D028 APPROVED by project owner
 
 Accept the HPD unsanitary condition workflow review and steward questions as recommendations for future investigation only. The three iterations are exhausted. Owner authorized final verification and local reports. No further inquiry, operational intervention, access, cleaning or external release.
+
+## 2026-12-16 | M7 execution
+
+- **D029 APPROVED scope from the project owner.** Implement and locally validate a unified CLI across the two supervised cases, document the portfolio and stop for review. Preserve existing source data, findings and budgets. No API invocation or GitHub publication.
+- **D030 PROPOSED by Codex for owner acceptance.** Adopt the implemented [registered replay interface](EXECUTION.md) with local JSON checkpoints, recorded decision references, case-specific adapters and a manual handoff. No new business rule, identity service or deployment decision.

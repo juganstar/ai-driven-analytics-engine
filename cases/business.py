@@ -130,11 +130,11 @@ def publish(data, controls):
             **{k: data[k] for k in ("quarter", "classes", "months", "mix", "geography", "signs")}}
 
 
-def run():
+def run(*, database=DATABASE):
     controls = json.loads(PREPARATION.read_text(encoding="utf-8"))
     require(controls["plan_sha256"] == APPROVED_PLAN_HASH, "Unrecognized M2.3 plan")
     verify_inputs(controls)
-    with duckdb.connect(str(DATABASE), read_only=True) as db:
+    with duckdb.connect(str(database), read_only=True) as db:
         db.execute("SET threads=1")
         data = calculate(db)
     validate(data, controls)

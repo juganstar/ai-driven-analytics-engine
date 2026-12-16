@@ -1,0 +1,22 @@
+{
+  "case": "nyc311",
+  "dataset": "erm2-nwe9",
+  "objective": "Identify service request handling bottlenecks and recommend improvements",
+  "period": {
+    "start_inclusive": "2025-01-01",
+    "end_exclusive": "2025-02-01"
+  },
+  "rules": [
+    "All January creations in NYC wall time",
+    "D027 inclusive 168-hour screen",
+    "D028 future review only, no intervention"
+  ],
+  "approval_required": true,
+  "decisions": [
+    "D025",
+    "D027",
+    "D028"
+  ],
+  "iteration_budget": 3,
+  "output": "outputs/nyc311-v1"
+}

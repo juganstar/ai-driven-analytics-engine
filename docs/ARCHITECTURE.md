@@ -18,7 +18,7 @@
 3. [Generic profiling](../engine/profile.py) consumes the DuckDB records view, optional expected types and fields excluded from range reporting. It has no case imports. Another consumer can call it with an unrelated workbook as shown by the weather fixture.
 4. [Retail configuration](../cases/retail.py) defines the schema and uses a separate typed SQL view to screen lines. [Report generation](../cases/report.py) verifies the hashes, sheet counts and lineage, then runs the checks with a single DuckDB thread and emits aggregate Markdown and JSON. Only the local snapshot carries row identifiers.
 
-**Scope limits** — The reader expects trusted rectangular XLSX sheets, one shared header on row one and reliable worksheet dimensions. Blank rows inside those dimensions retain their positions. The in-memory DuckDB table and repeat grouping require memory proportional to the data. The workbook remains authoritative for formatting, precision and original Excel representation. No general file-format adapter, orchestrator or autonomous agent is implemented.
+**Scope limits** — The reader expects trusted rectangular XLSX sheets, one shared header on row one and reliable worksheet dimensions. Blank rows inside those dimensions retain their positions. The in-memory DuckDB table and repeat grouping require memory proportional to the data. The workbook remains authoritative for formatting, precision and original Excel representation. At M1 there was no general file-format adapter, orchestrator or autonomous agent.
 
 ## M2.2 capability audit and additions
 
@@ -80,3 +80,9 @@ See the [decision log](DECISION_LOG.md) for approval status.
 [NYC 311](NYC311_INTAKE.md) uses a restricted server-side field list and source-time window, an ignored local JSON snapshot, a tracked manifest and a case-specific DuckDB view adapter. The reusable engine and retail adapter are unchanged. D027 exercises the interface on the pinned cohort in memory. [Case diagnostics](NYC311_FINDINGS.md) add no shared catalog or persistent transformed population.
 
 [NYC reporting](../cases/nyc311/publish.py) replays the frozen screen, requires SQL and raw Python agreement, checks approved aggregates and renders local pages through engine.reporting. [Reuse accounting](REUSE_AUDIT.md).
+
+## M7 | Local execution
+
+The [CLI and registry](../cases/__main__.py) bind the two reviewed contracts to [retail](../cases/retail_workflow.py) and [NYC](../cases/nyc311/workflow.py). The [runner](../engine/workflow.py) imports no case code. It validates a contract, coordinates ten stages, generates an interactive request, checks owner references, records timings and compares reports to the local release. Each adapter supplies intake, profile, quality, preparation, analysis, validation and report functions. The CLI handles arguments and status.
+
+One ignored output directory per run. A single writer publishes completed stage directories by rename and replaces a checksummed JSON state after each. That sequence allows recovery from caught stage failures. It is not a cross-file transaction. Retain the run for review on a hard crash. Preflight checks selected Python packages, engine and adapter files, plan and registered inputs. Local trusted files and owner references are assumptions. See [execution and limits](EXECUTION.md).

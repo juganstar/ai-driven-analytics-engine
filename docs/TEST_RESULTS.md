@@ -110,3 +110,17 @@ Git inspection confirmed the expected repository root, an unborn master branch a
 - Rechecked actual receipt parameters, ordered offsets 0 through 320,000 by 40,000, page sizes eight times 40,000 plus 28,241, both counts 348,241, unchanged update stamp, 348,241 unique keys and equal position sets. Only creation month filtered the individual rows. A direct ungrouped Python count and independent SQL returned 10,000 HPD unsanitary requests. No API group or page cap explains that value. No claim about omissions upstream.
 - 51,784 flags equal 49,046 late plus 2,639 absent plus 99 invalid, all reversed. Leader 7,076 equals 7,048 late plus 28 absent. Exactly 168 hours is within. SQL and Python rates matched within 1e-10 at both minimum supports. Pooled 24-cell phone 59.23% vs online 57.05%, 17-cell sensitivity 60.50% vs 58.46%. Descriptive only.
 - `python -m pytest -q --tb=short --durations=5` passed 66 tests in 121.58 s. Offline Chrome inspected both reports at 1,200 px and checked 375 px widths without page overflow. Executive SHA-256 971d90e7d31b57fc61de844d2f42b65ba1708c728670c69985ce1b9107d159f4 and technical f22e36932916ea0ad011766c45b795ee727885cd20351d9a6084147c4ce0b182.
+
+## 2026-12-16 | M7 unified execution
+
+PowerShell Stopwatch elapsed seconds for the checked-in configurations, including interpreter startup and local I/O. Both runs started with existing inputs. Start and resume exclude human review, status and report lookup. Some work overlapped other processes. These are individual machine observations.
+
+| Case | Start to pause | Status | Authorized resume | Start + resume | Locate reports |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Retail | 14.45 | 0.56 | 19.47 | 33.92 | 0.56 |
+| NYC 311 | 5.65 | 0.54 | 22.67 | 28.32 | 1.97 |
+
+- Ran `python -m cases` with [the documented commands](EXECUTION.md). Both stopped at 4/10, then completed 10/10 with D021 and D028 respectively. No errors in completed run states. Rechecked approval references, source hashes and artifact inventories at completion. Existing retail and NYC evidence remained in place.
+- Compared earlier development runs with final v1 outputs. Both profile, quality and analysis JSON sets and all five run HTML files were byte-identical across those runs. Each rendered report reconciled to its checked-in counterpart before local link rebasing. All 27 local report links resolved. No guarantee that DuckDB file bytes, timestamps or timings repeat.
+- `python -m pytest -q --tb=short --durations=9` passed **86 tests in 181.80 s** with no skips. Real CLI tests took 32.61 s retail and 27.33 s NYC including source checks, gate exercises, completed resume and tampering checks. Fixtures exercised invalid contracts, wrong references, changed sources, redacted failure history, recovery without repeating the profile, artifact drift and withholding. Both cases rechecked original inputs.
+- A temporary copy of engine, cases and configs without data or reports passed list, both validate and both request commands with the existing interpreter and created no output tree. No remote publish, model invocation or productivity estimate.
