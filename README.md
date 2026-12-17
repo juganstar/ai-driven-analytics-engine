@@ -1,155 +1,99 @@
 # AI-Driven Analytics Engine
 
-A supervised analytics framework for an analyst who needs to recommend where limited review time should go. Python and DuckDB verify the inputs, calculate results and reconcile offline reports. Codex helped design and implement the system, propose hypotheses and interpret evidence. The project owner selected the cases and approved the scope, preparation rules and recommendations.
+**Where should an analyst spend limited review time?** This Python and DuckDB framework turns messy operational records into a shortlist a manager can challenge. It shows how missing data, unusual transactions and competing definitions change the decision. SQL calculates the results, independent Python checks reproduce them, and a human owner approves the scope and rules.
 
-## Five-minute tour
+[Dashboard preview](docs/figures/dashboard.png) · [Retail case](docs/BUSINESS_FINDINGS.md) · [NYC 311 case](docs/NYC311_FINDINGS.md) · [AI benchmark](docs/EVALUATION.md) · [Quick start](#quick-start-without-source-data)
 
-1. **Look at the decisions.** Open the HTML files locally after cloning. The reports work offline without source files. On GitHub, use the Markdown findings and screenshots.
-2. **Check the evidence.** Compare the denominators and competing explanations in the two case studies. Each recommendation has an independent calculation and an explicit human decision.
-3. **Try the CLI.** The commands below need Python 3.12 and the pinned dependencies. Listing, validation and the Codex request work without raw data.
-
-| Decision | Result | Explore |
-| --- | --- | --- |
-| Which five retail codes merit review? | Five codes account for 61.43% of Q3 cancellation-marked value. The largest represents fees. | [Dashboard](reports/dashboard.html) · [Findings](docs/BUSINESS_FINDINGS.md) |
-| Where should NYC 311 handling be reviewed? | HPD unsanitary conditions account for 7,076 of 51,784 seven-day flags. The records cannot identify the cause. | [Executive](reports/nyc311/executive.html) · [Technical](reports/nyc311/technical.html) · [Findings](docs/NYC311_FINDINGS.md) |
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m cases list
-.\.venv\Scripts\python.exe -m cases validate configs/retail.json
-.\.venv\Scripts\python.exe -m cases request configs/nyc311.json
-```
-
-[Run both workflows](docs/EXECUTION.md) with the pinned local inputs. A single entry point handles intake, profiling, quality checks, a manual Codex handoff, the owner decision, preparation, analysis, validation, reporting and audit. It pauses before preparation and resumes from verified checkpoints. No model is called. New sources require reviewed adapters. The NYC snapshot may be impossible to reconstruct from today's live feed.
-
-**Measured reuse.** NYC reused the existing profiling, quality and reporting helpers with zero changes to the engine during M6. It required a JSON adapter, operational calculations, independent replay and a new report narrative. M7 added the shared runner and two adapters. [Reuse accounting](docs/REUSE_AUDIT.md) · [Architecture](docs/ARCHITECTURE.md) · [Test evidence](docs/TEST_RESULTS.md)
-
-**What did AI add?** One supervised synthetic trial uncovered a depot pattern and removed a false alert. Three targets remained undetected. The investigation established no new root cause. [Benchmark and limitations](docs/EVALUATION.md)
-
-## NYC 311 · Which part of the workflow needs evidence?
-
-Of [348,241 January 2025 requests](docs/NYC311_INTAKE.md), 49,046 closed after seven days, 2,639 had no closure date and 99 had reversed dates. Among 10,000 HPD unsanitary requests, 7,048 closed late and 28 lacked a date. Door/window had a higher rate but fewer flags. D028 approves a recommendation for future investigation only.
-
-For plumbing, the phone versus online difference fell from 8.58 to 2.18 percentage points after weighting supported groups to the same borough and problem-detail mix. The predicted five-point residual failed. This descriptive comparison cannot justify changing call routing. [Read the diagnostic](docs/NYC311_FINDINGS.md).
-
-## Which five cases should operations investigate?
-
-A simulated UK retailer has five review slots. The [Online Retail II](docs/DATASET_SELECTION.md) workbook contains £131,157.38 of eligible cancellation-marked activity in Q3 2011. Only £50,707.97 falls in the provisional merchandise class. The largest code describes marketplace fees. Treating every marked line as a product problem could send the investigation to the wrong team.
-
-**Open locally** — Double-click [dashboard.html](reports/dashboard.html) in a browser with JavaScript enabled. The Plotly dashboard works offline without a server or source data. Use the population selector for the cards and monthly chart. Change the investigation mandate independently. Wide tables scroll horizontally on phones. Read the [executive brief](reports/executive.html) or [technical report](reports/technical.html) alongside it. Keep the repository layout for evidence links.
-
-**Preview on GitHub** — HTML files need a local browser. These captures show the actual offline dashboard.
-
-| [Complete activity and rankings](docs/figures/dashboard.png) | [Merchandise selection](docs/figures/products.png) |
+| Evidence | What it shows |
 | --- | --- |
-| [Data quality and preservation](docs/figures/quality.png) | [Hypothetical exclusions](docs/figures/sensitivity.png) |
+| **1,415,612 source records** across **two domains** | 1,067,371 retail lines and 348,241 municipal service requests. This counts source positions, including repeated lines. |
+| **10 quality dimensions** and **86 regression tests** | [Quality method](docs/QUALITY_METHOD.md) and [validation evidence](docs/TEST_RESULTS.md) cover lineage, approval gates, failure recovery and report reconciliation. |
+| **2 of 15 detection categories improved** | One supervised Codex review found a missed pattern and removed a false alert. Three targets remained undetected. |
+| **Zero changes to the shared engine during M6** | [NYC reuse](docs/REUSE_AUDIT.md) required a new JSON adapter, operational rules, verification and report content. M7 later added the common CLI. |
 
-![Supported merchandise compared with the full quarter](docs/figures/products.png)
+**Stack** · Python 3.12, Pandas, DuckDB SQL, OpenPyXL, Parquet, Plotly and Pytest. Codex contributed to implementation and interactive investigation. The executable workflow makes no model calls.
 
-## What the evidence changes
+## Two decisions from real data
 
-- **Operational review** — AMAZONFEE, M, D, 71477 and 22423 cover £80,566.65, or 61.43% of complete marked value. Finance can reconcile the first three. Operations can trace the last two. The amounts establish neither losses nor savings.
-- **Decision sensitivity** — Two same-day invoices account for 98.70% of 71477. The owner retained that targeted check. POST is the alternative if activity across dates matters more. Only two choices carry over to a merchandise-only review. See the [five cases and challenges](docs/BUSINESS_FINDINGS.md).
-- **Data quality** — Cell completeness of 97.103% masks 243,007 missing customer IDs. Excluding unidentified Q3 lines would reduce the KPI by 41.88%. A blanket repeat rule would suppress 11,812 more workbook positions than the evidence supports.
+| | Online Retail II · UK retailer | NYC 311 · municipal services |
+| --- | --- | --- |
+| Decision | Which five codes warrant review in Q3 2011? | Where might a review of January 2025 service handling start? |
+| Evidence | The five selected codes account for **£80,566.65** of **£131,157.38** in eligible cancellation-marked activity, or **61.43%**. The largest represents fees. | **7,076 of 10,000** HPD unsanitary-condition requests lacked a valid recorded closure within seven days. Of those, 7,048 closed later and 28 lacked a date. |
+| What could change the decision? | Prioritizing activity across days replaces 71477 with POST. Missing customer IDs affect 243,007 source lines. Excluding unidentified Q3 activity would remove the leading fee review. | Door/window had a higher rate but fewer flags. For plumbing, weighting phone and online requests to a common case mix reduced the gap from 8.58 to 2.18 percentage points. |
+| Decision boundary | The owner retained the provisional five-code rule. Recorded cancellation activity cannot establish financial loss or savings. | The owner accepted a recommendation for future review only. Closure records do not establish cause, compliance or time to actual service. |
+| Evidence | [Findings](docs/BUSINESS_FINDINGS.md) · [Executive brief](reports/executive.html) · [Technical report](reports/technical.html) | [Findings](docs/NYC311_FINDINGS.md) · [Executive brief](reports/nyc311/executive.html) · [Technical report](reports/nyc311/technical.html) |
 
-## How the workflow runs
+### Explore the reports
+
+Open [the dashboard](reports/dashboard.html) locally with JavaScript enabled. All five HTML files work offline with the repository layout intact. On GitHub, select a screenshot to enlarge it.
+
+| [Priorities and ranking sensitivity](docs/figures/dashboard.png) | [Completeness and source lineage](docs/figures/quality.png) |
+| --- | --- |
+| [![Quarterly cancellation activity and alternative review priorities](docs/figures/dashboard.png)](docs/figures/dashboard.png) | [![Field completeness and before-and-after checks for preserved source records](docs/figures/quality.png)](docs/figures/quality.png) |
+
+[Merchandise view](docs/figures/products.png) · [Hypothetical exclusions](docs/figures/sensitivity.png) · [Report design](docs/REPORTING.md)
+
+## Architecture and analytical workflow
 
 ```mermaid
-flowchart LR
-  A[Unchanged UCI workbook] --> B[Typed Parquet + source positions]
-  B --> C[Profile and investigate]
-  C --> D[Owner approval]
-  D --> E[Reversible DuckDB views]
-  E --> F[SQL analysis]
-  B --> G[Python Decimal replay]
-  G --> H{Reconcile}
-  F --> H
-  H -->|Match| I[Aggregate JSON]
-  I --> J[Offline dashboard + reports]
-  J --> K[Human review]
-  H -->|Difference| L[Withhold release]
+flowchart TD
+    R[Retail workbook and Parquet] --> A[Retail adapter]
+    N[NYC 311 JSON pages] --> B[NYC adapter]
+    A --> C[Shared CLI and source verification]
+    B --> C
+    C --> D[Profile and quality checks]
+    D --> E[Aggregate handoff for interactive Codex review]
+    E --> F{Owner decision recorded?}
+    F -->|Pending| G[Save checkpoint and pause]
+    G -->|Resume| F
+    F -->|Approved| H[Retail reversible views or NYC read-only inputs]
+    H --> I[Case-specific SQL]
+    H --> J[Independent Python replay from source inputs]
+    I --> K{Results agree?}
+    J --> K
+    K -->|No| L[Withhold reports and record error]
+    K -->|Yes| M[Offline reports and audit record]
 ```
 
-The [analysis plan](docs/ANALYSIS_PLAN.md), [method](docs/BUSINESS_METHOD.md), [validated aggregates](docs/business.json) and [visualization rationale](docs/REPORTING.md) connect each decision to its calculation. The generic engine handles ingestion, profiling, approved projections, ranking and presentation. Case adapters define retail rules and interpretations.
+The [shared runner](engine/workflow.py) owns checkpoints, artifact hashes and report comparisons. [Retail](cases/retail_workflow.py) and [NYC](cases/nyc311/workflow.py) supply business logic. Independent calculations use a second implementation by the same author. A match verifies calculation consistency, while real-world accuracy requires further evidence. [Architecture](docs/ARCHITECTURE.md) · [Execution contract](docs/EXECUTION.md)
 
-All 1,067,371 source lines remain available. See the [preparation report](docs/PREPARATION.md), [quality profile](docs/quality.md), [overlap investigation](docs/INVESTIGATION.md), [extended review](docs/EXTENDED_REVIEW.md) and [quality method](docs/QUALITY_METHOD.md).
+## Quick start without source data
 
-## Retail maintenance commands
-
-For **reporting only**, run the first two setup commands and then `.\.venv\Scripts\python.exe -m cases.publish` using the checked-in evidence. The report command overwrites the three HTML files. It stops on evidence drift. Use [the CLI](docs/EXECUTION.md) for a normal replay. The legacy sequence below regenerates tracked evidence and is intended only for authorized maintenance in a separate checkout. Stop for review between preview and publication.
-
-Run from the repository root in PowerShell with Python 3.12. The reference environment used Python 3.12.16 on Windows. The source command downloads the [UCI archive](https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip) if absent. Subsequent runs reuse and verify local originals.
+From the repository root in PowerShell, use Python 3.12. Installation requires access to the pinned packages. The synthetic demo runs locally without a dataset download, API key or AI service.
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m cases.source
-.\.venv\Scripts\python.exe -m cases.report
-.\.venv\Scripts\python.exe -m cases.investigate
-.\.venv\Scripts\python.exe -m cases.extended
-.\.venv\Scripts\python.exe -m cases.curate --dry-run
-.\.venv\Scripts\python.exe -m cases.curate
-.\.venv\Scripts\python.exe -m cases.business
-.\.venv\Scripts\python.exe -m cases.publish
-.\.venv\Scripts\python.exe -m pytest -q
+$py = '.\.venv\Scripts\python.exe'
+& $py -m pip install -r requirements.txt
+& $py -m pip check
+& $py -m cases list
+& $py -m benchmark.evaluate
+& $py -m pytest -q tests/test_benchmark.py tests/test_trial.py
 ```
 
-The last command also works before acquisition, skipping snapshot tests. The source command rebuilds ignored Parquet and manifest files in `data/derived/`. The report command overwrites the quality reports and the investigation command regenerates [aggregate evidence](docs/investigation.json). Timings, local download timestamp and derived file hash may vary. Compare the quality JSON `profile` and `retail` sections for reproducibility. A source hash mismatch requires human review. Keep raw and derived records local.
+Expect two registered cases, a successful safety check and 13 passing tests. Inspect `artifacts/benchmark/evaluation.json` for newly computed baseline and advanced results. The demo leaves the interactive arm pending. [Published evaluation evidence](docs/evaluation.json) includes the historical assisted trial.
 
-The extended command rechecks M1 and regenerates [extended aggregate evidence](docs/extended.json). After acquisition all commands work offline. The preview prints aggregate JSON and rolls back in memory. Review it before publishing. The normal run builds the ignored local DuckDB catalog and writes [preparation.json](docs/preparation.json). Rebuild after moving the project or recreating the snapshot. Never distribute the catalog or source data.
+- [Full retail reproduction](docs/EXECUTION.md#retail-reproduction) uses a pinned UCI workbook and checks the preparation preview.
+- [NYC acquisition and reproduction](docs/EXECUTION.md#nyc-311-reproduction) requires the exact local snapshot. The live source changes and may no longer reproduce the captured bytes.
+- [Automated tests](docs/EXECUTION.md#automated-tests) distinguish the data-free checks from the full suite.
+- [Interactive Codex review](docs/EXECUTION.md#codex-assisted-investigation) explains the manual handoff and approval boundary.
 
-Open the catalog read-only from the project root for aggregate verification.
+## What did AI-assisted review add?
 
-```python
-import duckdb
+A synthetic dispatch benchmark compared basic profiling (A), configured diagnostics (B) and a separate Codex session reviewing B (C). The review identified a depot pattern among already flagged missing contacts and rejected a false shift alert. It also dismissed a real shift and two timing errors. No new defect or root cause was confirmed.
 
-with duckdb.connect("data/derived/analytics.duckdb", read_only=True) as db:
-    print(db.execute("SELECT count(*), sum(magnitude) FROM q3_all").fetchall())
-```
+![Detection F1 across 15 benchmark categories, comparing basic, advanced and assisted checks](docs/figures/discovery.svg)
 
-The primary view contains 2,158 eligible lines and £131,157.38 in cancellation-marked activity. Merchandise is a separate provisional interpretation. With the M2.3 catalog already present, run `python -m cases.business` to replay M3. It reads approved data and writes aggregate JSON after independent validation. Run `python -m cases.publish` to regenerate the reports.
+This was a single trial. The benchmark designer also scored the results. Participant isolation was unverified, and there was no matched human-only comparison. The differences cannot isolate the effect of AI or establish productivity savings. [Scoring method](docs/EVALUATION_METHOD.md) · [Trial audit](docs/TRIAL_EVALUATION.md) · [Full results](docs/EVALUATION.md)
 
-**Attribution** — Chen, D. (2012). [Online Retail II](https://doi.org/10.24432/C5CG6D). UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reports summarize the original workbook. No source records are distributed here.
+## Responsibility and limits
 
-## How reliable are the checks?
+The **project owner** chose and approved scope, sources, KPIs, preparation policy and recommendations. **Codex** wrote implementation code, tests and documentation, proposed hypotheses and alternatives, and interpreted verified outcomes. [Owner decisions](docs/DECISION_LOG.md) · [AI audit](docs/AI_AUDIT_LOG.md) · [Commit history mapping](docs/HISTORY.md)
 
-[M5 evaluation](docs/EVALUATION.md) compares conventional profiling and configured diagnostics on four synthetic dispatch packets. The [frozen methodology](docs/EVALUATION_METHOD.md) separates anomaly detection, classification and escalation. Both approaches flagged five repeated groups. Neither could distinguish message replays from legitimate loads. Advanced checks found both fee errors but missed a subtle shift and raised one false shift alert.
+This feature-complete portfolio version assumes a trusted local checkout. Approval references do not authenticate a person. New datasets require reviewed adapters. Future work could test a matched human comparison, independent adjudication and authenticated approvals. Production deployment and autonomous investigation are outside this release.
 
-In [one assisted trial](docs/TRIAL_EVALUATION.md), a separate Codex session found a depot pattern among five already flagged contacts and correctly rejected the false shift alert. It dismissed a genuine shift and two timing errors that the advanced engine had also missed. No additional defect or root cause was confirmed. The evaluator also designed the benchmark. Technical isolation was unverified.
+## Sources and licensing
 
-![Measured detection F1 by problem category](docs/figures/discovery.svg)
-
-The [machine-readable results](docs/evaluation.json) include per-category confusion matrices, seven blocked transformations and six timed runs. The first million-row XLSX run took 29.38 seconds on this machine. That measures a four-column test path through a small summary. It cannot establish analyst time savings. See the [runtime chart](docs/figures/runtime.svg) and [reuse audit](docs/REUSE_AUDIT.md).
-
-### Replay M5 without retail data
-
-Use the pinned environment from the setup above. Run from the repository root. Synthetic work files stay under ignored `artifacts/benchmark/` or the system temporary directory.
-
-```powershell
-.\.venv\Scripts\python.exe -m benchmark.evaluate
-.\.venv\Scripts\python.exe -m benchmark.performance
-.\.venv\Scripts\python.exe -m benchmark.report
-.\.venv\Scripts\python.exe -m pytest -q tests/test_benchmark.py tests/test_trial.py
-```
-
-The first command verifies the freeze, recreates the fixtures and reproduces the original A/B evaluation. The second runs two passes per size. The third re-scores the checked-in C decision extract and replaces the evaluation JSON, report and charts with the local measurements. It runs no model. Wall times, memory and generated workbook hashes can vary. Tests work independently against checked-in evidence.
-
-Evaluators with access to the original sealed submission can also run `python -m benchmark.trial <submission-directory>` to verify hashes, evidence links, decision mapping and time logs without running participant scripts. See the [original protocol](docs/DISCOVERY_TRIAL.md) and [actual review](docs/TRIAL_EVALUATION.md).
-
-## Accountability
-
-- **Implemented through M7** — Two pinned case workflows, supervised CLI, independent calculations, offline reporting, controlled synthetic evaluation, assisted trial scoring and automated tests.
-- **AI-assisted** — Codex proposed investigations, alternatives and presentation choices, wrote code and interpreted verified outcomes. No model executes inside the workflow.
-- **Human-approved** — The owner selected the source, KPI and preparation policy, provisionally accepted the D019 priority rule and approved M4 reporting. D028 accepts the NYC recommendation only. M7 awaits final human review. No independently authored human hypothesis has been provided.
-- **Pending** — A matched manual comparison and independent replication require fresh participants. Autonomous investigation remains a future possibility. Productivity savings have not been measured.
-
-## Portfolio constraints
-
-The original M0–M5 target was approximately 25 hours of human involvement. Human effort was not measured. Prioritize a working end-to-end example and defer extra infrastructure. Protect credentials and confidential information. Paid API dependencies require prior approval. Report uncertainty and avoid causal claims from correlations.
-
-## Project guide
-
-- Start with [current state](PROJECT_STATE.md), [roadmap](TASKS.md) and [operating rules](AGENTS.md).
-- Review [business requirements](docs/BUSINESS_REQUIREMENTS.md), [data dictionary](docs/DATA_DICTIONARY.md) and [architecture](docs/ARCHITECTURE.md).
-- Inspect [decisions](docs/DECISION_LOG.md), [validation evidence](docs/TEST_RESULTS.md) and [AI contributions](docs/AI_AUDIT_LOG.md).
+- Daqing Chen, [Online Retail II](https://doi.org/10.24432/C5CG6D), UCI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reports aggregate, classify and visualize source lines. [Dictionary and provenance](docs/DATA_DICTIONARY.md)
+- City of New York, [311 Service Requests](https://data.cityofnewyork.us/d/erm2-nwe9), NYC Open Data. The reports summarize a limited January projection. [Terms, attribution and capture](docs/NYC311_INTAKE.md)
+- The dashboard includes [Plotly's MIT notice](engine/plotly-license.txt). No project code license has been selected. Third-party terms apply to their respective materials. No raw datasets are distributed.

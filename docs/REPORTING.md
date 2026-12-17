@@ -25,7 +25,7 @@ Open [dashboard.html](../reports/dashboard.html) locally. Its scripts and styles
 
 Run `python -m cases.publish` after installing [pinned dependencies](../requirements.txt). The case adapter checks the input digest, totals and validation status. It formats existing comparisons, without reranking codes or selecting new exclusions. Reproduce captures by opening the local dashboard in Chrome at 1360 × 1000 CSS pixels and capturing full pages with default controls. The product preview uses the visible viewport with Supported merchandise selected. Captures are review evidence, separate from deterministic HTML generation.
 
-**Owner review pending** — Confirm that five assignments are clear, the scopes and scenarios cannot be confused and the recommended document checks are appropriate. Record approval or requested revisions before proceeding.
+The owner accepted the retail reporting package under [D021](DECISION_LOG.md).
 
 ## M6 | NYC 311 local release
 

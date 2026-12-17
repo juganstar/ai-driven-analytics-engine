@@ -124,3 +124,11 @@ The owner accepted the recommendation only. Codex replayed the frozen checks, ad
 ## 2026-12-16 | M7 supervised implementation
 
 The project owner set the execution requirements, accepted D028 as a recommendation only and authorized local tests. Codex designed and implemented the CLI, configuration checks, handoff generator, replay adapters, tests and documentation. CLI tests cited existing approvals. They created no owner decisions. Both handoffs report exhausted budgets. No additional discovery pass, API call, human effort measurement, productivity claim or external release. Final acceptance remains with the owner.
+
+## 2026-12-17 | M8 privacy stop
+
+The owner approved D030 and authorized local publication preparation. Codex inspected local Git metadata and screened repository content without printing the personal email. The owner’s stop instruction applies. No identity settings, history, source datasets or analytical functionality were changed. The owner retains the choice of remediation and publication authority.
+
+## 2026-12-17 | M8 resumed under D031
+
+The owner selected the separate-copy method and supplied the GitHub no-reply identity. Codex checked it against the connected account, reconstructed and verified the historical commits only in the publication copy, documented the mapping and tested the existing system in an isolated workspace. Codex prepared the recruiter guide and proposed release text, checked source terms and reviewed publication risks. The historical benchmark and analytical outputs are unchanged. No model was run by the CLI. No additional discovery, code license, deployment or publication decision was made.

@@ -8,6 +8,8 @@
 
 ## During execution
 
+- The initial portfolio is feature-complete. For publication work use this separate copy and consult the [history map](docs/HISTORY.md). Keep the original archive private. Preserve the frozen benchmark IDs. Check author and committer privacy before committing. A release draft grants no authority to publish, change licensing or add functionality.
+
 - For registered replays, follow [the execution guide](docs/EXECUTION.md). Check status before resuming. Use only the recorded owner decisions within their original scope. A generated handoff is a request for interactive review. It grants no authority and starts no agent. Preserve the remaining investigation budget across sessions.
 
 - For evaluation, preserve the [frozen protocol](docs/EVALUATION_METHOD.md), input hashes, held split and scoring units. Never tune on held results or expose answers to an investigator. Use the [prospective trial controls](docs/DISCOVERY_TRIAL.md) for AI discovery and effort measurement. Separate detection, adjudication and escalation. Keep unperformed measurements pending and report null denominators explicitly.

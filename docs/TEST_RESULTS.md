@@ -124,3 +124,38 @@ PowerShell Stopwatch elapsed seconds for the checked-in configurations, includin
 - Compared earlier development runs with final v1 outputs. Both profile, quality and analysis JSON sets and all five run HTML files were byte-identical across those runs. Each rendered report reconciled to its checked-in counterpart before local link rebasing. All 27 local report links resolved. No guarantee that DuckDB file bytes, timestamps or timings repeat.
 - `python -m pytest -q --tb=short --durations=9` passed **86 tests in 181.80 s** with no skips. Real CLI tests took 32.61 s retail and 27.33 s NYC including source checks, gate exercises, completed resume and tampering checks. Fixtures exercised invalid contracts, wrong references, changed sources, redacted failure history, recovery without repeating the profile, artifact drift and withholding. Both cases rechecked original inputs.
 - A temporary copy of engine, cases and configs without data or reports passed list, both validate and both request commands with the existing interpreter and created no output tree. No remote publish, model invocation or productivity estimate.
+
+## 2026-12-17 | M8 partial security audit
+
+At 17f5bb1, the initial local inventory covered 115 tracked paths, 13 commits, 239 reachable and 46 unreachable blobs and 11,172 ignored paths. Pattern screening and metadata checks found a personal email address in all 13 author and all 13 committer fields. The configured author for a new commit would repeat it. No remote was configured. No address is reproduced here.
+
+Stopped under the owner’s sensitive-information rule. Initial checks are incomplete and do not clear the repository or reports for publication. The 86-test result above belongs to M7. No M8 regression suite, clean installation or quick-start validation was performed.
+
+## 2026-12-17 | M8 publication copy verification
+
+### Privacy and history
+
+- D031 authorizes a separate publication copy. The owner supplied a GitHub [no-reply address](https://docs.github.com/en/account-and-profile/reference/email-addresses-reference) matching the authenticated account ID and login. Only reachable trees and blobs were transferred from the development branch. Rebuilt 13 commits with both email fields replaced. Compared each message byte for byte, names, times, offsets, parent order and tree IDs. Verified the [history map](HISTORY.md), original archive integrity and five frozen benchmark input digests. The publication repository has no remote.
+- The development repository stayed in place with its pending five documentation changes. Baseline checks covered 115 tracked working files, 16 local data files and four Git control files. All 135 digests matched after verification. No source copy was staged. The ignored development inventory includes environments, caches, data, outputs and artifacts. The certificate bundle in the environment contained no private key.
+- Screened Git objects and publication files for the former email, token formats, private keys, embedded authentication, machine paths, direct identifiers, precise locations and prohibited file types. Checked the full current history and worktree, Git integrity and 13 ignore probes. No original email, exposed credential, raw dataset, personal customer reference, precise address, coordinates from case records or database identified in the publication material. The owner's name remains as authorized attribution. Pattern checks and review cannot guarantee detection of every possible secret.
+- Reviewed matches. Retail customer fields in the missingness evidence are aggregate counts. NYC key and address examples are synthetic rejection tests. The authorization match is a benchmark label. The dashboard script matched the installed Plotly bundle, including an upstream MIT author contact. Retained the original public attribution. Reviewed four PNGs and their metadata chunks, three SVGs and the report links. Verified [source and distribution terms](RELEASE.md) against UCI, Creative Commons and NYC sources. No project code license selected.
+
+### Reproduction
+
+The verification workspace was separate from the publication copy. All executable files, dependencies, tests, configurations, report files and analytical evidence matched the publication working files. The final editorial changes affect Markdown only.
+
+| Check | Observed result |
+| --- | --- |
+| Clean setup | Python 3.12.16 on Windows, new venv, pinned requirements installed, pip check passed |
+| Data-free quick start | List and both config validations passed. Request reported 3/3 used. Synthetic A/B and safety run succeeded in 3.18 s. Benchmark and trial tests passed 13/13 in 4.85 s |
+| Without snapshots | 77 passed, nine integration tests skipped in 6.10 s |
+| Retail | Rebuilt Parquet from preserved UCI input in 33.41 s. Exact digest matched. CLI start 13.26 s, resume 20.20 s. Separate legacy catalog preview 9.15 s and build 9.91 s matched reviewed preparation |
+| NYC | Used original JSON pages and receipt. CLI start 5.15 s, resume 15.73 s. No fresh retrieval or new investigation |
+| Both workflows | Start, status, request, approved resume and report lookup succeeded. Both paused at 4/10 and completed 10/10. All five HTML results matched after relative citation rebasing |
+| Full regression | `python -m pytest -q --tb=short --durations=6` passed **86 tests in 172.79 s** with no skips. Includes failure recovery, approval boundaries, source preservation and tamper rejection |
+| Offline browser | Headless Chrome at 1,360 and 375 px. Five HTML pages at each width, all three dashboard tabs exercised, no page overflow, script errors or external requests |
+| Documentation | 331 local Markdown links including anchors, table widths, code fences and 27 relative HTML links checked. External source checks were selective |
+
+Reconciled the README with the source manifests, case aggregates and category scores. 1,067,371 + 348,241 = 1,415,612 original records. Ten method dimensions. Two of fifteen detection F1 scores increased from B to C. One shift and two duration targets were missed. Zero engine changes in the M6 diff. Times measure local machine work only.
+
+Fresh network acquisition, remote GitHub rendering and publication were not tested. No time savings, independent human validation, comprehensive legal review, production readiness or guarantee of recovering the original live snapshot is implied.

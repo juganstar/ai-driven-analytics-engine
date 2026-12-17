@@ -1,6 +1,6 @@
 # Task register and preliminary roadmap
 
-M5.2 completed and approved under D024. M6 closed. D028 approved for future review only. M7 implemented, final human review pending. No publication authorized. Hours are estimates including review. No actual human time measurements are available.
+M5.2 completed and approved under D024. M6 closed. D028 approved for future review only. M7 approved under D030. Initial portfolio implementation feature-complete. M8 local audit complete in the separate copy under D031. D032 awaits final owner review. No publication authorized. Hours are estimates including review. No actual human time measurements are available.
 
 | Task | Status | Human hours | Exit evidence |
 | --- | --- | ---: | --- |
@@ -12,6 +12,7 @@ M5.2 completed and approved under D024. M6 closed. D028 approved for future revi
 | M4 Visualize and report | Complete, approved | 4 | [Dashboard](reports/dashboard.html), [executive brief](reports/executive.html), [technical record](reports/technical.html), [screenshots and rationale](docs/REPORTING.md) |
 | M5 Evaluate reliability and discovery | Complete through M5.2, D024 approved. Matched human comparison unperformed | 5 | [Results](docs/EVALUATION.md), [trial audit](docs/TRIAL_EVALUATION.md), [M6 input contract](docs/REUSE_AUDIT.md) |
 | M6 Real-world dataset generalization | Complete, D028 recommendation approved. 3/3 iterations. [Reports](reports/nyc311/executive.html) | Unassigned | [NYC 311 handoff](docs/NYC311_INTAKE.md), [configuration](cases/nyc311/config.json), [manifest](cases/nyc311/snapshot.json) |
-| M7 Unified analytics execution | Implemented, awaiting owner review | Unassigned | [CLI and run contract](docs/EXECUTION.md), [tests](docs/TEST_RESULTS.md), [reuse](docs/REUSE_AUDIT.md) |
+| M7 Unified analytics execution | Complete, D030 approved | Unassigned | [CLI and run contract](docs/EXECUTION.md), [tests](docs/TEST_RESULTS.md), [reuse](docs/REUSE_AUDIT.md) |
+| M8 Publication audit and preparation | Local audit complete, awaiting final review | Unassigned | [Audit evidence](docs/TEST_RESULTS.md), [history map](docs/HISTORY.md), [release draft](docs/RELEASE.md) |
 
-**Initial M0–M5 target** — 25 human hours. M6 and M7 have no assigned estimate.
+**Initial M0–M5 target** — 25 human hours. M6 through M8 have no assigned estimate.

@@ -16,17 +16,26 @@ $py = '.\.venv\Scripts\python.exe'
 & $py -m cases request configs/nyc311.json
 ```
 
-These commands work without source data. Validation checks the configuration against the registry. Intake checks the actual data. A request prints Markdown. Starting a run also saves it under `handoff/request.md`. A person may supply it to a fresh Codex session with access to this checkout. It directs that session to read permanent instructions, methodology, decision scope and aggregate files. Both budgets are spent. Only authorized verification is allowed. Generating text never starts an investigation, contacts a model or grants consent.
+These commands work without source data. Validation checks the configuration against the registry. Intake checks the actual data.
 
-## Local inputs for full replay
+## Codex-assisted investigation
 
-- **[Retail](../configs/retail.json)** requires the pinned ZIP and Excel workbook under `data/raw` and matching `retail.parquet` and `retail.json` in `data/derived`. Restore the preserved copy or, on a fresh machine with no local derivatives, run `& $py -m cases.source` once for acquisition and ingestion. See [source details](DATA_DICTIONARY.md). A different Parquet digest stops the frozen replay even if workbook bytes match. Do not refresh evidence to force a match.
-- **[NYC 311](../configs/nyc311.json)** requires the nine original JSON pages and receipt under `data/nyc311/2025-01`. Restore the preserved snapshot using [intake and recovery](NYC311_INTAKE.md). The City's live data can change. A new download may be unable to reproduce the pinned bytes. Stop on mismatch and retain the current version.
-- Inputs, run catalogs and checkpoints stay out of Git. The CLI operates offline on these local sources. It never replaces original files, the existing retail catalog or checked-in releases.
+```powershell
+& $py -m cases request configs/nyc311.json
+```
 
-## Run one case
+The command prints a handoff. A run saves it under `handoff/request.md`. A person can give the text to a fresh Codex session with access to this checkout. It directs the reviewer to the permanent instructions, [quality method](QUALITY_METHOD.md), [business method](BUSINESS_METHOD.md) and case plan. Share only aggregate evidence. No model is called and no new consent is recorded. Both cases have exhausted their three investigation passes. Only authorized verification remains in scope.
 
-Select a configuration. Start once in a new output directory. For an existing run, use status first.
+## Retail reproduction
+
+Start from the setup above. For an existing run, use status first. On a fresh machine, acquire the [UCI source](DATA_DICTIONARY.md) and create local Parquet once. If you have the preserved ZIP, workbook and matching derivatives, skip acquisition. The source command rebuilds derivatives. A different digest blocks replay even if workbook bytes match. Do not refresh pins to bypass a mismatch.
+
+```powershell
+# Fresh installation only
+& $py -m cases.source
+```
+
+Retail uses the [registered configuration](../configs/retail.json), a pinned ZIP and workbook in `data/raw`, and `retail.parquet` and `retail.json` in `data/derived`. The CLI previews and reconciles the approved policy before building isolated views.
 
 ```powershell
 $cfg = 'configs/retail.json'
@@ -42,7 +51,11 @@ At 4/10 review the profile, quality summary, handoff and [owner decisions](DECIS
 & $py -m cases reports $cfg
 ```
 
-For the NYC case use the same commands with its own review boundary.
+## NYC 311 reproduction
+
+Use the [NYC configuration](../configs/nyc311.json). Restore the nine unchanged JSON pages and receipt under `data/nyc311/2025-01`. If they are unavailable and acquisition is authorized, follow the [PowerShell 7.5+ acquisition and staging steps](NYC311_INTAKE.md#recovery-on-a-different-workstation). The live feed may never return the identical snapshot again. A changed capture requires a new owner decision. Never replace the reviewed hashes.
+
+This case uses temporary views over original requests. No retail cleaning rules apply.
 
 ```powershell
 $cfg = 'configs/nyc311.json'
@@ -95,4 +108,27 @@ The independent checks run inside the original analytical functions before their
 - Changed configuration, environment, evidence or missing artifacts can block reuse. Preserve the failed run. After review use a fresh output name. Never edit a checkpoint to bypass verification. A hard interruption may leave a writer lock or an unrecorded stage. Confirm the writer stopped and preserve that directory for review.
 - The lock, local digests and decision log assume a trusted single-user checkout. They provide no authenticated approvals, immutable ledger or defense against a malicious local editor. Schema errors before startup and damaged checkpoints are reported on the terminal without rewriting state.
 
-Run `& $py -m pytest -q --tb=short --durations=9` for regression tests. Snapshot tests require local inputs, and some legacy checks need the original retail catalog. See [actual test results](TEST_RESULTS.md) for what ran on the development machine.
+## Automated tests
+
+```powershell
+& $py -m pytest -q --tb=short --durations=9
+```
+
+With no local source data, nine integration tests skip. For all 86 tests, both exact snapshots and the original retail catalog contract are required. The CLI uses a separate run-local catalog. To create the legacy test catalog in a disposable verification copy with the retail inputs, follow the existing D016 policy. Only run this for an authorized replay.
+
+```powershell
+& $py -m cases.curate --dry-run
+# Compare the preview with docs/preparation.json and stop on any difference.
+& $py -m cases.curate
+& $py -m pytest -q --tb=short --durations=9
+```
+
+The second command regenerates `docs/preparation.json` and a private DuckDB catalog. Verify the result against the preview and do not commit regenerated data. [Actual test results](TEST_RESULTS.md) separate synthetic checks from full local runs.
+
+## Reproducing report files
+
+The CLI writes to ignored run directories and checks against all committed pages. For a renderer-only retail check in a disposable copy, `& $py -m cases.publish` reads aggregate evidence without the workbook. The NYC equivalent `& $py -m cases.nyc311.publish` verifies the raw snapshot and independently replays the calculations first. Both standalone commands overwrite their respective HTML files. Keep originals and run outputs local.
+
+## Historical benchmark
+
+`& $py -m benchmark.evaluate` recreates A and B from synthetic fixtures. Use [the frozen evaluation protocol](EVALUATION_METHOD.md) and [trial audit](TRIAL_EVALUATION.md) for interpretation. The assisted arm uses archived decisions. No original participant workspace or new model run is needed for the synthetic tests. The [commit map](HISTORY.md) explains the retained freeze ID.

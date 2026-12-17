@@ -107,3 +107,13 @@ Accept the HPD unsanitary condition workflow review and steward questions as rec
 
 - **D029 APPROVED scope from the project owner.** Implement and locally validate a unified CLI across the two supervised cases, document the portfolio and stop for review. Preserve existing source data, findings and budgets. No API invocation or GitHub publication.
 - **D030 PROPOSED by Codex for owner acceptance.** Adopt the implemented [registered replay interface](EXECUTION.md) with local JSON checkpoints, recorded decision references, case-specific adapters and a manual handoff. No new business rule, identity service or deployment decision.
+
+## 2026-12-17 | D030 APPROVED by the project owner
+
+The owner accepted the unified execution interface, supervised workflow and documentation. The initial portfolio implementation is feature-complete. M8 authorizes a local publication audit and preparation only. Preserve validated behavior, evidence, approval boundaries and Git history. No new license, remote or push authorized.
+
+## 2026-12-17 | D031 APPROVED by the project owner
+
+Option B with safeguards. Retain the original development archive in place. Create an independent publication copy and replace the personal email in author and committer fields with the owner-confirmed GitHub no-reply address. Preserve attribution, individual commit contents, timestamps and order. The [commit map](HISTORY.md) links archive identifiers to the publication history. Keep benchmark evidence frozen. Resume M8 validation and stop for final review.
+
+**D032 PROPOSED by Codex.** Review the [portfolio](../README.md), [release copy](RELEASE.md), [audit](TEST_RESULTS.md) and distribution boundaries. Decide separately whether to select a project code license and whether to publish this copy. No remote, push or release authorized.

@@ -1,7 +1,7 @@
 # Current project state
 
-M6 closed. D028 approves the [NYC 311 recommendation](docs/NYC311_FINDINGS.md) for future review only. All three passes used. No new exploration, data access, cleaning, intervention or external release. Preserve local snapshots.
+The initial portfolio is feature-complete. D030 approved M7. D031 authorized the separate privacy-reviewed publication copy. [M8 verification](docs/TEST_RESULTS.md) passed 86 tests with both snapshots. The [development history](docs/HISTORY.md) is mapped. No remote, push, tag or release. No project code license selected.
 
-M7 implemented and validated. Both [CLI workflows](docs/EXECUTION.md) completed 10/10 stages, with five reconciled reports and [86 tests passed](docs/TEST_RESULTS.md). Use status on the supplied configurations for existing runs. Their local outputs and source files stay outside Git. No known implementation blocker.
+D028 accepts a future review recommendation only. Investigation budgets remain exhausted. The original archive holds the private snapshots. Exact NYC replay may require restoring them. No new exploration, intervention or additional data access authorized.
 
-**Next action** Project owner to review [D030](docs/DECISION_LOG.md), the [portfolio guide](README.md) and local reports. Stop until directed. No GitHub publication authorized.
+**Next action** The project owner reviews [D032](docs/DECISION_LOG.md), [README](README.md) and [draft release](docs/RELEASE.md), decides licensing and explicitly authorizes or declines publication. Stop pending review.
