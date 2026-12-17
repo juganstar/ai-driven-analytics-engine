@@ -121,3 +121,7 @@ Option B with safeguards. Retain the original development archive in place. Crea
 ## 2026-12-17 | D032 APPROVED by the project owner
 
 Publish the sanitized copy only as the public GitHub repository `juganstar/ai-driven-analytics-engine` on `main`, with release `v1.0.0`. Apply the [MIT license](../LICENSE) to original project code. Retain the Plotly and other upstream notices, dataset attribution and usage terms. Keep the original development archive private and unchanged. No new analytical functionality or operational action is authorized. Stop for owner intervention if creation or authentication requires it.
+
+## 2026-12-17 | D033 creator-directed portfolio revision
+
+The creator requested first-person public documentation describing the motivation, architectural decisions, supervision, validation and use of AI. Revise the README, repository description and release text. Preserve the v1.0.0 tag, analytical implementation, evidence, benchmark limitations and contribution records.

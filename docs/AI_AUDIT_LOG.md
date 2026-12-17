@@ -140,3 +140,7 @@ The project owner approved MIT licensing of original code and public release of 
 ## 2026-12-17 | D032 publication resumed
 
 The owner authenticated GitHub CLI. Codex verified the intended account, created the public repository, pushed only the sanitized main branch and applied the approved metadata. The publication checks used a signed-out browser and an anonymous GitHub source download. The release uses the reviewed notes with version-specific links. No analytical changes, additional investigation or access to the private development archive.
+
+## 2026-12-17 | Public documentation revision
+
+The creator requested a first-person account of project direction and professional use of AI. Codex drafted the wording from the instructions and recorded decisions, including D008, D016, D019 and D028. The revision distinguishes human review from AI-authored code, analytical hypotheses and both verification paths. No new analysis, participant claim or productivity measurement.

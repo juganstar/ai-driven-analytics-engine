@@ -172,3 +172,7 @@ The connector did not expose a repository at the requested name and cannot creat
 - Before pushing, Git integrity and ignore checks passed. All 338 local Markdown targets and 27 local report links resolved. The anonymous main archive matched all 118 tracked files byte for byte. The approved no-reply address is the only commit address. The unchanged dashboard retains third-party attribution as documented in M8.
 - GitHub returned HTTP 200 without sign-in. The rendered README exposed 42 repository file links with 32 distinct targets. All three embedded image downloads matched their Git blobs. A signed-out Chrome check initially encountered a replaced page element. After GitHub completed rendering, all three images decoded, the quick-start anchor resolved and the architecture diagram rendered with 15 nodes.
 - Publication affects licensing and documentation only. The original 86-test result and frozen benchmark remain unchanged.
+
+## 2026-12-17 | D033 public documentation
+
+Checked the revised README against the published version. All prior numerical values and link destinations remain present. The additional 98.70% figure matches F05 in the retail findings. The quick start is unchanged. The earlier decision and contribution records remain intact. Local checks covered the Markdown and HTML links, heading anchors, table widths and code fences. No analytical code, report, benchmark, fixture or configuration changed. The 86-test result remains the original M8 run.

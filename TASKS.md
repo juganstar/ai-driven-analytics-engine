@@ -15,5 +15,6 @@ M5.2 completed and approved under D024. M6 closed. D028 approved for future revi
 | M7 Unified analytics execution | Complete, D030 approved | Unassigned | [CLI and run contract](docs/EXECUTION.md), [tests](docs/TEST_RESULTS.md), [reuse](docs/REUSE_AUDIT.md) |
 | M8 Publication audit and preparation | Approved under D032 | Unassigned | [Audit evidence](docs/TEST_RESULTS.md), [history map](docs/HISTORY.md), [release notes](docs/RELEASE.md) |
 | GitHub publication v1.0.0 | Public repository on main, D032 approved | Unassigned | [Repository](https://github.com/juganstar/ai-driven-analytics-engine), [release](https://github.com/juganstar/ai-driven-analytics-engine/releases/tag/v1.0.0), [verification](docs/TEST_RESULTS.md) |
+| Public portfolio narrative | D033 documentation only | Unassigned | [README](README.md), [release text](docs/RELEASE.md) and [AI contribution record](docs/AI_AUDIT_LOG.md) |
 
 **Initial M0–M5 target** — 25 human hours. M6 through M8 have no assigned estimate.

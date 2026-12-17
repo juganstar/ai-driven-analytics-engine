@@ -4,4 +4,6 @@ The initial portfolio is feature-complete. [D032](docs/DECISION_LOG.md) approved
 
 Preserve the frozen benchmark and source attribution. Keep the original development archive private. Exact NYC replay depends on the preserved snapshot. D028 accepts a future review recommendation only. Investigation budgets are exhausted.
 
-**Next action** Stop after release verification. No new development, data acquisition or operational action is authorized.
+[D033](docs/DECISION_LOG.md) covers a first-person documentation revision on main. The v1.0.0 tag preserves the original release files.
+
+**Next action** Stop after verifying the updated public descriptions. No further analytical work or operational action is authorized.
