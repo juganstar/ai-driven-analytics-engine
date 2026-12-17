@@ -1,5 +1,7 @@
 # Initial portfolio release · v1.0.0
 
+[Public repository](https://github.com/juganstar/ai-driven-analytics-engine) · [GitHub release](https://github.com/juganstar/ai-driven-analytics-engine/releases/tag/v1.0.0)
+
 ## Repository description
 
 Human-supervised analytics with Python, DuckDB and Plotly. Reproducible retail and NYC 311 case studies, independent validation and a benchmark of AI-assisted investigation.
@@ -14,7 +16,7 @@ Human-supervised analytics with Python, DuckDB and Plotly. Reproducible retail a
 
 Explore two operational decisions across 1,415,612 public source records. Follow each recommendation from data quality checks through owner approval, independently verified calculations and offline reports. Run the synthetic dispatch demo without downloading either dataset.
 
-One assisted review improved detection in two of fifteen categories. Three targets remained undetected and no new cause was confirmed. The [trial audit](TRIAL_EVALUATION.md) explains the limitations. This local portfolio release includes no raw data, authenticated approval service or autonomous AI execution. Exact NYC replay depends on the preserved snapshot.
+One assisted review improved detection in two of fifteen categories. Three targets remained undetected and no new cause was confirmed. The [trial audit](TRIAL_EVALUATION.md) explains the limitations. This portfolio release includes no raw data, authenticated approval service or autonomous AI execution. Exact NYC replay depends on the preserved snapshot.
 
 [Start here](../README.md) · [Verification](TEST_RESULTS.md) · [Publication commit map](HISTORY.md)
 

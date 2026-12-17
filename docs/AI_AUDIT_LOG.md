@@ -136,3 +136,7 @@ The owner selected the separate-copy method and supplied the GitHub no-reply ide
 ## 2026-12-17 | D032 release preparation
 
 The project owner approved MIT licensing of original code and public release of the sanitized history. Codex prepared the license using the owner-approved GitHub account name and retained third-party notices and data attribution. The connected account matched the intended owner. The connector lacks repository creation and release operations. Local CLI authentication requires owner intervention. No analytical changes or external writes.
+
+## 2026-12-17 | D032 publication resumed
+
+The owner authenticated GitHub CLI. Codex verified the intended account, created the public repository, pushed only the sanitized main branch and applied the approved metadata. The publication checks used a signed-out browser and an anonymous GitHub source download. The release uses the reviewed notes with version-specific links. No analytical changes, additional investigation or access to the private development archive.
