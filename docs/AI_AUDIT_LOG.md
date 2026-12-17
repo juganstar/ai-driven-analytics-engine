@@ -132,3 +132,7 @@ The owner approved D030 and authorized local publication preparation. Codex insp
 ## 2026-12-17 | M8 resumed under D031
 
 The owner selected the separate-copy method and supplied the GitHub no-reply identity. Codex checked it against the connected account, reconstructed and verified the historical commits only in the publication copy, documented the mapping and tested the existing system in an isolated workspace. Codex prepared the recruiter guide and proposed release text, checked source terms and reviewed publication risks. The historical benchmark and analytical outputs are unchanged. No model was run by the CLI. No additional discovery, code license, deployment or publication decision was made.
+
+## 2026-12-17 | D032 release preparation
+
+The project owner approved MIT licensing of original code and public release of the sanitized history. Codex prepared the license using the owner-approved GitHub account name and retained third-party notices and data attribution. The connected account matched the intended owner. The connector lacks repository creation and release operations. Local CLI authentication requires owner intervention. No analytical changes or external writes.

@@ -159,3 +159,9 @@ The verification workspace was separate from the publication copy. All executabl
 Reconciled the README with the source manifests, case aggregates and category scores. 1,067,371 + 348,241 = 1,415,612 original records. Ten method dimensions. Two of fifteen detection F1 scores increased from B to C. One shift and two duration targets were missed. Zero engine changes in the M6 diff. Times measure local machine work only.
 
 Fresh network acquisition, remote GitHub rendering and publication were not tested. No time savings, independent human validation, comprehensive legal review, production readiness or guarantee of recovering the original live snapshot is implied.
+
+## 2026-12-17 | D032 local publication checks
+
+The authenticated connector profile matched the requested GitHub login and the numeric ID of the approved no-reply address. Verified both local Git identities, all 14 pre-release commits, 316 reachable objects, Git integrity and 13 ignore probes. All 338 local Markdown references and 27 HTML links resolved. The original code license uses the standard MIT grant with the publishing account as the copyright holder. Existing third-party notices, runtime, analytical evidence and reports were unchanged. The prior 86-test result belongs to M8. No new analytical tests were needed for this documentation and licensing update.
+
+The connector did not expose a repository at the requested name and cannot create repositories or releases. No authenticated GitHub CLI or Git Credential Manager account was available. Public rendering, commit attribution on GitHub, remote privacy checks and release verification remain pending authentication.

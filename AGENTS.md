@@ -8,7 +8,7 @@
 
 ## During execution
 
-- The initial portfolio is feature-complete. For publication work use this separate copy and consult the [history map](docs/HISTORY.md). Keep the original archive private. Preserve the frozen benchmark IDs. Check author and committer privacy before committing. A release draft grants no authority to publish, change licensing or add functionality.
+- The initial portfolio is feature-complete. For publication work use this separate copy and consult the [history map](docs/HISTORY.md). Keep the original archive private. Preserve the frozen benchmark IDs. Check author and committer privacy before committing. [D032](docs/DECISION_LOG.md) authorizes public release v1.0.0 of the sanitized copy only. Preserve the [MIT code license](LICENSE), upstream notices and dataset attribution. Stop if publication requires owner authentication.
 
 - For registered replays, follow [the execution guide](docs/EXECUTION.md). Check status before resuming. Use only the recorded owner decisions within their original scope. A generated handoff is a request for interactive review. It grants no authority and starts no agent. Preserve the remaining investigation budget across sessions.
 

@@ -117,3 +117,7 @@ The owner accepted the unified execution interface, supervised workflow and docu
 Option B with safeguards. Retain the original development archive in place. Create an independent publication copy and replace the personal email in author and committer fields with the owner-confirmed GitHub no-reply address. Preserve attribution, individual commit contents, timestamps and order. The [commit map](HISTORY.md) links archive identifiers to the publication history. Keep benchmark evidence frozen. Resume M8 validation and stop for final review.
 
 **D032 PROPOSED by Codex.** Review the [portfolio](../README.md), [release copy](RELEASE.md), [audit](TEST_RESULTS.md) and distribution boundaries. Decide separately whether to select a project code license and whether to publish this copy. No remote, push or release authorized.
+
+## 2026-12-17 | D032 APPROVED by the project owner
+
+Publish the sanitized copy only as the public GitHub repository `juganstar/ai-driven-analytics-engine` on `main`, with release `v1.0.0`. Apply the [MIT license](../LICENSE) to original project code. Retain the Plotly and other upstream notices, dataset attribution and usage terms. Keep the original development archive private and unchanged. No new analytical functionality or operational action is authorized. Stop for owner intervention if creation or authentication requires it.

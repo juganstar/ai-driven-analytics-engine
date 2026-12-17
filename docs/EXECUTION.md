@@ -67,7 +67,7 @@ $cfg = 'configs/nyc311.json'
 & $py -m cases reports $cfg
 ```
 
-The last command prints absolute paths after a successful audit. Open the files locally. The CLI checks references to existing recorded approvals. It does not authenticate a person or create a decision. D028 covers a recommendation for future review only. The M7 owner instruction authorized local validation of both cases. No external publication, new operational investigation or real-world action is authorized.
+The last command prints absolute paths after a successful audit. Open the files locally. The CLI checks references to existing recorded approvals. It does not authenticate a person or create a decision. D028 covers a recommendation for future review only. The M7 owner instruction authorized local validation of both cases. [D032](DECISION_LOG.md) authorizes publication of the sanitized repository only. Local inputs and run outputs remain private. No new operational investigation or real-world action is authorized.
 
 ## Execution contract
 

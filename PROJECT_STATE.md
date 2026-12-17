@@ -1,7 +1,9 @@
 # Current project state
 
-The initial portfolio is feature-complete. D030 approved M7. D031 authorized the separate privacy-reviewed publication copy. [M8 verification](docs/TEST_RESULTS.md) passed 86 tests with both snapshots. The [development history](docs/HISTORY.md) is mapped. No remote, push, tag or release. No project code license selected.
+The initial portfolio is feature-complete. [D032](docs/DECISION_LOG.md) approves the [MIT license](LICENSE) for original code and public release of this sanitized copy as `juganstar/ai-driven-analytics-engine` on `main`. [M8 verification](docs/TEST_RESULTS.md) passed 86 tests. Preserve the [history mapping](docs/HISTORY.md), benchmark evidence and source attribution. Keep the original development archive private and unchanged.
 
-D028 accepts a future review recommendation only. Investigation budgets remain exhausted. The original archive holds the private snapshots. Exact NYC replay may require restoring them. No new exploration, intervention or additional data access authorized.
+D028 accepts a future review recommendation only. Investigation budgets are exhausted. No new analytical work or operational action is authorized.
 
-**Next action** The project owner reviews [D032](docs/DECISION_LOG.md), [README](README.md) and [draft release](docs/RELEASE.md), decides licensing and explicitly authorizes or declines publication. Stop pending review.
+**Publication status** Local preparation only. Repository creation requires an authenticated GitHub session. No remote, push, tag or public release yet.
+
+**Next action** The owner signs into GitHub CLI as juganstar. Confirm the account, create the empty public repository, push only this sanitized main branch, configure metadata, check public attribution and rendered content, then publish and verify [v1.0.0](docs/RELEASE.md).

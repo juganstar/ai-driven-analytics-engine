@@ -1,10 +1,10 @@
-# Initial portfolio release · proposed
+# Initial portfolio release · v1.0.0
 
 ## Repository description
 
 Human-supervised analytics with Python, DuckDB and Plotly. Reproducible retail and NYC 311 case studies, independent validation and a benchmark of AI-assisted investigation.
 
-## Suggested topics
+## Repository topics
 
 `data-analytics` · `data-quality` · `python` · `duckdb` · `sql` · `pandas` · `plotly` · `reproducible-research` · `human-in-the-loop` · `ai-assisted-development` · `open-data` · `portfolio-project`
 
@@ -20,7 +20,7 @@ One assisted review improved detection in two of fifteen categories. Three targe
 
 ## Distribution boundaries
 
-This is proposed release copy. No release or tag has been created. The owner has not chosen a project code license. Do not describe the repository as open source or assume that a data license covers the implementation. See [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
+The owner approved publication under [D032](DECISION_LOG.md). The [MIT License](../LICENSE) covers original project code. Dataset terms and third-party licenses remain separate.
 
 - Daqing Chen, [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii), UCI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep attribution and the description of aggregation and classification with derived materials.
 - City of New York, [NYC 311](https://data.cityofnewyork.us/d/erm2-nwe9). The [NYC Open Data FAQ](https://www.nyc.gov/opendata/get-started/FAQs) permits reuse. Retain the [capture notes and terms](NYC311_INTAKE.md), avoid implying City endorsement and check any provider-specific updates before publication.

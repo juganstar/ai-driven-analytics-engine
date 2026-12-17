@@ -96,4 +96,4 @@ This feature-complete portfolio version assumes a trusted local checkout. Approv
 
 - Daqing Chen, [Online Retail II](https://doi.org/10.24432/C5CG6D), UCI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reports aggregate, classify and visualize source lines. [Dictionary and provenance](docs/DATA_DICTIONARY.md)
 - City of New York, [311 Service Requests](https://data.cityofnewyork.us/d/erm2-nwe9), NYC Open Data. The reports summarize a limited January projection. [Terms, attribution and capture](docs/NYC311_INTAKE.md)
-- The dashboard includes [Plotly's MIT notice](engine/plotly-license.txt). No project code license has been selected. Third-party terms apply to their respective materials. No raw datasets are distributed.
+- Original project code is available under the [MIT License](LICENSE). The dashboard retains [Plotly's MIT notice](engine/plotly-license.txt) and bundled third-party notices. Dataset and third-party rights remain subject to their own terms. No raw datasets are distributed.
